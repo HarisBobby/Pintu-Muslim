@@ -1,4 +1,4 @@
-const V = 'islam-v10';
+const V = 'islam-v13';
 const SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'doa.json', 'hadits.json', 'kisah.json', 'hadits-bab.json', 'logo.png', 'emblem.png'];
 
 self.addEventListener('install', e => {
