@@ -3,23 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Aplikasi Islam</title>
-<meta name="theme-color" content="#1F3D36">
+<title>Pintu Islam</title>
+<meta name="theme-color" content="#1F3C2F">
+<script>try{var t=JSON.parse(localStorage.getItem("theme"));if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="manifest" href="manifest.json">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#EDF0EC;--surface:#FAFBF9;--ink:#1B2B27;--muted:#5E6F69;--line:#D3DAD5;--pine:#1F3D36;--on-pine:#F2F5F1;--brass:#8F6F1E;--mark:#E4EDDD;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root{--bg:#0F1A17;--surface:#16241F;--ink:#E4EBE6;--muted:#93A59D;--line:#27393A;--pine:#0B1512;--brass:#D0AB4F;--mark:#1D3029}}
+:root{--bg:#F6E7C8;--surface:#FBF3DF;--ink:#20352B;--muted:#6B6A52;--line:#E0CFA8;--pine:#1F3C2F;--on-pine:#F6E7C8;--brass:#7C5F1A;--gold:#BE9D5B;--mark:#EBDDB8;--patl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cdefs%3E%3Cg id='s' fill='none' stroke='%23BE9D5B' stroke-opacity='.16'%3E%3Crect x='-14' y='-14' width='28' height='28'/%3E%3Crect x='-14' y='-14' width='28' height='28' transform='rotate(45)'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23s' x='40' y='40'/%3E%3Cuse href='%23s' x='0' y='0'/%3E%3Cuse href='%23s' x='80' y='0'/%3E%3Cuse href='%23s' x='0' y='80'/%3E%3Cuse href='%23s' x='80' y='80'/%3E%3C/svg%3E");--pat:var(--patl);--edge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10'%3E%3Cpath d='M0 0H24L12 10Z' fill='%231F3C2F'/%3E%3C/svg%3E");--arch:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 130' preserveAspectRatio='none'%3E%3Cg fill='none' stroke-linejoin='round'%3E%3Cpath d='M2 130V58C2 44 12 40 18 31C26 19 41 13 50 2C59 13 74 19 82 31C88 40 98 44 98 58V130' stroke='%231F3C2F' stroke-width='1.6' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M7 130V59C7 47 15 44 21 35C28 25 42 19 50 9C58 19 72 25 79 35C85 44 93 47 93 59V130' stroke='%23BE9D5B' stroke-width='1' vector-effect='non-scaling-stroke'/%3E%3C/g%3E%3C/svg%3E");--cres:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cdefs%3E%3Cmask id='m'%3E%3Crect width='40' height='40' fill='white'/%3E%3Ccircle cx='24' cy='15' r='13' fill='black'/%3E%3C/mask%3E%3C/defs%3E%3Ccircle cx='17' cy='21' r='14' fill='%23BE9D5B' mask='url(%23m)'/%3E%3Cpolygon points='29,6.2 30.12,9.46 33.56,9.52 30.81,11.59 31.82,14.88 29,12.9 26.18,14.88 27.19,11.59 24.44,9.52 27.88,9.46' fill='%23BE9D5B'/%3E%3C/svg%3E");--band:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='34'%3E%3Cpath d='M0 8H60M0 26H60' stroke='%23BE9D5B' stroke-width='1.5'/%3E%3Cpath d='M0 12H60M0 22H60' stroke='%231F3C2F'/%3E%3Cpath d='M30 4L42 17L30 30L18 17Z' fill='none' stroke='%23BE9D5B' stroke-width='1.5'/%3E%3Cpath d='M30 10L36 17L30 24L24 17Z' fill='%231F3C2F'/%3E%3C/svg%3E");color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0F1A17;--surface:#16241F;--ink:#E4EBE6;--muted:#93A59D;--line:#27393A;--pine:#0B1512;--on-pine:#F6E7C8;--brass:#D0AB4F;--mark:#1D3029;--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cdefs%3E%3Cg id='s' fill='none' stroke='%23BE9D5B' stroke-opacity='.10'%3E%3Crect x='-14' y='-14' width='28' height='28'/%3E%3Crect x='-14' y='-14' width='28' height='28' transform='rotate(45)'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23s' x='40' y='40'/%3E%3Cuse href='%23s' x='0' y='0'/%3E%3Cuse href='%23s' x='80' y='0'/%3E%3Cuse href='%23s' x='0' y='80'/%3E%3Cuse href='%23s' x='80' y='80'/%3E%3C/svg%3E");--edge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10'%3E%3Cpath d='M0 0H24L12 10Z' fill='%230B1512'/%3E%3C/svg%3E");--arch:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 130' preserveAspectRatio='none'%3E%3Cg fill='none' stroke-linejoin='round'%3E%3Cpath d='M2 130V58C2 44 12 40 18 31C26 19 41 13 50 2C59 13 74 19 82 31C88 40 98 44 98 58V130' stroke='%2395B8A8' stroke-width='1.6' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M7 130V59C7 47 15 44 21 35C28 25 42 19 50 9C58 19 72 25 79 35C85 44 93 47 93 59V130' stroke='%23BE9D5B' stroke-width='1' vector-effect='non-scaling-stroke'/%3E%3C/g%3E%3C/svg%3E")}}
+:root[data-theme=dark]{--bg:#0F1A17;--surface:#16241F;--ink:#E4EBE6;--muted:#93A59D;--line:#27393A;--pine:#0B1512;--on-pine:#F6E7C8;--brass:#D0AB4F;--mark:#1D3029;--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cdefs%3E%3Cg id='s' fill='none' stroke='%23BE9D5B' stroke-opacity='.10'%3E%3Crect x='-14' y='-14' width='28' height='28'/%3E%3Crect x='-14' y='-14' width='28' height='28' transform='rotate(45)'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23s' x='40' y='40'/%3E%3Cuse href='%23s' x='0' y='0'/%3E%3Cuse href='%23s' x='80' y='0'/%3E%3Cuse href='%23s' x='0' y='80'/%3E%3Cuse href='%23s' x='80' y='80'/%3E%3C/svg%3E");--edge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10'%3E%3Cpath d='M0 0H24L12 10Z' fill='%230B1512'/%3E%3C/svg%3E");--arch:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 130' preserveAspectRatio='none'%3E%3Cg fill='none' stroke-linejoin='round'%3E%3Cpath d='M2 130V58C2 44 12 40 18 31C26 19 41 13 50 2C59 13 74 19 82 31C88 40 98 44 98 58V130' stroke='%2395B8A8' stroke-width='1.6' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M7 130V59C7 47 15 44 21 35C28 25 42 19 50 9C58 19 72 25 79 35C85 44 93 47 93 59V130' stroke='%23BE9D5B' stroke-width='1' vector-effect='non-scaling-stroke'/%3E%3C/g%3E%3C/svg%3E")}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 body.has-player{padding-bottom:calc(88px + env(safe-area-inset-bottom))}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2px solid var(--brass);outline-offset:2px}
-header{position:sticky;top:0;z-index:5;background:var(--pine);color:var(--on-pine);padding:calc(10px + env(safe-area-inset-top)) 16px 12px}
+header{position:sticky;top:0;z-index:5;background:var(--pine);color:var(--on-pine);padding:calc(10px + env(safe-area-inset-top)) 16px 12px;border-bottom:2px solid var(--gold)}
+header::after{content:"";position:absolute;left:0;right:0;top:calc(100% + 2px);height:10px;background:var(--edge) repeat-x;background-size:24px 10px;pointer-events:none}
+.brand{flex:none;border-radius:8px}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--pat);pointer-events:none}
+main{padding-top:8px}
 .bar{max-width:640px;margin:0 auto;display:flex;align-items:center;gap:8px;min-height:32px}
 .bar h2{margin:0;font-size:18px;font-weight:700}
 #back{background:none;border:0;color:inherit;font-size:15px;padding:4px 8px 4px 0}
@@ -34,7 +40,8 @@ header{position:sticky;top:0;z-index:5;background:var(--pine);color:var(--on-pin
 .info small{color:var(--muted);font-size:13px}
 .ar{font-family:'Amiri Quran',serif;direction:rtl;text-align:right}
 .row .ar{font-size:24px;color:var(--pine)}
-@media (prefers-color-scheme:dark){.row .ar{color:var(--ink)}}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .row .ar{color:var(--ink)}}
+:root[data-theme=dark] .row .ar{color:var(--ink)}
 .sh{padding:28px 0 8px;text-align:center}
 .sh .ar{text-align:center;font-size:44px;line-height:1.5}
 .sh h1{margin:4px 0 2px;font-size:22px}
@@ -56,7 +63,9 @@ header{position:sticky;top:0;z-index:5;background:var(--pine);color:var(--on-pin
 .tabs{max-width:640px;margin:8px auto 0;display:flex;gap:18px;overflow-x:auto;white-space:nowrap}
 .tabs a{color:var(--on-pine);opacity:.7;text-decoration:none;padding:6px 0;border-bottom:2px solid transparent;font-weight:500}
 .tabs a.on{opacity:1;border-color:var(--brass)}
-.next{text-align:center;padding:28px 0 8px}
+.next{position:relative;text-align:center;max-width:340px;margin:20px auto 0;padding:72px 16px 30px}
+.next::before{content:"";position:absolute;inset:0;background:var(--arch) center/100% 100% no-repeat;pointer-events:none}
+.next::after{content:"";position:absolute;top:28px;left:50%;width:36px;height:36px;transform:translateX(-50%);background:var(--cres) center/contain no-repeat}
 .next small{display:block;color:var(--muted)}
 .next b{display:block;font-size:34px;line-height:1.2}
 .next span{font-size:22px;font-variant-numeric:tabular-nums;color:var(--brass)}
@@ -92,7 +101,8 @@ header{position:sticky;top:0;z-index:5;background:var(--pine);color:var(--on-pin
 .clamp{display:-webkit-box;-webkit-line-clamp:3;line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .off{margin-top:8px}
 :root{--t-ghn:#D9730D;--t-ikhfa:#2E7D32;--t-idg:#00695C;--t-idw:#455A64;--t-idmim:#7B1FA2;--t-idm:#6D4C41;--t-iqlab:#3949AB;--t-qlq:#0277BD;--t-madn:#7A8B00;--t-madp:#B8860B;--t-madl:#B71C1C;--t-madw:#AD1457;--t-silent:#7F8C87}
-@media (prefers-color-scheme:dark){:root{--t-ghn:#FFA54F;--t-ikhfa:#7BD88A;--t-idg:#4DB6AC;--t-idw:#90A4AE;--t-idmim:#CE93D8;--t-idm:#BCAAA4;--t-iqlab:#9FA8F5;--t-qlq:#5CC8FF;--t-madn:#D4E157;--t-madp:#FFD54F;--t-madl:#FF8A80;--t-madw:#F48FB1;--t-silent:#7C8E88}}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--t-ghn:#FFA54F;--t-ikhfa:#7BD88A;--t-idg:#4DB6AC;--t-idw:#90A4AE;--t-idmim:#CE93D8;--t-idm:#BCAAA4;--t-iqlab:#9FA8F5;--t-qlq:#5CC8FF;--t-madn:#D4E157;--t-madp:#FFD54F;--t-madl:#FF8A80;--t-madw:#F48FB1;--t-silent:#7C8E88}}
+:root[data-theme=dark]{--t-ghn:#FFA54F;--t-ikhfa:#7BD88A;--t-idg:#4DB6AC;--t-idw:#90A4AE;--t-idmim:#CE93D8;--t-idm:#BCAAA4;--t-iqlab:#9FA8F5;--t-qlq:#5CC8FF;--t-madn:#D4E157;--t-madp:#FFD54F;--t-madl:#FF8A80;--t-madw:#F48FB1;--t-silent:#7C8E88}
 .t-ham_wasl{color:var(--t-silent)}
 .t-slnt{color:var(--t-silent)}
 .t-laam_shamsiyah{color:var(--t-silent)}
@@ -118,7 +128,7 @@ header{position:sticky;top:0;z-index:5;background:var(--pine);color:var(--on-pin
 .lg ul{list-style:none;padding:0;margin:10px 0}
 .lg li{display:flex;align-items:center;gap:8px;padding:3px 0}
 .dot{width:12px;height:12px;border-radius:50%;flex:none}
-.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center;margin-top:8px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center;margin-top:8px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:6px}
 .cal .wd{font-size:12px;color:var(--muted);padding:6px 0}
 .cell{display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:1/1.05;border-radius:8px;font-variant-numeric:tabular-nums}
 .cell b{font-size:16px;font-weight:500;line-height:1.2}
@@ -132,13 +142,38 @@ header{position:sticky;top:0;z-index:5;background:var(--pine);color:var(--on-pin
 .mn{display:flex;align-items:center;justify-content:space-between;margin:18px 0 4px}
 .mn h3{margin:0;font-size:17px;text-align:center}
 .mn h3 small{display:block;color:var(--muted);font-size:13px;font-weight:400}
-.mn button{padding:6px 16px;border:1px solid var(--line);background:none;border-radius:8px;font-size:18px}
+.mn button{padding:6px 16px;border:1px solid var(--line);background:var(--surface);border-radius:8px;font-size:18px}
 .note{margin:6px 0;max-width:62ch}
 .fs span{color:var(--muted);font-size:14px;align-self:center}
+#splash{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:#F6E7C8 var(--patl);transition:opacity .4s}
+#splash img{width:min(62vw,300px);height:auto}
+#splash .band{position:absolute;left:0;right:0;bottom:0;height:34px;background:var(--band) repeat-x}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+.thm{margin-left:auto;background:none;border:0;color:inherit;padding:4px;display:grid;place-items:center}
+.bar a{display:flex}
+.hero{background:#F6E7C8 var(--patl);border:1px solid var(--line);border-radius:20px;padding:12px 16px;text-align:center}
+.hero img{width:min(44vw,170px);height:auto}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.tile{display:flex;flex-direction:column;gap:6px;padding:16px;min-height:118px;background:var(--surface);border:1px solid var(--line);border-radius:16px;color:inherit;text-decoration:none}
+.tile:active{border-color:var(--gold)}
+.tile svg{width:28px;height:28px;stroke:var(--brass);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tile b{font-size:17px}
+.tile small{color:var(--muted);font-size:13px;line-height:1.35}
+a.link{color:var(--brass)}
+.ks{border-bottom:1px solid var(--line)}
+.ks summary{padding:14px 0;font-weight:700;font-size:17px;cursor:pointer}
+.ks p{margin:0 0 12px;max-width:62ch}
+.sform input{flex:1;min-width:0;padding:12px 14px;font:inherit;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px}
+.chips{display:flex;gap:8px;overflow-x:auto;margin:4px -16px 8px;padding:4px 16px}
+.chip{flex:none;padding:7px 14px;border:1px solid var(--line);background:var(--surface);border-radius:999px;font-size:14px;color:inherit}
+.chip[aria-pressed=true]{background:var(--pine);color:var(--on-pine);border-color:var(--gold)}
+.hd .ar{font-size:calc(24px * var(--fs,1));line-height:2}
 </style>
 </head>
 <body>
-<header><div class="bar"><button id="back" hidden aria-label="Kembali ke daftar surah">‹ Daftar</button><h2 id="title">Al-Qur'an</h2></div><nav class="tabs" id="tabs"><a href="#" data-t="quran">Al-Qur'an</a><a href="#sholat" data-t="sholat">Sholat</a><a href="#doa" data-t="doa">Doa</a><a href="#kalender" data-t="kalender">Kalender</a></nav></header>
+<div id="splash" role="presentation"><img src="logo.png" alt="Pintu Islam"><span class="band"></span></div>
+<header><div class="bar"><a href="#" aria-label="Beranda"><img class="brand" src="emblem.png" alt="Pintu Islam" width="34" height="34"></a><button id="back" hidden aria-label="Kembali">‹ Kembali</button><h2 id="title">Pintu Islam</h2><button id="theme" class="thm" aria-label="Ganti mode gelap atau terang"></button></div></header>
 <main class="wrap" id="app"></main>
 <div id="player" hidden><div><span id="pt"></span><input id="sk" type="range" min="0" max="1000" value="0" aria-label="Posisi audio"><button id="pp">Putar</button></div></div>
 <audio id="au" preload="none"></audio>
@@ -197,9 +232,9 @@ async function loadSurah(id){
 
 /* ---------- Tampilan ---------- */
 const app = $('#app'); let chapters = [], tok = 0;
-function head(title, back, tab = 'quran'){
-  $('#title').textContent = title; $('#back').hidden = !back;
-  document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.t === tab));
+function head(title, back){
+  $('#title').textContent = title; $('#back').hidden = back === 'none';
+  $('#back').dataset.to = back === true ? '#quran' : '#';
 }
 function msg(t, retry){
   app.innerHTML = `<p class="msg">${esc(t)}</p>` + (retry ? '<p style="text-align:center"><button class="btn" id="retry">Coba lagi</button></p>' : '');
@@ -229,7 +264,7 @@ async function showList(){
   if(!(await ensureChapters()) || my !== tok) return;
   const last = store.get('last'), lc = last && chapters.find(c => c.id == last.id);
   const name = id => (chapters.find(c => c.id == id) || {}).latin || ('Surah ' + id);
-  app.innerHTML = `<form id="sf" class="sform"><input id="q" type="search" placeholder="Cari surah, atau kata dalam terjemahan" aria-label="Cari surah atau ayat"><button class="btn">Cari ayat</button></form>`
+  app.innerHTML = `<form id="sf" class="sform"><input id="q" type="search" placeholder="Cari surah atau ayat (Indonesia/Arab)" aria-label="Cari surah atau ayat"><button class="btn">Cari ayat</button></form>`
     + (lc ? `<button class="resume" id="resume">Lanjutkan membaca: ${esc(lc.latin)}, ayat ${last.n}</button>` : '')
     + '<div id="bmk"></div><div id="rows"></div><div class="off" id="off"></div>';
   const bmk = $('#bmk'), rows = $('#rows'), off = $('#off');
@@ -253,10 +288,10 @@ async function showList(){
     if(k.length < 3){ rows.innerHTML = '<p class="msg">Tulis minimal 3 huruf untuk mencari ayat.</p>'; return; }
     rows.innerHTML = '<p class="msg">Mencari ayat…</p>';
     try {
-      const d = await getJSON(`${A}/search/${encodeURIComponent(k)}/all/id.indonesian`);
+      const ar = /[\u0600-\u06FF]/.test(k); const d = await getJSON(`${A}/search/${encodeURIComponent(k)}/all/${ar ? 'quran-simple' : 'id.indonesian'}`);
       const m = (d.data && d.data.matches) || [];
       rows.innerHTML = (m.length ? `<p class="src" style="margin:12px 0">${d.data.count} ayat ditemukan${d.data.count > 30 ? ', ditampilkan 30 pertama' : ''}.</p>` : '<p class="msg">Tidak ada ayat yang cocok.</p>')
-        + m.slice(0, 30).map(x => `<button class="row" data-id="${x.surah.number}" data-n="${x.numberInSurah}"><span class="info"><b>${esc(name(x.surah.number))}, ayat ${x.numberInSurah}</b><small class="clamp">${esc(x.text)}</small></span></button>`).join('')
+        + m.slice(0, 30).map(x => `<button class="row" data-id="${x.surah.number}" data-n="${x.numberInSurah}"><span class="info"><b>${esc(name(x.surah.number))}, ayat ${x.numberInSurah}</b><small class="clamp" dir="auto">${esc(x.text)}</small></span></button>`).join('')
         + '<p class="src">Sumber pencarian: AlQuran Cloud.</p>';
     } catch (err) {
       rows.innerHTML = err.message === '404' ? '<p class="msg">Tidak ada ayat yang cocok.</p>' : '<p class="msg">Pencarian belum bisa dilakukan. Periksa koneksi internet.</p>';
@@ -531,6 +566,160 @@ function showKalender(){
   render();
 }
 
+/* ---------- Beranda, hadits, kisah, tema ---------- */
+const TILES = [
+  ['#quran', "Al-Qur'an", '114 surah, pencarian ayat, murottal', '<path d="M4 5a2 2 0 0 1 2-2h5v16H6a2 2 0 0 0-2 2zM20 5a2 2 0 0 0-2-2h-5v16h5a2 2 0 0 1 2 2z"/>'],
+  ['#sholat', 'Waktu sholat', 'Jadwal dan arah kiblat', '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'],
+  ['#doa', 'Doa dan dzikir', 'Doa harian dan penghitung', '<path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>'],
+  ['#kalender', 'Kalender Hijriyah', 'Hari besar dan puasa sunnah', '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/>'],
+  ['#hadits', 'Hadits', 'Kitab hadits, Arab dan Indonesia', '<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/>'],
+  ['#kisah', 'Kisah nabi', "25 nabi dalam Al-Qur'an", '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>']
+];
+function showHome(){
+  ++tok; head('Pintu Islam', 'none');
+  const now = new Date(), t = hij(now, store.get('hadj') || 0), last = store.get('last');
+  const lc = last && ((chapters.find(c => c.id == last.id) || {}).latin || 'Surah ' + last.id);
+  app.innerHTML = '<div class="hero"><img src="logo.png" alt="Pintu Islam"></div>'
+    + `<p class="date" style="margin-top:14px">${t ? t.d + ' ' + BLN[t.m - 1] + ' ' + t.y + ' H, ' : ''}${now.toLocaleDateString('id-ID', {weekday:'long', day:'numeric', month:'long', year:'numeric'})}</p>`
+    + (lc ? `<a class="resume" style="display:block;text-decoration:none;color:inherit" href="#s${last.id}">Lanjutkan membaca: ${esc(lc)}, ayat ${last.n}</a>` : '')
+    + '<div class="tiles">' + TILES.map(([h, n, d, ic]) => `<a class="tile" href="${h}"><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg><b>${esc(n)}</b><small>${esc(d)}</small></a>`).join('') + '</div>';
+}
+let hadData, babData, kisData, hk = 'pilihan', hv = 0; const edCache = {};
+const HC = ['https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/', 'https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/'];
+async function hget(path){ for(const b of HC){ try { return await getJSON(b + path); } catch {} } throw new Error('hadits'); }
+const KT = {
+  bukhari:{n:'Bukhari', hr:'HR. Bukhari', ara:'ara-bukhari', ind:'ind-bukhari', mb:[9.4, 6.5]},
+  muslim:{n:'Muslim', hr:'HR. Muslim', ara:'ara-muslim', ind:'ind-muslim', mb:[8.3, 5.7]},
+  abudawud:{n:'Abu Dawud', hr:'HR. Abu Dawud', ara:'ara-abudawud', ind:'ind-abudawud', mb:[6.6, 4.9]},
+  tirmidhi:{n:'Tirmidzi', hr:'HR. Tirmidzi', ara:'ara-tirmidhi', ind:'ind-tirmidhi', mb:[6.6, 4.3]},
+  nasai:{n:"Nasa'i", hr:"HR. Nasa'i", ara:'ara-nasai', ind:'ind-nasai', mb:[6.4, 4.7]},
+  ibnmajah:{n:'Ibnu Majah', hr:'HR. Ibnu Majah', ara:'ara-ibnmajah', ind:'ind-ibnmajah', mb:[5.0, 3.7]},
+  nawawi:{n:"Arba'in", hr:"Arba'in An-Nawawi", ara:'ara-nawawi', ind:null, mb:[0.05, 0]}
+};
+const isAr = t => /[\u0600-\u06FF]/.test(t);
+const norm = t => String(t).toLowerCase().replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه');
+const grade = h => (h.grades || []).map(g => esc((g.grade || '') + (g.name ? ' (' + g.name + ')' : ''))).join(', ');
+const hItem = (k, n, ar, id, gr) => `<article class="doa hd"><h4>${esc(k.hr)} no. ${esc(n)}</h4>${ar ? `<div class="ar">${esc(ar)}</div>` : ''}${id ? `<p>${esc(id)}</p>` : ''}${gr ? `<small>Derajat: ${gr}</small>` : ''}</article>`;
+
+async function showHadits(){
+  const my = ++tok; head('Hadits', false);
+  try {
+    if(!hadData) hadData = await getJSON('hadits.json');
+    if(!babData){ try { babData = await getJSON('hadits-bab.json'); } catch { babData = {}; } }
+  } catch { msg('Hadits belum bisa dimuat. Periksa koneksi internet.', route); return; }
+  if(my !== tok) return;
+  app.innerHTML = '<form id="hf" class="sform"><input id="hq" type="search" placeholder="Cari hadits, atau ketik nomornya" aria-label="Cari hadits"><button class="btn">Cari</button></form><div class="chips" id="chips"></div><div id="hb"></div>'
+    + '<p class="src">Hadits kitab memakai data terbuka hadith-api. Terjemahan Indonesia dan derajat (jika ada) berasal dari sumber itu. Rujuklah ustadz atau kitab aslinya sebelum dijadikan pegangan.</p>';
+  const hb = $('#hb'), chips = $('#chips');
+  const drawChips = () => { chips.innerHTML = [['pilihan', 'Pilihan']].concat(Object.entries(KT).map(([k, v]) => [k, v.n])).map(([k, n]) => `<button class="chip" data-k="${k}" aria-pressed="${k === hk}">${esc(n)}</button>`).join(''); };
+  const pilihan = f => {
+    const q = norm(f.trim());
+    hb.innerHTML = hadData.map(g => {
+      const it = g.items.filter(d => !q || norm(d.judul + ' ' + d.ar + ' ' + d.arti).includes(q));
+      return it.length ? `<h3 class="gh">${esc(g.kategori)}</h3>` + it.map(d => `<article class="doa hd"><h4>${esc(d.judul)}</h4><div class="ar">${esc(d.ar)}</div><p>${esc(d.arti)}</p><small>${esc(d.sumber)}</small></article>`).join('') : '';
+    }).join('') || '<p class="msg">Tidak ada hadits yang cocok.</p>';
+  };
+  const openBab = async (n, nm) => {
+    const k = KT[hk], v = ++hv; hb.innerHTML = '<p class="msg">Memuat hadits…</p>';
+    try {
+      const [a, i] = await Promise.all([hget(`editions/${k.ara}/sections/${n}.min.json`), k.ind ? hget(`editions/${k.ind}/sections/${n}.min.json`).catch(() => null) : null]);
+      if(v !== hv) return;
+      const im = {}; if(i) i.hadiths.forEach(h => im[h.hadithnumber] = h.text);
+      const list = a.hadiths.map(h => hItem(k, h.hadithnumber, h.text, im[h.hadithnumber], grade(h)));
+      let shown = 0;
+      hb._more = () => {
+        const m = hb.querySelector('.mr'); if(m) m.remove();
+        hb.insertAdjacentHTML('beforeend', list.slice(shown, shown + 15).join('')); shown += 15;
+        if(shown < list.length) hb.insertAdjacentHTML('beforeend', `<p class="mr" style="text-align:center"><button class="btn" data-more>Muat berikutnya (${list.length - shown} lagi)</button></p>`);
+      };
+      hb.innerHTML = (hk === 'nawawi' ? '' : '<p><button class="link" data-babs>‹ Daftar bab</button></p>') + `<h3 class="gh">${esc(nm)}</h3>`;
+      hb._more();
+    } catch { if(v === hv) hb.innerHTML = '<p class="msg">Hadits belum bisa dimuat. Periksa koneksi internet.</p>'; }
+  };
+  const babList = () => {
+    if(hk === 'nawawi') return openBab(1, "Arba'in An-Nawawi");
+    const b = babData[hk] || [];
+    hb.innerHTML = b.length ? '<p class="note">Nama bab dari sumber data (bahasa Inggris). Ketik nomor hadits di kolom pencarian untuk langsung membukanya.</p>' + b.map(([n, nm, x, y]) => `<button class="row" data-bab="${n}"><span class="no"><span>${n}</span></span><span class="info"><b>${esc(nm)}</b><small>hadits ${x} sampai ${y}</small></span></button>`).join('') : '<p class="msg">Daftar bab belum tersedia.</p>';
+  };
+  const openNo = async num => {
+    const k = KT[hk], v = ++hv; hb.innerHTML = '<p class="msg">Memuat…</p>';
+    try {
+      const [a, i] = await Promise.all([hget(`editions/${k.ara}/${num}.min.json`), k.ind ? hget(`editions/${k.ind}/${num}.min.json`).catch(() => null) : null]);
+      if(v !== hv) return; const h = a.hadiths[0];
+      hb.innerHTML = hItem(k, h.hadithnumber, h.text, i && i.hadiths[0].text, grade(h));
+    } catch { if(v === hv) hb.innerHTML = '<p class="msg">Hadits dengan nomor itu tidak ditemukan.</p>'; }
+  };
+  const doSearch = q => {
+    const k = KT[hk], ar = isAr(q), name = ar ? k.ara : k.ind, v = ++hv;
+    if(/^\d+$/.test(q)) return openNo(q);
+    if(!name){ hb.innerHTML = '<p class="msg">Kitab ini hanya berbahasa Arab. Cari dengan huruf Arab.</p>'; return; }
+    const run = async () => {
+      hb.innerHTML = '<p class="msg">Mengunduh dan mencari…</p>';
+      try { if(!edCache[name]){ const d = await hget(`editions/${name}.min.json`); edCache[name] = {h:d.hadiths, n:d.hadiths.map(x => norm(x.text))}; } }
+      catch { if(v === hv) hb.innerHTML = '<p class="msg">Kitab belum bisa diunduh. Periksa koneksi internet.</p>'; return; }
+      if(v !== hv) return;
+      const terms = norm(q).split(/\s+/).filter(Boolean), {h, n} = edCache[name], res = []; let total = 0;
+      for(let i = 0; i < h.length; i++) if(terms.every(t => n[i].includes(t))){ total++; if(res.length < 30) res.push(h[i]); }
+      hb.innerHTML = res.length ? `<p class="src" style="margin:12px 0">${total} hadits ditemukan di ${esc(k.n)}${total > 30 ? ', ditampilkan 30 pertama' : ''}.</p>` + res.map(x =>
+        `<details class="ks"><summary>${esc(k.hr)} no. ${esc(x.hadithnumber)}<br><small class="clamp" dir="auto">${esc(x.text)}</small></summary><p dir="auto" class="${ar ? 'ar' : ''}">${esc(x.text)}</p>${grade(x) ? `<p class="src" style="text-align:left">Derajat: ${grade(x)}</p>` : ''}${(ar ? k.ind : k.ara) ? `<p><button class="link" data-cp="${esc(x.hadithnumber)}" data-ed="${ar ? k.ind : k.ara}">Tampilkan ${ar ? 'terjemahan' : 'teks Arab'}</button></p>` : ''}</details>`).join('')
+        : '<p class="msg">Tidak ada hadits yang cocok.</p>';
+    };
+    if(!edCache[name] && hk !== 'nawawi'){
+      hb.innerHTML = `<p class="msg">Pencarian teks perlu mengunduh seluruh kitab ${esc(k.n)} (sekitar ${k.mb[ar ? 0 : 1]} MB). Cukup sekali, lalu tersimpan untuk dibaca offline.</p><p style="text-align:center"><button class="btn" data-dl>Unduh dan cari</button></p>`;
+      hb._dl = run;
+    } else run();
+  };
+  const show = () => hk === 'pilihan' ? pilihan('') : babList();
+  chips.onclick = e => { const b = e.target.closest('.chip'); if(!b) return; hk = b.dataset.k; $('#hq').value = ''; hv++; drawChips(); show(); };
+  $('#hq').oninput = e => { if(hk === 'pilihan') pilihan(e.target.value); };
+  $('#hf').onsubmit = e => { e.preventDefault(); const q = $('#hq').value.trim(); if(hk === 'pilihan') pilihan(q); else if(!q) show(); else doSearch(q); };
+  hb.onclick = async e => {
+    const r = e.target.closest('[data-bab]');
+    if(r){ const n = +r.dataset.bab; openBab(n, ((babData[hk] || []).find(x => x[0] === n) || [])[1] || ''); return; }
+    if(e.target.closest('[data-babs]')){ babList(); return; }
+    if(e.target.closest('[data-more]')){ hb._more(); return; }
+    if(e.target.closest('[data-dl]')){ hb._dl(); return; }
+    const cp = e.target.closest('[data-cp]');
+    if(cp){
+      cp.textContent = 'Memuat…';
+      try { const d = await hget(`editions/${cp.dataset.ed}/${cp.dataset.cp}.min.json`), t = d.hadiths[0].text; cp.parentElement.innerHTML = `<span dir="auto" class="${isAr(t) ? 'ar' : ''}" style="display:block">${esc(t)}</span>`; }
+      catch { cp.textContent = 'Tidak tersedia'; }
+    }
+  };
+  drawChips(); show();
+}
+async function showKisah(){
+  const my = ++tok; head('Kisah nabi', false);
+  if(!kisData){
+    msg('Memuat kisah…');
+    try { kisData = await getJSON('kisah.json'); }
+    catch { if(my === tok) msg('Kisah belum bisa dimuat. Periksa koneksi internet.', route); return; }
+  }
+  if(my !== tok) return;
+  app.innerHTML = '<div class="sform"><input id="kq" type="search" placeholder="Cari nabi atau kata dalam kisah" aria-label="Cari kisah"></div><p id="kn" class="msg" hidden>Tidak ada kisah yang cocok.</p>'
+    + "<p class=\"note\">Ringkasan kisah para nabi yang disebut dalam Al-Qur'an. Ketuk nama nabi untuk membaca.</p><div id=\"kl\">"
+    + kisData.map(k => `<details class="ks" data-s="${esc(norm(k.nabi + ' ' + k.ringkas + ' ' + k.rujukan))}"><summary>${esc(k.nabi)}</summary><p>${esc(k.ringkas)}</p><p class="src" style="text-align:left;margin:0 0 14px">${esc(k.rujukan)}, <a class="link" href="#s${k.surah}">buka surahnya</a></p></details>`).join('')
+    + '</div><p class="src">Ringkasan ini disusun dari kisah yang disebut dalam Al-Qur\'an. Untuk kajian lebih dalam, rujuklah tafsir dan buku sirah yang terpercaya.</p>';
+  const items = [...document.querySelectorAll('#kl .ks')];
+  $('#kq').oninput = e => {
+    const q = norm(e.target.value.trim()); let n = 0;
+    items.forEach(d => { const ok = !q || d.dataset.s.includes(q); d.hidden = !ok; d.open = !!q && ok; if(ok) n++; });
+    $('#kn').hidden = n > 0;
+  };
+}
+const ICON = d => `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const SUN = ICON('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>');
+const MOON = ICON('<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>');
+const isDark = () => (document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark';
+function applyTheme(t){
+  if(t) document.documentElement.dataset.theme = t;
+  const d = isDark(), b = $('#theme');
+  b.innerHTML = d ? SUN : MOON; b.setAttribute('aria-label', d ? 'Ganti ke mode terang' : 'Ganti ke mode gelap');
+  document.querySelector('meta[name=theme-color]').content = d ? '#0B1512' : '#1F3C2F';
+}
+$('#theme').onclick = () => { const t = isDark() ? 'light' : 'dark'; store.set('theme', t); applyTheme(t); };
+applyTheme();
+
 /* ---------- Audio ---------- */
 const au = $('#au'), pl = $('#player'), pp = $('#pp'), sk = $('#sk');
 function playAudio(url, title){
@@ -547,12 +736,19 @@ sk.oninput = () => { if(au.duration) au.currentTime = sk.value / 1000 * au.durat
 function route(){
   clearInterval(tick); if(compassOff){ compassOff(); compassOff = null; }
   const h = location.hash, m = h.match(/^#s(\d+)$/);
-  h === '#sholat' ? showSholat().catch(e => msg('Terjadi kesalahan: ' + e.message, route)) : h === '#doa' ? showDoa() : h === '#kalender' ? showKalender() : m ? showSurah(+m[1]) : showList();
+  h === '#sholat' ? showSholat().catch(e => msg('Terjadi kesalahan: ' + e.message, route)) : h === '#doa' ? showDoa() : h === '#kalender' ? showKalender() : h === '#hadits' ? showHadits() : h === '#kisah' ? showKisah() : m ? showSurah(+m[1]) : h === '#quran' ? showList() : showHome();
 }
-$('#back').onclick = () => { location.hash = '#'; };
+$('#back').onclick = () => { location.hash = $('#back').dataset.to || '#'; };
 document.documentElement.style.setProperty('--fs', fs);
 addEventListener('hashchange', route);
 route();
+(() => {
+  const sp = $('#splash'); let seen = false;
+  try { seen = sessionStorage.getItem('sp') === '1'; sessionStorage.setItem('sp', '1'); } catch {}
+  if(seen || matchMedia('(prefers-reduced-motion: reduce)').matches){ sp.remove(); return; }
+  const hide = () => { sp.style.opacity = 0; setTimeout(() => sp.remove(), 450); };
+  sp.onclick = hide; setTimeout(hide, 1400);
+})();
 if('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js'));
 </script>
 </body>

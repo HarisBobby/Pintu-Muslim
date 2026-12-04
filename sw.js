@@ -1,5 +1,5 @@
-const V = 'islam-v7';
-const SHELL = ['./', 'index.html', 'manifest.json', 'icon.svg', 'icon-192.png', 'icon-512.png', 'doa.json'];
+const V = 'islam-v10';
+const SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'doa.json', 'hadits.json', 'kisah.json', 'hadits-bab.json', 'logo.png', 'emblem.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -32,6 +32,12 @@ self.addEventListener('fetch', e => {
     e.respondWith(
       fetch(req).then(res => save(req, res)).catch(() => caches.match(req).then(h => h || Response.error()))
     );
+    return;
+  }
+
+  // Data kitab hadits (besar dan tidak berubah): simpan sekali, pakai lagi
+  if (url.hostname === 'cdn.jsdelivr.net' || url.hostname === 'raw.githubusercontent.com') {
+    e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(res => save(req, res))));
     return;
   }
 

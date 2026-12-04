@@ -1,16 +1,25 @@
 {
-  "name": "Aplikasi Islam",
-  "short_name": "Islam",
+  "name": "Pintu Islam",
+  "short_name": "Pintu Islam",
   "description": "Baca Al-Qur'an dengan terjemahan Indonesia dan audio murottal.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "lang": "id",
-  "background_color": "#1F3D36",
-  "theme_color": "#1F3D36",
+  "background_color": "#F6E7C8",
+  "theme_color": "#1F3C2F",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
-    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }
