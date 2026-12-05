@@ -1,0 +1,374 @@
+{
+"pelajaran": [
+{
+"judul": "Mengenal Islam",
+"isi": [
+"Islam berarti berserah diri kepada Allah dengan mengesakan-Nya, tunduk dengan taat, dan berlepas diri dari syirik. Inilah agama yang dibawa oleh seluruh para nabi.",
+"Sumber utama ajaran Islam adalah Al-Qur'an dan Sunnah Nabi Muhammad ﷺ yang shahih."
+]
+},
+{
+"judul": "Dua kalimat syahadat",
+"isi": [
+"Syahadat adalah pintu masuk Islam. Maknanya: tidak ada sesembahan yang berhak disembah selain Allah, dan Muhammad adalah utusan Allah yang wajib ditaati dan diikuti."
+],
+"dalil": {
+"ar": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+"arti": "Aku bersaksi bahwa tidak ada sesembahan yang berhak disembah selain Allah, dan aku bersaksi bahwa Muhammad adalah utusan Allah."
+}
+},
+{
+"judul": "Rukun Islam",
+"isi": [
+"Lima pilar yang menopang keislaman seseorang."
+],
+"poin": [
+"Syahadat",
+"Mendirikan sholat lima waktu",
+"Menunaikan zakat",
+"Puasa di bulan Ramadhan",
+"Haji ke Baitullah bagi yang mampu"
+],
+"dalil": {
+"ar": "بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَحَجِّ الْبَيْتِ، وَصَوْمِ رَمَضَانَ",
+"arti": "Islam dibangun di atas lima perkara: bersaksi bahwa tidak ada sesembahan selain Allah dan Muhammad adalah utusan Allah, mendirikan sholat, menunaikan zakat, haji ke Baitullah, dan puasa Ramadhan.",
+"sumber": "HR. Bukhari dan Muslim"
+}
+},
+{
+"judul": "Rukun iman",
+"isi": [
+"Enam hal yang wajib diyakini di dalam hati."
+],
+"poin": [
+"Iman kepada Allah",
+"Iman kepada para malaikat",
+"Iman kepada kitab-kitab Allah",
+"Iman kepada para rasul",
+"Iman kepada hari akhir",
+"Iman kepada qadha dan qadar, yang baik maupun yang buruk"
+],
+"dalil": {
+"ar": "أَنْ تُؤْمِنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ",
+"arti": "Engkau beriman kepada Allah, para malaikat-Nya, kitab-kitab-Nya, para rasul-Nya, hari akhir, dan engkau beriman kepada takdir yang baik maupun yang buruk.",
+"sumber": "HR. Muslim (hadits Jibril)"
+}
+},
+{
+"judul": "Ihsan",
+"isi": [
+"Ihsan adalah tingkatan tertinggi dalam beragama: beribadah dengan penuh kesadaran bahwa Allah selalu melihat kita. Ihsan mendorong kita memperbaiki sholat, jujur dalam bekerja, dan menjaga diri saat sendirian."
+],
+"dalil": {
+"ar": "أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ، فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ",
+"arti": "Engkau beribadah kepada Allah seakan-akan engkau melihat-Nya. Jika engkau tidak melihat-Nya, sesungguhnya Dia melihatmu.",
+"sumber": "HR. Muslim"
+}
+},
+{
+"judul": "Tauhid dan surat Al-Ikhlas",
+"isi": [
+"Tauhid adalah mengesakan Allah. Para ulama merinci tiga bagiannya: mengesakan Allah dalam penciptaan dan pengaturan alam, mengesakan-Nya dalam ibadah, dan mengimani nama serta sifat-Nya sebagaimana yang Dia tetapkan.",
+"Surat Al-Ikhlas ringkas namun memuat inti tauhid."
+],
+"dalil": {
+"ar": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+"arti": "Katakanlah (Muhammad), Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. (Allah) tidak beranak dan tidak pula diperanakkan. Dan tidak ada sesuatu yang setara dengan Dia.",
+"sumber": "QS. Al-Ikhlas"
+}
+},
+{
+"judul": "Menjauhi syirik",
+"isi": [
+"Syirik adalah menyekutukan Allah, misalnya berdoa atau menyembelih untuk selain Allah, atau menggantungkan harapan sepenuhnya kepada makhluk. Syirik adalah dosa terbesar. Pintu taubat selalu terbuka selama nyawa belum sampai di tenggorokan."
+]
+},
+{
+"judul": "Adab sehari-hari",
+"isi": [
+"Adab kecil yang membuat hari kita bernilai ibadah."
+],
+"poin": [
+"Memulai pekerjaan dan makan dengan basmalah",
+"Makan, minum, dan menerima sesuatu dengan tangan kanan",
+"Menjawab dan menyebarkan salam",
+"Mendahulukan kaki kanan saat masuk masjid dan kaki kiri saat masuk kamar mandi",
+"Menjaga kebersihan badan, pakaian, dan tempat",
+"Berdoa pada setiap keadaan, sesuai menu Doa dan dzikir"
+]
+},
+{
+"judul": "Akhlak mulia",
+"isi": [
+"Iman tidak lengkap tanpa akhlak. Berbakti kepada orang tua, menyambung silaturahim, jujur, menepati amanah, dan menjaga lisan dari ghibah dan dusta adalah bagian dari agama."
+],
+"dalil": {
+"ar": "وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ",
+"arti": "Dan sesungguhnya engkau (Muhammad) benar-benar berbudi pekerti yang luhur.",
+"sumber": "QS. Al-Qalam: 4"
+}
+},
+{
+"judul": "Puasa, zakat, dan haji",
+"isi": [
+"Puasa Ramadhan: menahan makan, minum, dan hal yang membatalkan dari terbit fajar sampai terbenam matahari, wajib bagi muslim yang baligh, berakal, dan mampu.",
+"Zakat: hak harta yang wajib dikeluarkan kepada yang berhak menerima apabila telah mencapai ketentuan. Ada zakat fitrah dan zakat harta.",
+"Haji: berziarah ke Baitullah di Makkah pada waktu dan dengan tata cara tertentu, wajib sekali seumur hidup bagi yang mampu."
+]
+},
+{
+"judul": "Sumber hukum Islam",
+"isi": [
+"Para ulama merujuk hukum secara berurutan kepada Al-Qur'an, Sunnah, ijma' (kesepakatan ulama), dan qiyas (analogi hukum). Karena itu, bertanya kepada ulama yang berilmu adalah jalan yang aman bagi yang belum mengerti."
+]
+}
+],
+"hijaiyah": [
+[
+"ا",
+"Alif"
+],
+[
+"ب",
+"Ba"
+],
+[
+"ت",
+"Ta"
+],
+[
+"ث",
+"Tsa"
+],
+[
+"ج",
+"Jim"
+],
+[
+"ح",
+"Ha"
+],
+[
+"خ",
+"Kha"
+],
+[
+"د",
+"Dal"
+],
+[
+"ذ",
+"Dzal"
+],
+[
+"ر",
+"Ra"
+],
+[
+"ز",
+"Zai"
+],
+[
+"س",
+"Sin"
+],
+[
+"ش",
+"Syin"
+],
+[
+"ص",
+"Shad"
+],
+[
+"ض",
+"Dhad"
+],
+[
+"ط",
+"Tha"
+],
+[
+"ظ",
+"Zha"
+],
+[
+"ع",
+"'Ain"
+],
+[
+"غ",
+"Ghain"
+],
+[
+"ف",
+"Fa"
+],
+[
+"ق",
+"Qaf"
+],
+[
+"ك",
+"Kaf"
+],
+[
+"ل",
+"Lam"
+],
+[
+"م",
+"Mim"
+],
+[
+"ن",
+"Nun"
+],
+[
+"و",
+"Wau"
+],
+[
+"ه",
+"Ha"
+],
+[
+"ي",
+"Ya"
+]
+],
+"kuis": [
+{
+"q": "Ada berapa rukun Islam?",
+"o": [
+"Empat",
+"Lima",
+"Enam",
+"Tujuh"
+],
+"j": 1,
+"p": "Rukun Islam ada lima: syahadat, sholat, zakat, puasa Ramadhan, dan haji."
+},
+{
+"q": "Ada berapa rukun iman?",
+"o": [
+"Lima",
+"Tujuh",
+"Enam",
+"Delapan"
+],
+"j": 2,
+"p": "Rukun iman ada enam, dimulai dari iman kepada Allah dan diakhiri iman kepada qadha dan qadar."
+},
+{
+"q": "Rukun Islam yang pertama adalah...",
+"o": [
+"Sholat",
+"Dua kalimat syahadat",
+"Zakat",
+"Puasa"
+],
+"j": 1,
+"p": "Syahadat adalah pintu masuk Islam dan rukun yang pertama."
+},
+{
+"q": "Malaikat yang menyampaikan wahyu kepada para nabi adalah...",
+"o": [
+"Mikail",
+"Israfil",
+"Jibril",
+"Izrail"
+],
+"j": 2,
+"p": "Jibril 'alaihis salam adalah malaikat pembawa wahyu."
+},
+{
+"q": "Ada berapa sholat fardhu dalam sehari semalam?",
+"o": [
+"Tiga",
+"Empat",
+"Lima",
+"Enam"
+],
+"j": 2,
+"p": "Subuh, Zuhur, Asar, Magrib, dan Isya."
+},
+{
+"q": "Sholat Magrib dikerjakan sebanyak...",
+"o": [
+"Dua rakaat",
+"Tiga rakaat",
+"Empat rakaat",
+"Lima rakaat"
+],
+"j": 1,
+"p": "Magrib tiga rakaat."
+},
+{
+"q": "Rukun iman yang kelima adalah iman kepada...",
+"o": [
+"Para rasul",
+"Kitab-kitab Allah",
+"Hari akhir",
+"Qadha dan qadar"
+],
+"j": 2,
+"p": "Urutannya: Allah, malaikat, kitab, rasul, hari akhir, qadar."
+},
+{
+"q": "Ihsan artinya beribadah seakan-akan...",
+"o": [
+"Dilihat banyak orang",
+"Melihat Allah, atau yakin Allah melihat kita",
+"Mendapat pahala besar",
+"Dipuji sesama"
+],
+"j": 1,
+"p": "Dalam hadits Jibril, ihsan adalah beribadah seakan melihat Allah, dan jika tidak, yakin Dia melihat kita."
+},
+{
+"q": "Puasa wajib dilakukan pada bulan...",
+"o": [
+"Rajab",
+"Syaban",
+"Ramadhan",
+"Syawal"
+],
+"j": 2,
+"p": "Puasa wajib dikerjakan pada bulan Ramadhan."
+},
+{
+"q": "Anggota wudhu yang dibasuh lebih dulu adalah...",
+"o": [
+"Kedua kaki",
+"Wajah",
+"Kedua tangan",
+"Telinga"
+],
+"j": 1,
+"p": "Setelah berkumur dan memasukkan air ke hidung, wajah dibasuh lebih dulu."
+},
+{
+"q": "Nabi terakhir dalam Islam adalah...",
+"o": [
+"Nabi Isa",
+"Nabi Musa",
+"Nabi Ibrahim",
+"Nabi Muhammad ﷺ"
+],
+"j": 3,
+"p": "Nabi Muhammad ﷺ adalah penutup para nabi."
+},
+{
+"q": "Arti basmalah \"Bismillāh\" adalah...",
+"o": [
+"Segala puji bagi Allah",
+"Dengan nama Allah",
+"Maha Suci Allah",
+"Allah Maha Besar"
+],
+"j": 1,
+"p": "Bismillāh berarti dengan nama Allah."
+}
+]
+}

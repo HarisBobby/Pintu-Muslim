@@ -6,6 +6,12 @@
 <title>Pintu Islam</title>
 <meta name="theme-color" content="#1F3C2F">
 <script>try{var t=JSON.parse(localStorage.getItem("theme"));if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GEMTN7VMW0"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+try{if(JSON.parse(localStorage.getItem("noga")))window["ga-disable-G-GEMTN7VMW0"]=true}catch(e){}
+gtag("js",new Date());gtag("config","G-GEMTN7VMW0",{send_page_view:false});
+</script>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -186,6 +192,77 @@ a.link{color:var(--brass)}
 .dl .mt{margin:0 0 6px;max-width:62ch}
 .dl small{display:block}
 mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 2px;box-shadow:inset 0 -2px 0 var(--gold)}
+
+.gh{scroll-margin-top:72px}
+.row[hidden],.ks[hidden]{display:none}
+.btn[disabled]{opacity:.35;cursor:default}
+.asm-today{text-align:center;margin-top:16px}
+.asm-today .ar{text-align:center;font-size:38px;line-height:1.8;color:var(--brass)}
+.asm-today p{margin:2px 0 0}
+.tbl{margin:8px 0}
+.tbl div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.tbl span{color:var(--muted);font-size:14px;text-align:right}
+.pts{margin:6px 0 10px;padding-left:20px}
+.pts li{margin:6px 0;max-width:62ch}
+.sec h4{margin:16px 0 4px;font-size:16px}
+.dl{margin:12px 0;padding:14px;background:var(--mark);border:1px solid var(--line);border-radius:12px}
+.dl .ar{font-size:calc(26px * var(--fs,1));line-height:2.1}
+.dl p{margin:8px 0 0;max-width:62ch}
+.dl small{display:block;margin-top:6px;color:var(--muted)}
+.hij{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}
+.hij div{text-align:center;padding:10px 4px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.hij .ar{display:block;text-align:center;font-size:34px;line-height:1.5}
+.hij small{color:var(--muted)}
+.opt{display:block;width:100%;margin:8px 0;padding:12px 14px;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.opt.ok{border-color:#2E7D4F;background:rgba(46,125,79,.18)}
+.opt.bad{border-color:#B3402F;background:rgba(179,64,47,.16)}
+#qz small{display:block;color:var(--muted);margin-bottom:6px}
+#qz p{margin:10px 0}
+.amal-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:14px 0 10px}
+.amal-nav .btn{min-width:44px;padding:9px 14px}
+.amal-nav small{display:block;color:var(--muted)}
+.bar2{height:10px;background:var(--line);border-radius:999px;overflow:hidden}
+.bar2 i{display:block;height:100%;background:var(--brass);border-radius:999px;transition:width .25s}
+.chk{display:flex;align-items:center;gap:14px;width:100%;padding:13px 0;background:none;border:0;border-bottom:1px solid var(--line);text-align:left}
+.chk .bx{flex:none;width:26px;height:26px;border:2px solid var(--brass);border-radius:8px;display:grid;place-items:center}
+.chk .bx svg{width:16px;height:16px;stroke:var(--on-pine);fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:0}
+.chk[aria-pressed=true] .bx{background:var(--pine);border-color:var(--gold)}
+.chk[aria-pressed=true] .bx svg{opacity:1}
+.chk[aria-pressed=true] span:last-child{color:var(--muted)}
+.week{display:flex;gap:6px;align-items:flex-end;height:84px;margin:12px 0 0}
+.week div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;height:100%}
+.week i{display:block;width:100%;background:var(--brass);border-radius:6px 6px 2px 2px;min-height:3px;opacity:.85}
+.week small{font-size:11px;color:var(--muted)}
+
+.zk{text-align:center;padding:4px 0 0}
+.zk .ar{text-align:center;font-size:calc(40px * var(--fs,1));line-height:1.9;color:var(--brass);min-height:20px}
+.zk b{display:block;font-size:17px}
+.zk small{display:block;color:var(--muted);max-width:44ch;margin:2px auto 0}
+.tsd{position:relative;width:min(86vw,340px);aspect-ratio:1;margin:14px auto 6px}
+.tsd > svg{position:absolute;inset:0;width:100%;height:100%}
+.tsd .trk{fill:none;stroke:var(--line);stroke-width:6}
+.tsd .prg{fill:none;stroke:var(--brass);stroke-width:6;stroke-linecap:round;transition:stroke-dasharray .18s}
+.tsd #beads circle{fill:var(--line);transition:fill .15s}
+.tsd #beads circle.on{fill:var(--brass)}
+.tsd.done .prg{stroke:var(--gold)}
+.tsd.done #beads circle.on{fill:var(--gold)}
+.dbtn{position:absolute;inset:12.5%;border-radius:50%;border:3px solid var(--gold);background:var(--pine);background:radial-gradient(circle at 50% 28%,color-mix(in srgb,var(--pine) 76%,#7FB596),var(--pine) 72%);color:var(--on-pine);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;box-shadow:0 12px 26px rgba(0,0,0,.24),inset 0 2px 0 rgba(255,255,255,.14);touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;transition:transform .08s,box-shadow .2s}
+.dbtn:active{transform:scale(.965);box-shadow:0 6px 14px rgba(0,0,0,.24),inset 0 2px 0 rgba(255,255,255,.1)}
+.tsd.done .dbtn{box-shadow:0 0 0 7px color-mix(in srgb,var(--gold) 34%,transparent),0 12px 26px rgba(0,0,0,.24),inset 0 2px 0 rgba(255,255,255,.14)}
+.dbtn .stars{position:absolute;inset:14%;width:72%;height:72%;fill:none;stroke:var(--gold);stroke-opacity:.3;stroke-width:.8;pointer-events:none}
+.dbtn .n{position:relative;font-size:clamp(54px,18vw,76px);font-weight:700;font-variant-numeric:tabular-nums;line-height:1}
+.dbtn .of{position:relative;font-size:13px;opacity:.78}
+.dbtn .n.pop{animation:pop .16s}
+@keyframes pop{50%{transform:scale(1.1)}}
+@media (prefers-reduced-motion:reduce){.dbtn,.tsd .prg,.tsd #beads circle,.dbtn .n.pop{transition:none;animation:none}}
+.tsb-msg{min-height:26px;margin:0;text-align:center;font-weight:700;color:var(--brass)}
+.stat3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0 4px}
+.stat3 div{text-align:center;padding:12px 6px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.stat3 b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
+.stat3 small{color:var(--muted);font-size:12.5px}
+.tsb-ctl{display:flex;gap:10px;justify-content:center;margin:14px 0 2px}
+.pill{padding:10px 18px;border:1px solid var(--line);background:var(--surface);border-radius:999px;font-weight:500}
+.adz-st{min-height:22px;margin:8px 0;color:var(--brass);font-weight:500}
 </style>
 </head>
 <body>
@@ -453,6 +530,7 @@ async function showSholat(){
   app.innerHTML = `<div class="next"><small>Sholat berikutnya</small><b id="nn"></b><span id="nc"></span></div>`
     + `<p class="date">${esc(data.date.readable)}, ${esc(h.day)} ${esc(h.month.en)} ${esc(h.year)} H</p>`
     + list.map(p => `<div class="prow" data-k="${p.k}"><span>${p.n}</span><b>${esc(hhmm(t[p.k]))}</b></div>`).join('')
+    + '<p class="note" style="text-align:center"><a class="link" href="#adzan">Atur pengingat adzan</a></p>'
     + `<section class="qibla"><h3>Arah kiblat</h3>`
     + `<svg class="dial" viewBox="0 0 200 200" role="img" aria-label="Penunjuk arah kiblat"><circle cx="100" cy="100" r="92" fill="none" stroke="var(--line)" stroke-width="2"/><g id="arrow"><polygon points="100,26 113,100 100,90 87,100" fill="var(--brass)"/><rect x="93" y="8" width="14" height="14" fill="currentColor"/></g><circle cx="100" cy="100" r="5" fill="currentColor"/></svg>`
     + `<p><b>${Math.round(q)}°</b> dari utara, searah jarum jam</p><p><button class="btn" id="cmp">Aktifkan kompas</button></p><p class="src" id="cn"></p></section>`
@@ -587,10 +665,16 @@ function showKalender(){
 const TILES = [
   ['#quran', "Al-Qur'an", '114 surah, pencarian ayat, murottal', '<path d="M4 5a2 2 0 0 1 2-2h5v16H6a2 2 0 0 0-2 2zM20 5a2 2 0 0 0-2-2h-5v16h5a2 2 0 0 1 2 2z"/>'],
   ['#sholat', 'Waktu sholat', 'Jadwal dan arah kiblat', '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'],
+  ['#adzan', 'Pengingat adzan', 'Notifikasi waktu sholat dan kalender', '<path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21a2 2 0 0 0 4 0"/>'],
   ['#doa', 'Doa dan dzikir', 'Doa harian dan penghitung', '<path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>'],
+  ['#tasbih', 'Tasbih digital', 'Hitung dzikir dengan target dan riwayat', '<circle cx="12" cy="12" r="8" stroke-dasharray="0 3.1416"/><circle cx="12" cy="12" r="3"/>'],
+  ['#amal', 'Amal harian', 'Catat ibadah dan lihat konsistensi', '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8l1.5 1.5L12 7M8 15l1.5 1.5L12 14M14.5 8.5H17M14.5 15.5H17"/>'],
   ['#kalender', 'Kalender Hijriyah', 'Hari besar dan puasa sunnah', '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/>'],
   ['#hadits', 'Hadits', 'Kitab hadits, Arab dan Indonesia', '<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/>'],
   ['#dalil', 'Cari dalil', 'Cari hukum dari ayat dan hadits', '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>'],
+  ['#asmaul', 'Asmaul Husna', '99 nama Allah, arti, dan pencarian', '<rect x="5" y="5" width="14" height="14"/><rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)"/>'],
+  ['#panduan', 'Panduan sholat', 'Wudhu, tata cara, bacaan, dan rakaat', '<path d="M5 20h14M7 20v-8a5 5 0 0 1 10 0v8M12 7V4"/>'],
+  ['#belajar', 'Belajar Islam', 'Dasar agama, hijaiyah, dan kuis', '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/>'],
   ['#kisah', 'Kisah nabi', "25 nabi dalam Al-Qur'an", '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>'],
   ['#tentang', 'Tentang', 'Pembuat, hak cipta, sumber data, dan kontak', '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>']
 ];
@@ -863,6 +947,420 @@ function showDalil(){
   $('#df').onsubmit = e => { e.preventDefault(); const q = $('#dq').value.trim(); if(q) search(q); };
   drawSw();
 }
+
+/* ---------- Asmaul Husna ---------- */
+let asmData;
+const sn = t => norm(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/['’`\-\s]/g, '');
+async function showAsmaul(){
+  const my = ++tok; head('Asmaul Husna', false);
+  if(!asmData){
+    msg('Memuat Asmaul Husna…');
+    try { asmData = await getJSON('asmaul.json'); }
+    catch { if(my === tok) msg('Asmaul Husna belum bisa dimuat. Periksa koneksi internet.', route); return; }
+  }
+  if(my !== tok) return;
+  const n0 = new Date(), doy = Math.floor((n0 - new Date(n0.getFullYear(), 0, 0)) / 864e5), td = asmData[(doy - 1) % asmData.length];
+  app.innerHTML = '<div class="sform"><input id="aq" type="search" placeholder="Cari nama atau arti" aria-label="Cari Asmaul Husna"></div><p id="an" class="msg" hidden>Tidak ada nama yang cocok.</p>'
+    + `<div class="card asm-today"><b>Nama hari ini</b><div class="ar">${esc(td.ar)}</div><p>${esc(td.latin)}, ${esc(td.arti)}</p></div>`
+    + '<div class="dl"><div class="ar">وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَىٰ فَادْعُوهُ بِهَا</div><p>Hanya milik Allah asmaul husna (nama-nama yang terbaik), maka bermohonlah kepada-Nya dengan menyebut nama-nama itu.</p><small>QS. Al-A\'raf: 180</small></div>'
+    + '<div id="al">' + asmData.map(a => `<div class="row" data-s="${esc(sn(a.no + a.latin + a.arti + a.ar))}"><span class="no"><span>${a.no}</span></span><div class="info"><b>${esc(a.latin)}</b><small>${esc(a.arti)}</small></div><div class="ar">${esc(a.ar)}</div></div>`).join('') + '</div>'
+    + '<p class="src">Daftar mengikuti susunan yang umum dikenal. Para ulama berbeda pendapat dalam menyusun 99 nama ini, dan nama Allah tidak terbatas pada jumlah tersebut.</p>';
+  const items = [...document.querySelectorAll('#al .row')];
+  $('#aq').oninput = e => {
+    const q = sn(e.target.value.trim()); let c = 0;
+    items.forEach(r => { const ok = !q || r.dataset.s.includes(q); r.hidden = !ok; if(ok) c++; });
+    $('#an').hidden = c > 0;
+  };
+}
+
+/* ---------- Panduan sholat ---------- */
+let pgData;
+const stp = d => `<article class="doa">${d.judul ? `<h4>${esc(d.judul)}</h4>` : ''}${d.isi ? `<p>${esc(d.isi)}</p>` : ''}${d.ar ? `<div class="ar">${esc(d.ar)}</div>` : ''}${d.latin ? `<p class="lat">${esc(d.latin)}</p>` : ''}${d.arti ? `<p>${esc(d.arti)}</p>` : ''}${d.sumber ? `<small>${esc(d.sumber)}</small>` : ''}</article>`;
+async function showPanduan(){
+  const my = ++tok; head('Panduan sholat', false);
+  if(!pgData){
+    msg('Memuat panduan…');
+    try { pgData = await getJSON('panduan.json'); }
+    catch { if(my === tok) msg('Panduan belum bisa dimuat. Periksa koneksi internet.', route); return; }
+  }
+  if(my !== tok) return;
+  const sec = x => {
+    let b = '';
+    if(x.intro) b += `<p class="note">${esc(x.intro)}</p>`;
+    if(x.tipe === 'langkah'){
+      let k = 0;
+      b += x.langkah.map(d => { let j = d.judul; if(x.id === 'wudhu' && j){ k++; j = k + '. ' + j; } return stp({...d, judul: j}); }).join('');
+    } else if(x.tipe === 'poin'){
+      b += x.bagian.map(g => `<h4>${esc(g.sub)}</h4><ul class="pts">${g.poin.map(t => `<li>${esc(t)}</li>`).join('')}</ul>`).join('');
+    } else if(x.tipe === 'tabel'){
+      b += '<div class="tbl">' + x.baris.map(r => `<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join('') + '</div>';
+      if(x.catatan) b += `<p class="note">${esc(x.catatan)}</p>`;
+    }
+    return `<section class="sec"><h3 class="gh" id="pg-${x.id}">${esc(x.judul)}</h3>${b}</section>`;
+  };
+  app.innerHTML = '<div class="chips">' + pgData.map(x => `<button class="chip" data-t="pg-${x.id}">${esc(x.judul)}</button>`).join('') + '</div>'
+    + '<p class="note">Panduan ringkas sesuai tuntunan yang umum. Lihat <a class="link" href="#sholat">jadwal waktu sholat</a>.</p>'
+    + pgData.map(sec).join('')
+    + '<p class="src">Disusun dari hadits yang dikenal. Praktik dan rincian bacaan dapat berbeda antar mazhab. Pelajari langsung dari ustadz agar bacaan dan gerakan benar.</p>';
+  app.onclick = e => {
+    const b = e.target.closest('.chip'); if(!b || !b.dataset.t) return;
+    const el = document.getElementById(b.dataset.t); if(el) el.scrollIntoView({behavior: 'smooth', block: 'start'});
+  };
+}
+
+/* ---------- Belajar Islam ---------- */
+let blData;
+async function showBelajar(){
+  const my = ++tok; head('Belajar Islam', false);
+  if(!blData){
+    msg('Memuat materi…');
+    try { blData = await getJSON('belajar.json'); }
+    catch { if(my === tok) msg('Materi belum bisa dimuat. Periksa koneksi internet.', route); return; }
+  }
+  if(my !== tok) return;
+  const n = blData.kuis.length;
+  app.innerHTML = '<p class="note">Pelajaran dasar bagi pemula. Ketuk judul untuk membaca.</p>'
+    + blData.pelajaran.map((p, i) => `<details class="ks"><summary>${i + 1}. ${esc(p.judul)}</summary>`
+      + p.isi.map(t => `<p>${esc(t)}</p>`).join('')
+      + (p.poin ? `<ol class="pts">${p.poin.map(t => `<li>${esc(t)}</li>`).join('')}</ol>` : '')
+      + (p.dalil ? `<div class="dl"><div class="ar">${esc(p.dalil.ar)}</div><p>${esc(p.dalil.arti)}</p>${p.dalil.sumber ? `<small>${esc(p.dalil.sumber)}</small>` : ''}</div>` : '')
+      + '</details>').join('')
+    + '<h3 class="gh">Huruf hijaiyah</h3><p class="note">28 huruf dasar bahasa Arab yang dipakai dalam Al-Qur\'an.</p>'
+    + '<div class="hij">' + blData.hijaiyah.map(h => `<div><span class="ar">${esc(h[0])}</span><small>${esc(h[1])}</small></div>`).join('') + '</div>'
+    + '<h3 class="gh">Kuis</h3><div id="qz" class="card"></div>'
+    + '<p class="src">Materi ini ringkasan dasar. Untuk pendalaman, belajarlah kepada guru atau ustadz yang berilmu.</p>';
+  const qbox = $('#qz'); let qs = null;
+  const shuffle = a => { for(let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const intro = () => {
+    const best = store.get('quiz');
+    qbox.innerHTML = `<b>Uji pemahaman</b>${n} soal pilihan ganda tentang dasar-dasar Islam.${best != null ? ` Skor terbaik Anda: ${best} dari ${n}.` : ''}<p><button class="btn" id="qs">Mulai kuis</button></p>`;
+    $('#qs').onclick = start;
+  };
+  const start = () => { qs = {o: shuffle([...Array(n).keys()]), i: 0, s: 0, lock: false}; step(); };
+  const step = () => {
+    if(qs.i >= n){
+      const best = Math.max(store.get('quiz') || 0, qs.s); store.set('quiz', best);
+      qbox.innerHTML = `<b>Selesai</b>Skor Anda ${qs.s} dari ${n}. Skor terbaik: ${best}.<p><button class="btn" id="qs">Ulangi kuis</button></p>`;
+      $('#qs').onclick = start; return;
+    }
+    const k = blData.kuis[qs.o[qs.i]];
+    qbox.innerHTML = `<small>Soal ${qs.i + 1} dari ${n}</small><b>${esc(k.q)}</b>` + k.o.map((t, x) => `<button class="opt" data-x="${x}">${esc(t)}</button>`).join('') + '<div id="qf"></div>';
+  };
+  qbox.onclick = e => {
+    if(!qs) return;
+    if(e.target.closest('#qn')){ qs.i++; qs.lock = false; step(); return; }
+    const b = e.target.closest('.opt'); if(!b || qs.lock) return;
+    qs.lock = true;
+    const k = blData.kuis[qs.o[qs.i]], x = +b.dataset.x, ok = x === k.j;
+    if(ok) qs.s++;
+    qbox.querySelectorAll('.opt').forEach(o => { if(+o.dataset.x === k.j) o.classList.add('ok'); else if(o === b) o.classList.add('bad'); });
+    $('#qf').innerHTML = `<p>${ok ? 'Benar. ' : 'Kurang tepat. '}${esc(k.p)}</p><button class="btn" id="qn">${qs.i + 1 >= n ? 'Lihat skor' : 'Soal berikutnya'}</button>`;
+  };
+  intro();
+}
+
+/* ---------- Pengingat adzan ---------- */
+const ADZ = [['Fajr', 'Subuh'], ['Dhuhr', 'Dzuhur'], ['Asr', 'Ashar'], ['Maghrib', 'Maghrib'], ['Isha', 'Isya']];
+const ADZ_OFF = [[0, 'Tepat waktu'], [5, '5 menit sebelum'], [10, '10 menit sebelum'], [15, '15 menit sebelum']];
+const adzSet = () => Object.assign({on: {Fajr: true, Dhuhr: true, Asr: true, Maghrib: true, Isha: true}, off: 0, notif: false}, store.get('adz') || {});
+const adzNama = k => (ADZ.find(x => x[0] === k) || [k, k])[1];
+async function adzNotify(title, body, tag){
+  const o = {body, icon: 'icon-192.png', badge: 'icon-192.png', tag, renotify: true, vibrate: [200, 100, 200]};
+  try { const r = await navigator.serviceWorker.ready; await r.showNotification(title, o); }
+  catch { try { new Notification(title, o); } catch {} }
+}
+let adzT = [];
+async function armAdzan(){
+  adzT.forEach(clearTimeout); adzT = [];
+  const a = adzSet(), loc = store.get('loc');
+  if(!a.notif || !loc || !('Notification' in window) || Notification.permission !== 'granted') return;
+  let data; try { data = await loadTimes(loc); } catch { return; }
+  const tz = data.meta.timezone, t = data.timings, day = data.date.gregorian.date;
+  const q = new Date().toLocaleTimeString('en-GB', {timeZone: tz, hour12: false}).split(':').map(Number), now = q[0] * 60 + q[1] + q[2] / 60;
+  const fire = (k, key) => {
+    const f = store.get('adzf') || {}; if(f[key]) return;
+    Object.keys(f).forEach(x => { if(!x.startsWith(day)) delete f[x]; }); f[key] = 1; store.set('adzf', f);
+    const n = adzNama(k), cfg = adzSet();
+    adzNotify(cfg.off ? `${n} ${cfg.off} menit lagi` : `Waktu ${n} telah tiba`, `Pukul ${hhmm(t[k])}${loc.name ? ', ' + loc.name : ''}. ${cfg.off ? 'Yuk bersiap sholat.' : 'Yuk sholat tepat waktu.'}`, 'adzan-' + k);
+  };
+  ADZ.forEach(([k]) => {
+    if(!a.on[k]) return;
+    const m = toMin(t[k]); if(m == null) return;
+    const diff = (m - a.off - now) * 60000, key = day + '|' + k;
+    if(diff > 0) adzT.push(setTimeout(() => fire(k, key), diff));
+    else if(diff > -180000) fire(k, key);
+  });
+  adzT.push(setTimeout(armAdzan, Math.max(60000, (1440 + 2 - now) * 60000)));
+}
+const zonedEpoch = (y, mo, d, h, mi, tz) => {
+  const want = Date.UTC(y, mo - 1, d, h, mi); let t = want;
+  for(let i = 0; i < 2; i++){
+    const p = new Intl.DateTimeFormat('en-US', {timeZone: tz, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric'}).formatToParts(new Date(t)).reduce((o, x) => (o[x.type] = +x.value, o), {});
+    t += want - Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute);
+  }
+  return t;
+};
+async function buildIcs(a, loc){
+  const n = new Date(), n2 = new Date(n.getFullYear(), n.getMonth() + 1, 1), rows = [];
+  let tz = 'Asia/Jakarta';
+  for(const [y, m] of [[n.getFullYear(), n.getMonth() + 1], [n2.getFullYear(), n2.getMonth() + 1]]){
+    const r = await getJSON(`https://api.aladhan.com/v1/calendar/${y}/${m}?latitude=${loc.lat}&longitude=${loc.lng}&method=20`);
+    if(r.data && r.data[0]) tz = r.data[0].meta.timezone; rows.push(...(r.data || []));
+  }
+  const fmt = e => new Date(e).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''), esc2 = x => x.replace(/[\\;,]/g, c => '\\' + c);
+  const from = Date.now() - 6e4, to = Date.now() + 30 * 864e5, stamp = fmt(Date.now()), L = [], tr = a.off ? `-PT${a.off}M` : 'PT0S';
+  let cnt = 0;
+  L.push('BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Pintu Islam//Jadwal Sholat//ID', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:Jadwal Sholat');
+  rows.forEach(row => {
+    const g = row.date.gregorian, y = +g.year, mo = +g.month.number, d = +g.day;
+    ADZ.forEach(([k, nm]) => {
+      if(!a.on[k]) return;
+      const m = toMin(row.timings[k]); if(m == null) return;
+      const e = zonedEpoch(y, mo, d, Math.floor(m / 60), m % 60, tz);
+      if(e < from || e > to) return;
+      cnt++;
+      L.push('BEGIN:VEVENT', `UID:${y}${pad(mo)}${pad(d)}-${k}@pintu-islam`, `DTSTAMP:${stamp}`, `DTSTART:${fmt(e)}`, `DTEND:${fmt(e + 10 * 6e4)}`,
+        `SUMMARY:${esc2('Sholat ' + nm)}`, `DESCRIPTION:${esc2('Waktu sholat ' + nm + ' pukul ' + hhmm(row.timings[k]) + '. Jadwal: AlAdhan, metode Kemenag RI.')}`,
+        'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${esc2('Sholat ' + nm)}`, `TRIGGER:${tr}`, 'END:VALARM', 'END:VEVENT');
+    });
+  });
+  L.push('END:VCALENDAR');
+  return {text: L.join('\r\n') + '\r\n', cnt};
+}
+function showAdzan(){
+  ++tok; head('Pengingat adzan', false);
+  const loc = store.get('loc');
+  if(!loc){
+    app.innerHTML = '<div class="msg"><p>Atur lokasi dulu di halaman Waktu sholat agar pengingat sesuai jadwal di tempatmu.</p><a class="btn" href="#sholat" style="display:inline-block;text-decoration:none">Atur lokasi</a></div>';
+    return;
+  }
+  const a = adzSet(), sup = 'Notification' in window;
+  const save = () => store.set('adz', a);
+  const chk = (k, nm, on) => `<button class="chk" data-k="${k}" aria-pressed="${!!on}"><span class="bx">${CHECK}</span><span>${esc(nm)}</span></button>`;
+  app.innerHTML = '<p class="note">Pengingat memakai jadwal Kemenag RI untuk ' + esc(loc.name || 'lokasi Anda') + '.</p>'
+    + '<h3 class="gh">Notifikasi di aplikasi</h3>'
+    + '<p class="note">Tampil tepat waktu selama aplikasi terbuka atau masih berjalan di latar belakang. Jika aplikasi ditutup penuh oleh sistem, notifikasi tidak bisa muncul. Untuk itu pakai kalender di bawah.</p>'
+    + chk('notif', 'Nyalakan notifikasi', a.notif && sup && Notification.permission === 'granted')
+    + '<p class="adz-st" id="ast" role="status">' + (sup ? '' : 'Browser ini belum mendukung notifikasi. Di iPhone, tambahkan aplikasi ke Layar Utama lewat menu Bagikan, lalu buka dari sana.') + '</p>'
+    + '<h3 class="gh">Sholat yang diingatkan</h3>' + ADZ.map(([k, n]) => chk('on-' + k, n, a.on[k])).join('')
+    + '<h3 class="gh">Waktu pengingat</h3><div class="chips wrap" id="ao">' + ADZ_OFF.map(([m, t]) => `<button class="chip" data-o="${m}" aria-pressed="${m === a.off}">${t}</button>`).join('') + '</div>'
+    + '<p><button class="pill" id="atest">Coba notifikasi</button></p>'
+    + '<h3 class="gh">Tetap berbunyi saat aplikasi ditutup</h3>'
+    + '<p class="note">Unduh jadwal 30 hari ke depan sebagai file kalender, lalu buka dan pilih Tambahkan ke Kalender. Alarm kalender berbunyi walau aplikasi tertutup. Sholat dan waktu pengingat mengikuti pilihan di atas. Ulangi unduhan tiap bulan karena jadwal berubah sedikit setiap hari.</p>'
+    + '<p><button class="btn" id="aics">Unduh jadwal kalender (.ics)</button></p><p class="adz-st" id="ics" role="status"></p>'
+    + '<p class="src">Jadwal: AlAdhan, metode Kemenag RI. Selisih 1 sampai 2 menit dari jadwal setempat bisa terjadi.</p>';
+  const st = t => { $('#ast').textContent = t; };
+  app.onclick = async e => {
+    const k = e.target.closest('.chk');
+    if(k){
+      const key = k.dataset.k;
+      if(key === 'notif'){
+        if(!sup){ st('Browser ini belum mendukung notifikasi.'); return; }
+        if(a.notif && Notification.permission === 'granted'){ a.notif = false; st('Notifikasi dimatikan.'); }
+        else {
+          let perm = Notification.permission; if(perm === 'default') perm = await Notification.requestPermission();
+          a.notif = perm === 'granted';
+          st(a.notif ? 'Notifikasi menyala. Biarkan aplikasi tetap terbuka di latar belakang.' : 'Izin notifikasi ditolak. Ubah di pengaturan situs pada browser, lalu coba lagi.');
+        }
+        k.setAttribute('aria-pressed', a.notif);
+      } else { const x = key.slice(3); a.on[x] = !a.on[x]; k.setAttribute('aria-pressed', a.on[x]); }
+      save(); armAdzan(); return;
+    }
+    const o = e.target.closest('#ao .chip');
+    if(o){ a.off = +o.dataset.o; save(); document.querySelectorAll('#ao .chip').forEach(b => b.setAttribute('aria-pressed', +b.dataset.o === a.off)); armAdzan(); return; }
+    if(e.target.closest('#atest')){
+      if(!sup){ st('Browser ini belum mendukung notifikasi.'); return; }
+      let perm = Notification.permission; if(perm === 'default') perm = await Notification.requestPermission();
+      if(perm !== 'granted'){ st('Izin notifikasi ditolak. Ubah di pengaturan situs pada browser.'); return; }
+      await adzNotify('Tes pengingat adzan', 'Notifikasi berfungsi di perangkat ini.', 'adzan-tes'); st('Notifikasi tes dikirim.'); return;
+    }
+    if(e.target.closest('#aics')){
+      const m = $('#ics'); m.textContent = 'Menyiapkan jadwal…';
+      try {
+        const {text, cnt} = await buildIcs(a, loc);
+        if(!cnt){ m.textContent = 'Pilih minimal satu sholat dulu.'; return; }
+        const url = URL.createObjectURL(new Blob([text], {type: 'text/calendar;charset=utf-8'})), l = document.createElement('a');
+        l.href = url; l.download = 'jadwal-sholat.ics'; document.body.appendChild(l); l.click(); l.remove(); setTimeout(() => URL.revokeObjectURL(url), 4000);
+        m.textContent = cnt + ' pengingat siap. Buka file yang terunduh untuk menambahkannya ke kalender.';
+      } catch { m.textContent = 'Jadwal belum bisa diunduh. Periksa koneksi internet lalu coba lagi.'; }
+    }
+  };
+}
+
+/* ---------- Tasbih digital ---------- */
+const ZK = [
+  ['subhanallah', 'Subhanallah', 'سُبْحَانَ اللَّهِ', 'Maha Suci Allah'],
+  ['alhamdulillah', 'Alhamdulillah', 'الْحَمْدُ لِلَّهِ', 'Segala puji bagi Allah'],
+  ['allahuakbar', 'Allahu akbar', 'اللَّهُ أَكْبَرُ', 'Allah Maha Besar'],
+  ['tahlil', 'Laa ilaaha illallah', 'لَا إِلَٰهَ إِلَّا اللَّهُ', 'Tidak ada sesembahan yang berhak disembah selain Allah'],
+  ['istighfar', 'Istighfar', 'أَسْتَغْفِرُ اللَّهَ', 'Aku memohon ampun kepada Allah'],
+  ['hawqalah', 'Hawqalah', 'لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ', 'Tidak ada daya dan kekuatan kecuali dengan pertolongan Allah'],
+  ['sholawat', 'Sholawat', 'اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ', 'Ya Allah, limpahkanlah sholawat kepada Muhammad'],
+  ['bebas', 'Bebas', '', 'Hitung dzikir apa pun yang Anda baca']
+];
+function showTasbih(){
+  ++tok; head('Tasbih digital', false);
+  const st = Object.assign({z: 'subhanallah', t: 33, c: {}, r: {}, v: true, s: false, w: false}, store.get('tsb') || {});
+  const save = () => store.set('tsb', st);
+  const hist = () => store.get('tsbh') || {};
+  const addHist = d => {
+    const h = hist(), k = dkey(new Date()); h[k] = Math.max(0, (h[k] || 0) + d);
+    const ks = Object.keys(h).sort(); while(ks.length > 120) delete h[ks.shift()];
+    store.set('tsbh', h);
+  };
+  const TG = [33, 99, 100, 0], CIRC = 2 * Math.PI * 134;
+  const zk = () => ZK.find(x => x[0] === st.z) || ZK[0];
+  const cnt = () => st.c[st.z] || 0;
+  let beads = [], ac = null, wl = null, msgT;
+  const SW = st.w && 'wakeLock' in navigator;
+  app.innerHTML = '<div class="chips" id="zc">' + ZK.map(x => `<button class="chip" data-z="${x[0]}" aria-pressed="${x[0] === st.z}">${esc(x[1])}</button>`).join('') + '</div>'
+    + '<div class="zk" id="zk"></div>'
+    + '<div class="chips wrap" id="tc" style="justify-content:center">' + TG.map(t => `<button class="chip" data-t="${t}" aria-pressed="${t === st.t}">${t ? 'Target ' + t : 'Tanpa target'}</button>`).join('') + '</div>'
+    + '<div class="tsd" id="tsd"><svg viewBox="0 0 320 320" aria-hidden="true"><circle class="trk" cx="160" cy="160" r="134"/><circle class="prg" id="prg" cx="160" cy="160" r="134" transform="rotate(-90 160 160)"/><g id="beads"></g></svg>'
+    + '<button class="dbtn" id="tap" aria-label="Tambah hitungan"><svg class="stars" viewBox="0 0 100 100" aria-hidden="true"><rect x="22" y="22" width="56" height="56"/><rect x="22" y="22" width="56" height="56" transform="rotate(45 50 50)"/></svg><span class="n" id="n">0</span><span class="of" id="of"></span></button></div>'
+    + '<p class="tsb-msg" id="tm" aria-live="polite"></p>'
+    + '<div class="stat3"><div><b id="sr">0</b><small>Putaran</small></div><div><b id="st">0</b><small>Hari ini</small></div><div><b id="sa">0</b><small>Total</small></div></div>'
+    + '<div class="tsb-ctl"><button class="pill" id="undo">Kurangi satu</button><button class="pill" id="rst">Atur ulang</button></div>'
+    + '<h3 class="gh">Pengaturan</h3>'
+    + `<button class="chk" data-k="v" aria-pressed="${st.v}"><span class="bx">${CHECK}</span><span>Getar saat menghitung</span></button>`
+    + `<button class="chk" data-k="s" aria-pressed="${st.s}"><span class="bx">${CHECK}</span><span>Suara klik lembut</span></button>`
+    + ('wakeLock' in navigator ? `<button class="chk" data-k="w" aria-pressed="${st.w}"><span class="bx">${CHECK}</span><span>Layar tetap menyala</span></button>` : '')
+    + '<h3 class="gh">7 hari terakhir</h3><div class="card" style="margin-top:8px"><div class="week" id="wk" aria-label="Jumlah dzikir 7 hari terakhir"></div></div>'
+    + '<p class="src">Hitungan tiap dzikir tersimpan di perangkat ini. Ingatlah, nilai dzikir ada pada hati yang hadir, bukan banyaknya hitungan.</p>';
+  const buildBeads = () => {
+    const N = st.t || 33, g = $('#beads'); let h = '';
+    for(let i = 0; i < N; i++){ const a = i / N * 2 * Math.PI - Math.PI / 2; h += `<circle cx="${(160 + 150 * Math.cos(a)).toFixed(1)}" cy="${(160 + 150 * Math.sin(a)).toFixed(1)}" r="${N > 60 ? 2.4 : 3.4}"/>`; }
+    g.innerHTML = h; beads = [...g.children];
+  };
+  const stats = () => {
+    const h = hist(), k = dkey(new Date());
+    $('#sr').textContent = st.r[st.z] || 0; $('#st').textContent = h[k] || 0; $('#sa').textContent = Object.values(h).reduce((a, b) => a + b, 0);
+    const wk = [...Array(7)].map((_, i) => { const x = new Date(); x.setDate(x.getDate() - (6 - i)); return {c: h[dkey(x)] || 0, l: HARI[x.getDay()]}; }), mx = Math.max(1, ...wk.map(w => w.c));
+    $('#wk').innerHTML = wk.map(w => `<div><i style="height:${Math.round(w.c / mx * 100)}%" title="${w.c}"></i><small>${w.l}</small></div>`).join('');
+  };
+  const paint = over => {
+    const c = over != null ? over : cnt(), t = st.t, p = t ? c / t : (c % 33) / 33, filled = t ? c : c % 33;
+    $('#n').textContent = c; $('#of').textContent = t ? 'dari ' + t : 'ketuk untuk menghitung';
+    $('#prg').style.strokeDasharray = `${p * CIRC} ${CIRC}`;
+    $('#prg').style.opacity = p > 0 ? 1 : 0;
+    beads.forEach((b, i) => b.classList.toggle('on', i < filled));
+    $('#tsd').classList.toggle('done', over != null);
+    stats();
+  };
+  const setZ = () => {
+    const z = zk();
+    $('#zk').innerHTML = (z[2] ? `<div class="ar">${esc(z[2])}</div>` : '') + `<b>${esc(z[1])}</b><small>${esc(z[3])}</small>`;
+    document.querySelectorAll('#zc .chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.z === st.z));
+    buildBeads(); paint();
+  };
+  const tone = f => {
+    if(!st.s) return;
+    try {
+      ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+      const o = ac.createOscillator(), g = ac.createGain(); o.type = 'sine'; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, ac.currentTime); g.gain.exponentialRampToValueAtTime(0.05, ac.currentTime + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + 0.09);
+      o.connect(g); g.connect(ac.destination); o.start(); o.stop(ac.currentTime + 0.1);
+    } catch {}
+  };
+  const say = t => { const m = $('#tm'); if(!m) return; m.textContent = t; clearTimeout(msgT); msgT = setTimeout(() => { const e = $('#tm'); if(e) e.textContent = ''; }, 2200); };
+  const tap = () => {
+    let c = cnt() + 1, fin = false;
+    if(st.t && c >= st.t){ st.r[st.z] = (st.r[st.z] || 0) + 1; c = 0; fin = true; }
+    st.c[st.z] = c; save(); addHist(1);
+    const n = $('#n'); n.classList.remove('pop'); void n.offsetWidth; n.classList.add('pop');
+    if(fin){
+      paint(st.t); say(`Putaran ${st.r[st.z]} selesai. Alhamdulillah`);
+      if(st.v && navigator.vibrate) navigator.vibrate([50, 40, 50]);
+      tone(990); setTimeout(paint, 650);
+    } else {
+      paint(); if(st.v && navigator.vibrate) navigator.vibrate(12); tone(660);
+    }
+  };
+  const undo = () => {
+    let c = cnt();
+    if(c > 0) c--; else if(st.t && (st.r[st.z] || 0) > 0){ st.r[st.z]--; c = st.t - 1; } else return;
+    st.c[st.z] = c; save(); addHist(-1); paint();
+  };
+  let armed = false;
+  const lock = async () => { try { wl = await navigator.wakeLock.request('screen'); } catch { wl = null; } };
+  const unlock = () => { try { wl && wl.release(); } catch {} wl = null; };
+  const vis = () => { if(document.visibilityState === 'visible' && st.w && !wl) lock(); };
+  document.addEventListener('visibilitychange', vis);
+  compassOff = () => { document.removeEventListener('visibilitychange', vis); unlock(); clearTimeout(msgT); };
+  if(SW) lock();
+  app.onclick = e => {
+    if(e.target.closest('#tap')) return tap();
+    if(e.target.closest('#undo')) return undo();
+    const r = e.target.closest('#rst');
+    if(r){
+      if(!armed){ armed = true; r.textContent = 'Ketuk lagi untuk mengatur ulang'; setTimeout(() => { armed = false; const b = $('#rst'); if(b) b.textContent = 'Atur ulang'; }, 3500); return; }
+      armed = false; st.c[st.z] = 0; st.r[st.z] = 0; save(); r.textContent = 'Atur ulang'; paint(); return;
+    }
+    const z = e.target.closest('#zc .chip'); if(z){ st.z = z.dataset.z; save(); setZ(); return; }
+    const t = e.target.closest('#tc .chip');
+    if(t){
+      st.t = +t.dataset.t; st.c[st.z] = 0; save();
+      document.querySelectorAll('#tc .chip').forEach(b => b.setAttribute('aria-pressed', +b.dataset.t === st.t));
+      buildBeads(); paint(); return;
+    }
+    const k = e.target.closest('.chk'); if(!k) return;
+    const key = k.dataset.k; st[key] = !st[key]; save(); k.setAttribute('aria-pressed', st[key]);
+    if(key === 'w'){ st.w ? lock() : unlock(); }
+  };
+  setZ();
+}
+
+/* ---------- Amal harian ---------- */
+const AMAL = [
+  ['Sholat fardhu', [['subuh', 'Subuh'], ['zuhur', 'Zuhur'], ['asar', 'Asar'], ['magrib', 'Magrib'], ['isya', 'Isya']]],
+  ['Sholat sunnah', [['rawatib', 'Sunnah rawatib'], ['dhuha', 'Dhuha'], ['tahajud', 'Tahajud'], ['witir', 'Witir']]],
+  ['Al-Qur\'an dan dzikir', [['quran', 'Membaca Al-Qur\'an'], ['pagi', 'Dzikir pagi'], ['petang', 'Dzikir petang']]],
+  ['Kebaikan', [['sedekah', 'Sedekah'], ['puasa', 'Puasa sunnah'], ['ortu', 'Berbakti kepada orang tua']]]
+];
+const AMAL_ALL = AMAL.flatMap(g => g[1].map(x => x[0])), AMAL_WAJIB = AMAL[0][1].map(x => x[0]);
+const dkey = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+function showAmal(){
+  ++tok; head('Amal harian', false);
+  let off = 0;
+  const draw = () => {
+    const log = store.get('amal') || {};
+    const d = new Date(); d.setDate(d.getDate() + off);
+    const key = dkey(d), done = new Set(log[key] || []), pct = Math.round(done.size / AMAL_ALL.length * 100);
+    const h = hij(d, store.get('hadj') || 0);
+    const label = off === 0 ? 'Hari ini' : off === -1 ? 'Kemarin' : d.toLocaleDateString('id-ID', {weekday: 'long'});
+    const full = d.toLocaleDateString('id-ID', {day: 'numeric', month: 'long', year: 'numeric'}) + (h ? ', ' + h.d + ' ' + BLN[h.m - 1] + ' ' + h.y + ' H' : '');
+    let streak = 0;
+    for(let i = 0; i < 400; i++){
+      const x = new Date(); x.setDate(x.getDate() - i);
+      const l = log[dkey(x)] || [];
+      if(AMAL_WAJIB.every(id => l.includes(id))) streak++; else if(i > 0) break;
+    }
+    const week = [...Array(7)].map((_, i) => { const x = new Date(); x.setDate(x.getDate() - (6 - i)); const c = (log[dkey(x)] || []).length; return {c, l: HARI[x.getDay()]}; });
+    const dow = d.getDay();
+    app.innerHTML = `<div class="amal-nav"><button class="btn" id="ap" aria-label="Hari sebelumnya">‹</button><div style="text-align:center"><b>${esc(label)}</b><small>${esc(full)}</small></div><button class="btn" id="an" aria-label="Hari berikutnya" ${off >= 0 ? 'disabled' : ''}>›</button></div>`
+      + `<div class="bar2" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div><p class="date" style="margin-top:8px">${done.size} dari ${AMAL_ALL.length} amal · ${pct}%</p>`
+      + ((dow === 1 || dow === 4) ? `<p class="note">Hari ${dow === 1 ? 'Senin' : 'Kamis'} termasuk hari yang disunnahkan untuk berpuasa.</p>` : '')
+      + AMAL.map(g => `<h3 class="gh">${esc(g[0])}</h3>` + g[1].map(([id, nm]) => `<button class="chk" data-id="${id}" aria-pressed="${done.has(id)}"><span class="bx">${CHECK}</span><span>${esc(nm)}</span></button>`).join('')).join('')
+      + `<h3 class="gh">Konsistensi</h3><div class="card" style="margin-top:8px"><b>${streak} hari berturut-turut</b>sholat lima waktu lengkap.<div class="week" aria-label="Amal 7 hari terakhir">${week.map(w => `<div><i style="height:${Math.round(w.c / AMAL_ALL.length * 100)}%"></i><small>${w.l}</small></div>`).join('')}</div></div>`
+      + '<p class="src">Catatan hanya tersimpan di perangkat ini. Niatkan amal karena Allah, bukan untuk dipamerkan.</p>';
+  };
+  app.onclick = e => {
+    if(e.target.closest('#ap')){ off--; draw(); return; }
+    if(e.target.closest('#an')){ if(off < 0){ off++; draw(); } return; }
+    const b = e.target.closest('.chk'); if(!b) return;
+    const d = new Date(); d.setDate(d.getDate() + off);
+    const log = store.get('amal') || {}, key = dkey(d), set = new Set(log[key] || []), id = b.dataset.id;
+    set.has(id) ? set.delete(id) : set.add(id);
+    if(set.size) log[key] = AMAL_ALL.filter(x => set.has(x)); else delete log[key];
+    const ks = Object.keys(log).sort(); while(ks.length > 400) delete log[ks.shift()];
+    store.set('amal', log);
+    if(navigator.vibrate) navigator.vibrate(10);
+    const y = scrollY; draw(); scrollTo(0, y);
+  };
+  draw();
+}
+
 function showTentang(){
   ++tok; head('Tentang', false);
   const SOC = [
@@ -872,24 +1370,30 @@ function showTentang(){
   ];
   app.innerHTML = '<div class="about">'
     + '<p class="cap">Tentang &amp; hak cipta</p>'
-    + "<p><b>Pintu Islam</b><br>Al-Qur'an, sholat, doa, kalender, hadits, dan kisah nabi · Versi 1.0</p>"
+    + "<p><b>Pintu Islam</b><br>Al-Qur'an, sholat, doa, kalender, hadits, kisah nabi, Asmaul Husna, panduan sholat, belajar Islam, amal harian, tasbih digital, dan pengingat adzan · Versi 1.3</p>"
     + '<p>Dibuat oleh Bobby Abdurrahman Haris.</p>'
     + '<p>© 2026 Bobby Abdurrahman Haris. Seluruh hak cipta atas desain, logo, kode, dan susunan aplikasi ini dilindungi.</p>'
     + '<p>Dilarang menyalin, membongkar, menjual kembali, atau mendistribusikan aplikasi ini beserta isinya tanpa izin tertulis dari pembuat.</p>'
     + "<p>Teks Al-Qur'an, hadits, dan data dari sumber di bawah tetap tunduk pada ketentuan pemiliknya masing-masing.</p>"
     + '<p>Aplikasi ini dibuat sebagai sarana belajar dan bukan pengganti bimbingan ulama. Untuk hukum dan penjelasan agama, rujuklah ustadz atau kitab yang terpercaya.</p>'
     + '<p class="cap">Sumber data</p>'
-    + "<p>Al-Qur'an, terjemahan Kemenag RI, dan murottal: Quran.com (cadangan: AlQuran Cloud). Jadwal sholat: AlAdhan dengan metode Kemenag RI. Hadits kitab: hadith-api oleh fawazahmed0. Tanggal Hijriyah: kalender Umm al-Qura. Huruf Arab: Amiri Quran.</p>"
+    + "<p>Al-Qur'an, terjemahan Kemenag RI, dan murottal: Quran.com (cadangan: AlQuran Cloud). Jadwal sholat: AlAdhan dengan metode Kemenag RI. Hadits kitab: hadith-api oleh fawazahmed0. Tanggal Hijriyah: kalender Umm al-Qura. Huruf Arab: Amiri Quran. Asmaul Husna, panduan sholat, dan materi Belajar Islam disusun dari rujukan umum; periksa kembali kepada ustadz atau kitab yang terpercaya.</p>"
     + '<div class="card"><b>Laporan bug &amp; masukan</b>Apabila Anda menemukan bug, galat (error), atau kendala lain saat menggunakan aplikasi ini, atau menemukan kesalahan pada teks Arab, terjemahan, maupun keterangan sumber, silakan hubungi pembuat melalui kanal di bawah ini. Sertakan penjelasan singkat dan tangkapan layar bila memungkinkan agar masalah dapat ditindaklanjuti dengan cepat. Setiap laporan dan masukan sangat dihargai demi penyempurnaan aplikasi.</div>'
     + '<p class="cap">Hubungi pembuat</p><div class="socs">'
     + SOC.map(([n, u, bg, ic]) => `<a class="soc" href="${u}" target="_blank" rel="noopener" aria-label="${n}"><i style="background:${bg}"><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg></i>${n}</a>`).join('')
     + '</div>'
-    + '<p class="cap">Data aplikasi</p><p class="src" style="text-align:left;margin:0 0 10px">Menghapus penanda, terakhir dibaca, pilihan tema dan ukuran huruf, lokasi, dan tanda unduhan di perangkat ini.</p>'
+    + '<p class="cap">Privasi</p><p class="src" style="text-align:left;margin:0 0 10px">Aplikasi ini memakai Google Analytics untuk statistik penggunaan yang anonim, yaitu halaman yang dibuka dan perkiraan wilayah dari alamat IP. Penanda, catatan amal, dan lokasi sholat tetap di perangkat Anda dan tidak dikirim.</p>'
+    + '<button class="rbtn" id="ga"></button>'
+    + '<p class="cap">Data aplikasi</p><p class="src" style="text-align:left;margin:0 0 10px">Menghapus penanda, terakhir dibaca, pilihan tema dan ukuran huruf, lokasi, dan tanda unduhan, catatan amal harian, skor kuis, riwayat tasbih, dan pengaturan pengingat di perangkat ini.</p>'
     + '<button class="rbtn" id="reset">Reset data aplikasi</button></div>';
+  const gaB = $('#ga'), gaOff = () => !!store.get('noga');
+  const gaTxt = () => { gaB.textContent = gaOff() ? 'Statistik dimatikan. Ketuk untuk menyalakan' : 'Statistik menyala. Ketuk untuk mematikan'; };
+  gaB.onclick = () => { const v = !gaOff(); store.set('noga', v); window['ga-disable-G-GEMTN7VMW0'] = v; gaTxt(); };
+  gaTxt();
   const rb = $('#reset'); let armed = false;
   rb.onclick = () => {
     if(!armed){ armed = true; rb.textContent = 'Ketuk lagi untuk menghapus'; setTimeout(() => { armed = false; rb.textContent = 'Reset data aplikasi'; }, 4000); return; }
-    ['last', 'bm', 'fs', 'tj', 'hadj', 'loc', 'times', 'theme', 'dl2', 'goto'].forEach(k => { try { localStorage.removeItem(k); } catch {} });
+    ['last', 'bm', 'fs', 'tj', 'hadj', 'loc', 'times', 'theme', 'dl2', 'goto', 'amal', 'quiz', 'tsb', 'tsbh', 'adz', 'adzf'].forEach(k => { try { localStorage.removeItem(k); } catch {} });
     location.hash = '#'; location.reload();
   };
 }
@@ -918,16 +1422,27 @@ au.onpause = () => pp.textContent = 'Putar';
 au.ontimeupdate = () => { if(au.duration) sk.value = au.currentTime / au.duration * 1000; };
 sk.oninput = () => { if(au.duration) au.currentTime = sk.value / 1000 * au.duration; };
 
+/* ---------- Statistik (Google Analytics) ---------- */
+const GA_NAMA = {'#quran':"Al-Qur'an",'#sholat':'Waktu sholat','#doa':'Doa dan dzikir','#kalender':'Kalender Hijriyah','#hadits':'Hadits','#dalil':'Cari dalil','#kisah':'Kisah nabi','#tentang':'Tentang','#asmaul':'Asmaul Husna','#panduan':'Panduan sholat','#belajar':'Belajar Islam','#amal':'Amal harian','#tasbih':'Tasbih digital','#adzan':'Pengingat adzan'};
+function track(){
+  if(typeof gtag !== 'function') return;
+  const h = location.hash, m = h.match(/^#s(\d+)$/);
+  const t = m ? 'Surah ' + m[1] : (GA_NAMA[h] || 'Beranda');
+  gtag('event', 'page_view', {page_title: t + ' | Pintu Islam', page_location: location.href, page_path: location.pathname + h});
+}
+
 /* ---------- Rute & PWA ---------- */
 function route(){
-  clearInterval(tick); if(compassOff){ compassOff(); compassOff = null; }
+  track(); app.onclick = null; clearInterval(tick); if(compassOff){ compassOff(); compassOff = null; }
   const h = location.hash, m = h.match(/^#s(\d+)$/);
-  h === '#sholat' ? showSholat().catch(e => msg('Terjadi kesalahan: ' + e.message, route)) : h === '#doa' ? showDoa() : h === '#kalender' ? showKalender() : h === '#hadits' ? showHadits() : h === '#dalil' ? showDalil() : h === '#kisah' ? showKisah() : h === '#tentang' ? showTentang() : m ? showSurah(+m[1]) : h === '#quran' ? showList() : showHome();
+  h === '#sholat' ? showSholat().catch(e => msg('Terjadi kesalahan: ' + e.message, route)) : h === '#doa' ? showDoa() : h === '#kalender' ? showKalender() : h === '#hadits' ? showHadits() : h === '#dalil' ? showDalil() : h === '#kisah' ? showKisah() : h === '#tentang' ? showTentang() : h === '#asmaul' ? showAsmaul() : h === '#panduan' ? showPanduan() : h === '#belajar' ? showBelajar() : h === '#amal' ? showAmal() : h === '#tasbih' ? showTasbih() : h === '#adzan' ? showAdzan() : m ? showSurah(+m[1]) : h === '#quran' ? showList() : showHome();
 }
 $('#back').onclick = () => { location.hash = $('#back').dataset.to || '#'; };
 document.documentElement.style.setProperty('--fs', fs);
 addEventListener('hashchange', route);
 route();
+armAdzan();
+addEventListener('visibilitychange', () => { if(!document.hidden) armAdzan(); });
 (() => {
   const sp = $('#splash'); let seen = false;
   try { seen = sessionStorage.getItem('sp') === '1'; sessionStorage.setItem('sp', '1'); } catch {}

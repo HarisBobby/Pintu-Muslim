@@ -1,5 +1,5 @@
-const V = 'islam-v13';
-const SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'doa.json', 'hadits.json', 'kisah.json', 'hadits-bab.json', 'logo.png', 'emblem.png'];
+const V = 'islam-v17';
+const SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'doa.json', 'hadits.json', 'kisah.json', 'hadits-bab.json', 'asmaul.json', 'panduan.json', 'belajar.json', 'logo.png', 'emblem.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -50,4 +50,12 @@ self.addEventListener('fetch', e => {
       })
     );
   }
+});
+
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  e.waitUntil(clients.matchAll({type: 'window', includeUncontrolled: true}).then(list => {
+    for(const c of list){ if('focus' in c) return c.focus(); }
+    return clients.openWindow('./#sholat');
+  }));
 });
