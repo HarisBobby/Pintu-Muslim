@@ -1,5 +1,5 @@
-const V = 'islam-v18';
-const SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'doa.json', 'hadits.json', 'kisah.json', 'hadits-bab.json', 'asmaul.json', 'panduan.json', 'belajar.json', 'dalil-fiqih.json', 'logo.png', 'emblem.png'];
+const V = 'islam-v23';
+const SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'doa.json', 'hadits.json', 'kisah.json', 'hadits-bab.json', 'asmaul.json', 'panduan.json', 'belajar.json', 'dalil-fiqih.json', 'sirah.json', 'logo.png', 'emblem.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

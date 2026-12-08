@@ -100,6 +100,29 @@ main{padding-top:8px}
 .ayah .ah .no{margin:4px 4px 4px 4px}
 .bmb{padding:4px 12px;border:1px solid var(--line);background:none;border-radius:999px;font-size:13px;color:var(--muted)}
 .bmb.on{border-color:var(--brass);color:var(--brass);font-weight:700}
+.vb{padding:4px 12px;border:1px solid var(--pine);background:var(--pine);color:var(--on-pine);border-radius:999px;font-size:13px;font-weight:500}
+.vb.on{background:none;color:var(--brass);border-color:var(--brass);font-weight:700}
+.vmk{display:none}
+#vs.rd{direction:rtl;text-align:justify;text-align-last:right;font-size:calc(30px * var(--fs,1));line-height:2.5;padding:8px 2px 16px}
+#vs.rd .ayah{display:inline;padding:0;border:0;margin:0}
+#vs.rd .ayah .ar{display:inline;font-size:inherit;line-height:inherit;text-align:inherit}
+#vs.rd .ayah .ah,#vs.rd .ayah p,#vs.rd .ayah .tf{display:none}
+#vs.rd .ayah.mark,#vs.rd .ayah.vp{margin:0;padding:0;box-shadow:none;background:var(--mark)}
+#vs.rd .ayah.vp{background:color-mix(in srgb,var(--gold) 38%,transparent)}
+#vs.rd .vmk{display:inline;border:0;background:none;color:var(--brass);font:inherit;font-size:.72em;padding:0 5px;cursor:pointer}
+#vs.nt .ayah p{display:none}
+.tb{padding:4px 12px;border:1px solid var(--line);background:none;border-radius:999px;font-size:13px;color:var(--muted)}
+.tb[aria-expanded=true]{border-color:var(--brass);color:var(--brass);font-weight:700}
+.tf{margin:12px 0 0;padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;font-size:15px;line-height:1.7;white-space:pre-line}
+.tf small{display:block;margin-top:8px;color:var(--muted);font-size:12.5px;white-space:normal}
+.tl{position:relative;margin:8px 0 0 8px;padding:0 0 0 18px;border-left:2px solid var(--gold)}
+.tl article{position:relative;padding:0 0 22px}
+.tl article::before{content:"";position:absolute;left:-26px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--pine);border:2px solid var(--gold)}
+.tl .yr{display:inline-block;font-size:12.5px;font-weight:700;color:var(--brass);letter-spacing:.02em}
+.tl h3{margin:2px 0 4px;font-size:17px}
+.tl p{margin:0 0 4px;max-width:62ch}
+.tl .src{text-align:left;margin:0}
+.ayah.vp{box-shadow:inset 4px 0 0 var(--gold);background:var(--mark);margin:0 -16px;padding:18px 16px 18px 20px}
 .fs{display:flex;justify-content:center;gap:8px;margin-top:12px}
 .fs button{padding:6px 16px;border:1px solid var(--line);background:none;border-radius:8px;font-weight:700}
 .bmrow{display:flex;align-items:center;gap:8px}
@@ -282,6 +305,71 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 2px;box-sh
 .wr em{font-style:normal;font-weight:700;font-size:20px;color:var(--brass);font-variant-numeric:tabular-nums}
 .wr span{display:block;font-weight:600;margin-top:2px}
 .wr small{display:block;margin-top:6px;color:var(--muted);line-height:1.5}
+
+.zgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 6px}
+.zc{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:12px 14px;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.zc svg{width:22px;height:22px;stroke:var(--brass);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.zc b{font-size:15px}
+.zc small{color:var(--muted);font-size:12.5px;line-height:1.35}
+.zc[aria-pressed=true]{background:var(--pine);border-color:var(--gold);color:var(--on-pine)}
+.zc[aria-pressed=true] small{color:inherit;opacity:.8}
+.zc[aria-pressed=true] svg{stroke:var(--gold)}
+.zgrid .zc:last-child:nth-child(odd){grid-column:1/-1}
+.step{display:flex;gap:12px;align-items:center;margin:24px 0 10px}
+.step .sn{flex:none;width:30px;height:30px;border-radius:50%;background:var(--pine);color:var(--on-pine);display:grid;place-items:center;font-weight:700;border:1px solid var(--gold)}
+.step b{display:block;font-size:17px}
+.step small{display:block;color:var(--muted);font-size:13px}
+.panel{padding:2px 16px 12px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.panel .chips{margin-top:12px}
+.res span.badge,.badge{display:inline-block;margin-bottom:8px;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:600;opacity:1;background:rgba(255,255,255,.16)}
+.res.info span.badge{background:var(--line)}
+.step{scroll-margin-top:72px}
+.res.info{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.res.info .badge{background:var(--line)}
+.res.info b{color:var(--brass);font-size:22px}
+.res.no b{opacity:.9}
+.rmeta{margin:12px 0 0;padding-top:10px;border-top:1px solid rgba(255,255,255,.2)}
+.rmeta div{display:flex;justify-content:space-between;gap:12px;padding:3px 0;font-size:14px}
+.rmeta dt{opacity:.8}
+.rmeta dd{margin:0;font-weight:600;text-align:right}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg button{padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--surface);font-weight:600}
+.seg button[aria-pressed=true]{background:var(--pine);color:var(--on-pine);border-color:var(--gold)}
+.grp{margin:8px 0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:0 14px}
+.grp summary{display:flex;justify-content:space-between;align-items:center;padding:14px 0;font-weight:600;cursor:pointer;list-style:none}
+.grp summary::-webkit-details-marker{display:none}
+.grp summary em{font-style:normal;min-width:28px;text-align:center;padding:2px 9px;border-radius:999px;background:var(--line);font-size:13px}
+.grp summary em.on{background:var(--pine);color:var(--on-pine)}
+.grp .stp:last-child{border-bottom:0}
+.stp small{display:block;color:var(--muted);font-size:12.5px}
+.wsel{margin:10px 2px 0;color:var(--muted);font-size:14px;line-height:1.5}
+.wbar{display:flex;height:14px;border-radius:999px;overflow:hidden;margin:14px 0 6px;background:var(--line)}
+.wbar i{display:block;height:100%}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+.wr .amt{display:block;font-size:18px;font-weight:700;margin-top:4px}
+.wr details{margin-top:8px}
+.wr summary{cursor:pointer;color:var(--brass);font-size:13.5px;font-weight:600}
+.wr details p{margin:6px 0 0;color:var(--muted);font-size:14px;line-height:1.5}
+.fab{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);padding:12px 22px;border-radius:999px;background:var(--pine);color:var(--on-pine);border:1px solid var(--gold);box-shadow:0 8px 20px rgba(0,0,0,.3);font-weight:600;z-index:20}
+.fab[hidden]{display:none}
+
+.tsd .kc{position:absolute;inset:12.5%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:2px}
+.tsd .kc b{font-size:clamp(40px,13vw,56px);font-weight:700;font-variant-numeric:tabular-nums;line-height:1;color:var(--brass)}
+.tsd .kc span{font-size:14px}
+.tsd .kc small{color:var(--muted);font-size:12.5px}
+.tsd.done .kc b{color:var(--gold)}
+.mgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:10px}
+.mgrid small{text-align:center;color:var(--muted);font-size:11.5px}
+.mgrid .m{aspect-ratio:1;border-radius:10px;display:grid;place-items:center;font-size:13px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0}
+.mgrid .m1{background:color-mix(in srgb,var(--brass) 22%,var(--surface))}
+.mgrid .m2{background:color-mix(in srgb,var(--brass) 45%,var(--surface))}
+.mgrid .m3{background:color-mix(in srgb,var(--pine) 55%,var(--surface));color:var(--on-pine)}
+.mgrid .m4{background:var(--pine);color:var(--on-pine)}
+.mgrid .m[disabled]{opacity:.4}
+.mgrid .mt{outline:2px solid var(--gold);outline-offset:1px}
+.mgrid .ms{box-shadow:0 0 0 2px var(--brass)}
+.mlegend{display:flex;align-items:center;gap:6px;margin-top:10px;color:var(--muted);font-size:12.5px}
+.mlegend i{width:14px;height:14px;border-radius:4px;border:1px solid var(--line)}
 </style>
 </head>
 <body>
@@ -329,6 +417,14 @@ async function loadSurah(id){
       const u = a.audio_file.audio_url;
       audio = u.startsWith('http') ? u : 'https://audio.qurancdn.com/' + u.replace(/^\/+/, '');
     } catch {}
+    // audio per ayat (Mishari Alafasy); jika daftar tidak bisa dimuat, alamat disusun dari pola berkas Quran.com
+    const pad3 = n => String(n).padStart(3, '0');
+    let vmap = {};
+    try {
+      const r = await getJSON(`${Q}/recitations/${RECITER_ID}/by_chapter/${id}?per_page=300`);
+      (r.audio_files || []).forEach(f => { if(f.url) vmap[f.verse_key] = f.url.startsWith('http') ? f.url : 'https://verses.quran.com/' + f.url.replace(/^\/+/, ''); });
+    } catch {}
+    verses.forEach(v => { v.au = vmap[id + ':' + v.n] || `https://verses.quran.com/Alafasy/mp3/${pad3(id)}${pad3(v.n)}.mp3`; });
     return {verses, audio, src:'Quran.com'};
   } catch {
     const d = await getJSON(`${A}/surah/${id}/editions/quran-uthmani,id.indonesian`);
@@ -337,10 +433,38 @@ async function loadSurah(id){
       let t = a.text;
       // edisi ini menempelkan basmalah di ayat 1 (kecuali Al-Fatihah dan At-Taubah)
       if(a.numberInSurah === 1 && id !== 1 && id !== 9) t = t.split(' ').slice(4).join(' ');
-      return {n:a.numberInSurah, ar:t, tr:tr.ayahs[i].text};
+      return {n:a.numberInSurah, ar:t, tr:tr.ayahs[i].text, au:`https://cdn.islamic.network/quran/audio/128/ar.alafasy/${a.number}.mp3`};
     });
     return {verses, audio:`https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/${id}.mp3`, src:'AlQuran Cloud'};
   }
+}
+
+/* ---------- Tafsir ringkas ---------- */
+let tafRes; const tafCache = {};
+async function loadTafsir(id){
+  if(tafCache[id]) return tafCache[id];
+  let out = null;
+  try {   // utama: tafsir berbahasa Indonesia di Quran.com (utamakan Tafsir Ringkas Kemenag)
+    if(tafRes === undefined){
+      const d = await getJSON(Q + '/resources/tafsirs?language=id');
+      const l = (d.tafsirs || []).filter(t => /indones/i.test(t.language_name || ''));
+      tafRes = l.find(t => /ringkas|kemenag/i.test(t.name || '')) || l[0] || null;
+    }
+    if(!tafRes) throw 0;
+    const map = {}; let page = 1;
+    while(page){
+      const d = await getJSON(`${Q}/tafsirs/${tafRes.id}/by_chapter/${id}?per_page=300&page=${page}`);
+      (d.tafsirs || []).forEach(t => { const n = +String(t.verse_key).split(':')[1]; const x = clean(t.text); if(n && x) map[n] = x; });
+      page = d.pagination?.next_page || 0;
+    }
+    if(!Object.keys(map).length) throw 0;
+    out = {map, src:tafRes.name || 'Quran.com'};
+  } catch {
+    const d = await getJSON(`${A}/surah/${id}/id.jalalayn`);   // cadangan: Tafsir Jalalayn
+    const map = {}; d.data.ayahs.forEach(a => { const x = clean(a.text); if(x) map[a.numberInSurah] = x; });
+    out = {map, src:'Tafsir Jalalayn (AlQuran Cloud)'};
+  }
+  return tafCache[id] = out;
 }
 
 /* ---------- Tampilan ---------- */
@@ -448,11 +572,11 @@ async function showSurah(id){
   if(my !== tok) return;
   const last = store.get('last'), go = store.get('goto'), bm = () => store.get('bm') || [];
   const isBm = n => bm().some(x => x.id == id && x.n == n);
-  app.innerHTML = `<div class="sh"><div class="ar">${esc(c.arab)}</div><h1>${esc(c.latin)}</h1><p>${esc(c.arti)}, ${c.count} ayat, ${c.place === 'makkah' ? 'Makkiyah' : 'Madaniyah'}</p>${data.audio ? '<button class="btn" id="play">Putar murottal</button>' : ''}<div class="fs"><button id="tj" class="tgl" aria-pressed="false">Tajwid: mati</button><button id="fm" aria-label="Perkecil huruf">A−</button><button id="fp" aria-label="Perbesar huruf">A+</button></div></div>`
+  app.innerHTML = `<div class="sh"><div class="ar">${esc(c.arab)}</div><h1>${esc(c.latin)}</h1><p>${esc(c.arti)}, ${c.count} ayat, ${c.place === 'makkah' ? 'Makkiyah' : 'Madaniyah'}</p>${data.audio ? '<button class="btn" id="play">Putar murottal</button>' : ''}<div class="fs"><button id="tj" class="tgl" aria-pressed="false">Tajwid: mati</button><button id="an" class="tgl" aria-pressed="false">Lanjut otomatis: hidup</button><button id="rm" class="tgl" aria-pressed="false">Mode baca: mati</button><button id="tr" class="tgl" aria-pressed="false">Terjemahan: tampil</button><button id="wl" class="tgl" aria-pressed="false" hidden>Layar menyala: mati</button><button id="fm" aria-label="Perkecil huruf">A−</button><button id="fp" aria-label="Perbesar huruf">A+</button></div></div>`
     + '<p class="src" id="tjn" hidden>Tajwid hanya tersedia jika data diambil dari Quran.com. Saat ini yang dipakai sumber cadangan.</p>'
     + `<details id="lg" class="lg" hidden><summary>Keterangan warna</summary><ul>${LEG.map(([l, k]) => `<li><span class="dot" style="background:var(--t-${k})"></span>${esc(l)}</li>`).join('')}</ul><p class="src">Penandaan warna mengikuti data Quran.com.</p></details>`
     + (id != 1 && id != 9 ? '<div class="ar bism">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>' : '')
-    + data.verses.map(v => `<article class="ayah${last && last.id == id && last.n == v.n ? ' mark' : ''}" id="a${v.n}"><div class="ah"><button class="no" data-n="${v.n}" aria-label="Tandai ayat ${v.n} sebagai terakhir dibaca"><span>${v.n}</span></button><button class="bmb${isBm(v.n) ? ' on' : ''}" data-b="${v.n}" aria-pressed="${isBm(v.n)}">${isBm(v.n) ? 'Tersimpan' : 'Simpan'}</button></div><div class="ar">${esc(v.ar)}</div><p>${esc(v.tr)}</p></article>`).join('')
+    + '<p class="src" id="rh" hidden>Mode baca: ayat disusun menyambung seperti mushaf. Ketuk nomor ayat untuk menandai terakhir dibaca. Tombol dengar, simpan, dan tafsir ada di mode biasa.</p><div id="vs">' + data.verses.map(v => `<article class="ayah${last && last.id == id && last.n == v.n ? ' mark' : ''}" id="a${v.n}"><div class="ah"><button class="no" data-n="${v.n}" aria-label="Tandai ayat ${v.n} sebagai terakhir dibaca"><span>${v.n}</span></button><button class="vb" data-v="${v.n}" aria-label="Dengarkan ayat ${v.n}">Dengar</button><button class="tb" data-t="${v.n}" aria-expanded="false" aria-controls="t${v.n}">Tafsir</button><button class="bmb${isBm(v.n) ? ' on' : ''}" data-b="${v.n}" aria-pressed="${isBm(v.n)}">${isBm(v.n) ? 'Tersimpan' : 'Simpan'}</button></div><div class="ar">${esc(v.ar)}</div><button class="vmk" data-n="${v.n}" aria-label="Ayat ${v.n}, ketuk untuk menandai terakhir dibaca">\uFD3F${String(v.n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d])}\uFD3E</button><p>${esc(v.tr)}</p><div class="tf" id="t${v.n}" hidden></div></article>`).join('') + '</div>'
     + `<p class="src">Sumber data: ${data.src}. Terjemahan: Kementerian Agama RI.</p>`;
   const hasTj = data.verses.some(v => v.tj);
   const paint = () => {
@@ -462,9 +586,41 @@ async function showSurah(id){
     $('#lg').hidden = !on; $('#tjn').hidden = !(want && !hasTj);
   };
   paint();
+  const paintView = () => {
+    const rd = !!store.get('rd'), nt = !!store.get('trh'), wk = !!store.get('wl');
+    $('#vs').classList.toggle('rd', rd); $('#vs').classList.toggle('nt', nt && !rd);
+    $('#rm').textContent = 'Mode baca: ' + (rd ? 'hidup' : 'mati'); $('#rm').setAttribute('aria-pressed', rd);
+    $('#tr').textContent = 'Terjemahan: ' + (nt ? 'sembunyi' : 'tampil'); $('#tr').setAttribute('aria-pressed', nt); $('#tr').hidden = rd;
+    $('#rh').hidden = !rd;
+    $('#wl').hidden = !('wakeLock' in navigator); $('#wl').textContent = 'Layar menyala: ' + (wk ? 'hidup' : 'mati'); $('#wl').setAttribute('aria-pressed', wk);
+  };
+  paintView(); if(store.get('wl')) setWake(true);
   if(data.audio) $('#play').onclick = () => playAudio(data.audio, c.latin);
+  const paintAn = () => { const on = store.get('autonext') !== false; $('#an').textContent = 'Lanjut otomatis: ' + (on ? 'hidup' : 'mati'); $('#an').setAttribute('aria-pressed', on); };
+  paintAn();
+  vm = {id, name:c.latin, list:data.verses, i:-1}; syncVerse();
   app.onclick = e => {
-    const n = e.target.closest('.ayah .no');
+    const tb = e.target.closest('.tb');
+    if(tb){
+      const k = +tb.dataset.t, box = $('#t' + k);
+      if(!box.hidden){ box.hidden = true; tb.setAttribute('aria-expanded', false); return; }
+      box.hidden = false; tb.setAttribute('aria-expanded', true);
+      if(box.dataset.ok) return;
+      box.textContent = 'Memuat tafsir…';
+      loadTafsir(id).then(t => {
+        if(my !== tok) return;
+        box.dataset.ok = t.map[k] ? 1 : '';
+        box.innerHTML = t.map[k] ? esc(t.map[k]) + `<small>Sumber: ${esc(t.src)}. Tafsir ringkas membantu memahami arti, bukan pengganti kajian bersama ulama.</small>` : 'Tafsir untuk ayat ini belum tersedia di sumber data.';
+      }).catch(() => { box.textContent = 'Tafsir belum bisa dimuat. Periksa koneksi internet, lalu ketuk Tafsir dua kali untuk mencoba lagi.'; });
+      return;
+    }
+    const vb = e.target.closest('.vb');
+    if(vb){ toggleVerse(+vb.dataset.v); return; }
+    if(e.target.id === 'rm'){ store.set('rd', !store.get('rd')); paintView(); (document.querySelector('.ayah.mark') || $('#vs')).scrollIntoView({block:'center'}); return; }
+    if(e.target.id === 'tr'){ store.set('trh', !store.get('trh')); paintView(); return; }
+    if(e.target.id === 'wl'){ store.set('wl', !store.get('wl')); paintView(); setWake(!!store.get('wl')); return; }
+    if(e.target.id === 'an'){ store.set('autonext', store.get('autonext') === false); paintAn(); return; }
+    const n = e.target.closest('.ayah .no, .ayah .vmk');
     if(n){
       store.set('last', {id, n:+n.dataset.n});
       document.querySelectorAll('.ayah.mark').forEach(x => x.classList.remove('mark'));
@@ -682,7 +838,8 @@ function showKalender(){
 
 /* ---------- Beranda, hadits, kisah, tema ---------- */
 const TILES = [
-  ['#quran', "Al-Qur'an", '114 surah, pencarian ayat, murottal', '<path d="M4 5a2 2 0 0 1 2-2h5v16H6a2 2 0 0 0-2 2zM20 5a2 2 0 0 0-2-2h-5v16h5a2 2 0 0 1 2 2z"/>'],
+  ['#quran', "Al-Qur'an", '114 surah, pencarian ayat, murottal per ayat', '<path d="M4 5a2 2 0 0 1 2-2h5v16H6a2 2 0 0 0-2 2zM20 5a2 2 0 0 0-2-2h-5v16h5a2 2 0 0 1 2 2z"/>'],
+  ['#khatam', 'Target khatam', "Rencana dan catat bacaan Al-Qur'an", '<path d="M4 5a2 2 0 0 1 2-2h5v16H6a2 2 0 0 0-2 2zM20 5a2 2 0 0 0-2-2h-5v16h5a2 2 0 0 1 2 2z"/><path d="M8 8l1.5 1.5L12 7" transform="translate(8 3)"/>'],
   ['#sholat', 'Waktu sholat', 'Jadwal dan arah kiblat', '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'],
   ['#adzan', 'Pengingat adzan', 'Notifikasi waktu sholat dan kalender', '<path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21a2 2 0 0 0 4 0"/>'],
   ['#doa', 'Doa dan dzikir', 'Doa harian dan penghitung', '<path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>'],
@@ -697,6 +854,7 @@ const TILES = [
   ['#panduan', 'Panduan sholat', 'Wudhu, tata cara, bacaan, dan rakaat', '<path d="M5 20h14M7 20v-8a5 5 0 0 1 10 0v8M12 7V4"/>'],
   ['#belajar', 'Belajar Islam', 'Dasar agama, hijaiyah, dan kuis', '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/>'],
   ['#kisah', 'Kisah nabi', "25 nabi dalam Al-Qur'an", '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>'],
+  ['#sirah', 'Sirah dan sahabat', 'Linimasa Rasulullah dan kisah para sahabat', '<path d="M4 12h16M7 12V7M12 12V5M17 12V9"/><circle cx="7" cy="17" r="1.5"/><circle cx="12" cy="17" r="1.5"/><circle cx="17" cy="17" r="1.5"/>'],
   ['#tentang', 'Tentang', 'Pembuat, hak cipta, sumber data, dan kontak', '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>']
 ];
 function showHome(){
@@ -833,6 +991,33 @@ async function showKisah(){
     items.forEach(d => { const ok = !q || d.dataset.s.includes(q); d.hidden = !ok; d.open = !!q && ok; if(ok) n++; });
     $('#kn').hidden = n > 0;
   };
+}
+let sirData, sirTab = 'linimasa';
+async function showSirah(){
+  const my = ++tok; head('Sirah dan sahabat', false);
+  if(!sirData){
+    msg('Memuat…');
+    try { sirData = await getJSON('sirah.json'); }
+    catch { if(my === tok) msg('Data belum bisa dimuat. Periksa koneksi internet.', route); return; }
+  }
+  if(my !== tok) return;
+  const draw = () => {
+    const tl = sirTab === 'linimasa';
+    app.innerHTML = '<div class="chips wrap"><button class="chip" data-k="linimasa" aria-pressed="' + tl + '">Linimasa sirah</button><button class="chip" data-k="sahabat" aria-pressed="' + !tl + '">Kisah sahabat</button></div>'
+      + (tl
+        ? '<p class="note">Perjalanan hidup Rasulullah ﷺ berurutan dari kelahiran hingga wafat. Tahun Masehi bersifat perkiraan.</p><div class="tl">'
+          + sirData.linimasa.map(x => `<article><span class="yr">${esc(x.waktu)}</span><h3>${esc(x.judul)}</h3><p>${esc(x.ringkas)}</p><p class="src">${esc(x.rujukan)}</p></article>`).join('') + '</div>'
+        : '<div class="sform"><input id="sq" type="search" placeholder="Cari nama sahabat" aria-label="Cari sahabat"></div><p id="sn" class="msg" hidden>Tidak ada sahabat yang cocok.</p><div id="sl">'
+          + sirData.sahabat.map(x => `<details class="ks" data-s="${esc(norm(x.nama + ' ' + x.ringkas))}"><summary>${esc(x.nama)}</summary><p>${esc(x.ringkas)}</p><p class="src" style="text-align:left;margin:0 0 14px">${esc(x.rujukan)}</p></details>`).join('') + '</div>')
+      + '<p class="src">Ringkasan disusun dari kitab sirah dan hadits yang dikenal. Rincian tanggal dapat berbeda antarriwayat, jadi periksa kembali kepada ustadz atau kitab rujukan.</p>';
+    if(!tl) $('#sq').oninput = e => {
+      const q = norm(e.target.value.trim()); let n = 0;
+      document.querySelectorAll('#sl .ks').forEach(d => { const ok = !q || d.dataset.s.includes(q); d.hidden = !ok; d.open = !!q && ok; if(ok) n++; });
+      $('#sn').hidden = n > 0;
+    };
+  };
+  app.onclick = e => { const b = e.target.closest('.chip'); if(b){ sirTab = b.dataset.k; draw(); scrollTo(0, 0); } };
+  draw();
 }
 /* ---------- Cari dalil ---------- */
 function matan(t, max){
@@ -1108,71 +1293,92 @@ const fld = (id, label, val, mode, money) => `<label class="fld"><span>${esc(lab
 const moneyFmt = el => { const v = el.value.replace(/\D/g, ''); el.value = v ? (+v).toLocaleString('id-ID') : ''; };
 
 /* ---------- Kalkulator zakat ---------- */
-const ZTAB = [['fitrah', 'Fitrah'], ['hasil', 'Penghasilan'], ['emas', 'Emas dan perak'], ['dagang', 'Tabungan dan dagang'], ['tani', 'Pertanian']];
+const ZTAB = [
+  ['fitrah', 'Zakat fitrah', 'Wajib tiap jiwa di bulan Ramadhan', '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>'],
+  ['hasil', 'Penghasilan', 'Gaji dan pendapatan bulanan', '<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M16 14.5h2"/>'],
+  ['emas', 'Emas dan perak', 'Simpanan emas atau perak', '<path d="M4 18l2-6h12l2 6zM8 12l1.5-5h5L16 12"/>'],
+  ['dagang', 'Tabungan dan dagang', 'Uang, stok, dan piutang', '<path d="M4 9l1.5-5h13L20 9M4 9v10h16V9M4 9a3 3 0 0 0 5 0 3 3 0 0 0 6 0 3 3 0 0 0 5 0"/>'],
+  ['tani', 'Pertanian', 'Padi dan hasil panen', '<path d="M12 21V8M12 8c-2-1-3-3-3-5 2 0 3 1 3 3M12 8c2-1 3-3 3-5-2 0-3 1-3 3M12 13c-2-1-3-3-3-5M12 13c2-1 3-3 3-5"/>']
+];
 const ZD = {fitrah: [['9:103'], ['fitrah']], hasil: [['2:267', '9:103'], ['emas']], emas: [['9:34'], ['emas', 'perak']], dagang: [['2:267'], ['emas']], tani: [['6:141'], ['tani1', 'tani2']]};
 const ZCAT = {
   fitrah: "Besarnya satu sha'. Kemenag dan BAZNAS menetapkan 2,5 kg beras per jiwa, sebagian ulama memakai 3 kg. Jumhur ulama mensyaratkan makanan pokok, sedangkan mazhab Hanafi membolehkan uang. Tunaikan sebelum sholat Id.",
-  hasil: 'Mengacu pada Fatwa MUI No. 3 Tahun 2003 dan ketetapan BAZNAS: nisab setara 85 gram emas per tahun, kadar 2,5%, boleh dibayar tiap bulan. Sebagian ulama berpendapat harus menunggu satu tahun (haul).',
-  emas: 'Nisab emas 85 gram, perak 595 gram, kadar 2,5%, setelah dimiliki satu tahun hijriyah. Perhiasan yang dipakai sewajarnya tidak wajib dizakati menurut jumhur (Syafi\'i, Maliki, Hanbali), sedangkan mazhab Hanafi mewajibkannya.',
+  hasil: 'Mengacu pada Fatwa MUI No. 3 Tahun 2003 dan BAZNAS: nisab setara 85 gram emas per tahun, kadar 2,5%, boleh dibayar tiap bulan. Sebagian ulama berpendapat harus menunggu satu tahun.',
+  emas: "Nisab emas 85 gram, perak 595 gram, kadar 2,5%, setelah dimiliki satu tahun hijriyah. Perhiasan yang dipakai sewajarnya tidak wajib dizakati menurut jumhur (Syafi'i, Maliki, Hanbali), sedangkan mazhab Hanafi mewajibkannya.",
   dagang: 'Uang tunai, tabungan, stok dagangan, dan piutang lancar dikurangi hutang jatuh tempo. Jika mencapai nisab 85 gram emas dan telah satu tahun, zakatnya 2,5%.',
   tani: 'Nisab lima wasaq. BAZNAS menetapkan setara 653 kg gabah kering giling atau 522 kg beras. Ditunaikan saat panen, tanpa menunggu satu tahun.'
 };
+const stepH = (n, t, s) => `<div class="step"><span class="sn">${n}</span><div><b>${esc(t)}</b>${s ? `<small>${esc(s)}</small>` : ''}</div></div>`;
 async function showZakat(){
   const my = ++tok; head('Kalkulator zakat', false);
   try { await loadFiq(); } catch { if(my === tok) msg('Dalil belum bisa dimuat. Periksa koneksi internet.', route); return; }
   if(my !== tok) return;
   const pr = Object.assign({emas: '', perak: '', beras: ''}, store.get('zk') || {});
   const o = {tab: 'fitrah', kg: 2.5, mode: 'kotor', jenis: 'gabah', air: 10, haul: false};
-  const gold = () => fld('pe', 'Harga emas per gram (Rp)', pr.emas ? (+pr.emas).toLocaleString('id-ID') : '', 'numeric', 1) + '<p class="note">Isi dengan harga emas hari ini. Harga berubah tiap hari, jadi tidak diisi otomatis.</p>';
+  const gold = () => fld('pe', 'Harga emas hari ini (Rp per gram)', pr.emas ? (+pr.emas).toLocaleString('id-ID') : '', 'numeric', 1);
   const chip = (g, v, t, on) => `<button class="chip" data-g="${g}" data-v="${v}" aria-pressed="${on}">${esc(t)}</button>`;
   const haulBtn = () => `<button class="chk" data-k="haul" aria-pressed="${o.haul}"><span class="bx">${CHECK}</span><span>Sudah dimiliki satu tahun hijriyah</span></button>`;
   const TABS = {
-    fitrah: () => fld('jiwa', 'Jumlah jiwa yang dizakati', '1') + '<div class="chips wrap">' + chip('kg', 2.5, '2,5 kg per jiwa', o.kg === 2.5) + chip('kg', 3, '3 kg per jiwa', o.kg === 3) + '</div>' + fld('beras', 'Harga beras per kg (Rp)', pr.beras ? (+pr.beras).toLocaleString('id-ID') : '', 'numeric', 1),
-    hasil: () => gold() + fld('gaji', 'Penghasilan per bulan (Rp)', '', 'numeric', 1) + fld('lain', 'Penghasilan lain per bulan (Rp)', '', 'numeric', 1)
+    fitrah: () => fld('jiwa', 'Jumlah jiwa yang dizakati', '1') + '<div class="chips wrap">' + chip('kg', 2.5, '2,5 kg per jiwa', o.kg === 2.5) + chip('kg', 3, '3 kg per jiwa', o.kg === 3) + '</div>' + fld('beras', 'Harga beras per kg (Rp, opsional)', pr.beras ? (+pr.beras).toLocaleString('id-ID') : '', 'numeric', 1),
+    hasil: () => gold() + fld('gaji', 'Penghasilan per bulan (Rp)', '', 'numeric', 1) + fld('lain', 'Penghasilan lain per bulan (Rp, opsional)', '', 'numeric', 1)
       + '<div class="chips wrap">' + chip('mode', 'kotor', 'Dari penghasilan kotor', o.mode === 'kotor') + chip('mode', 'bersih', 'Setelah kebutuhan pokok', o.mode === 'bersih') + '</div>' + (o.mode === 'bersih' ? fld('kebut', 'Kebutuhan pokok per bulan (Rp)', '', 'numeric', 1) : ''),
     emas: () => gold() + fld('ge', 'Emas yang disimpan (gram)', '', 'decimal') + fld('pp', 'Harga perak per gram (Rp, jika punya perak)', pr.perak ? (+pr.perak).toLocaleString('id-ID') : '', 'numeric', 1) + fld('gp', 'Perak yang disimpan (gram)', '', 'decimal') + haulBtn(),
     dagang: () => gold() + fld('kas', 'Uang tunai dan tabungan (Rp)', '', 'numeric', 1) + fld('stok', 'Nilai stok dagangan (Rp)', '', 'numeric', 1) + fld('piut', 'Piutang lancar (Rp)', '', 'numeric', 1) + fld('hut', 'Hutang yang jatuh tempo (Rp)', '', 'numeric', 1) + haulBtn(),
     tani: () => fld('panen', 'Hasil panen (kg)', '', 'decimal') + '<div class="chips wrap">' + chip('jenis', 'gabah', 'Gabah kering giling', o.jenis === 'gabah') + chip('jenis', 'beras', 'Beras', o.jenis === 'beras') + '</div>'
-      + '<div class="chips wrap">' + chip('air', 10, 'Hujan atau mata air (10%)', o.air === 10) + chip('air', 5, 'Disiram atau irigasi berbayar (5%)', o.air === 5) + chip('air', 7.5, 'Campuran (7,5%)', o.air === 7.5) + '</div>'
+      + '<p class="note" style="margin:6px 0 2px">Cara pengairan:</p><div class="chips wrap">' + chip('air', 10, 'Hujan atau mata air (10%)', o.air === 10) + chip('air', 5, 'Disiram atau irigasi berbayar (5%)', o.air === 5) + chip('air', 7.5, 'Campuran (7,5%)', o.air === 7.5) + '</div>'
   };
-  const res = (a, b, c) => `<small>${a}</small><b>${b}</b>${c ? `<span>${c}</span>` : ''}`;
+  const R = (st, badge, title, big, detail, meta) => ({st, badge, title, big, detail, meta});
   const CALC = {
-    fitrah: () => { const t = Math.max(0, dn('jiwa')) * o.kg, hb = mn('beras'); return res('Zakat fitrah', nf(t) + ' kg beras', hb ? 'atau uang senilai ' + rpf(t * hb) : 'Isi harga beras untuk melihat nilai uangnya.'); },
+    fitrah: () => { const j = Math.max(0, dn('jiwa')), t = j * o.kg, hb = mn('beras'); if(!j) return R('info', 'Lengkapi data', 'Zakat fitrah', 'Isi jumlah jiwa', ''); return R('ok', 'Hasil', 'Zakat fitrah', nf(t) + ' kg beras', hb ? 'Atau uang senilai ' + rpf(t * hb) : 'Isi harga beras jika ingin membayar dengan uang.', [['Jumlah jiwa', nf(j, 0)], ['Per jiwa', nf(o.kg) + ' kg']]); },
     hasil: () => {
-      const pe = mn('pe'); if(!pe) return res('Zakat penghasilan', 'Isi harga emas', 'Harga emas dipakai untuk menghitung nisab.');
+      const pe = mn('pe'); if(!pe) return R('info', 'Lengkapi data', 'Zakat penghasilan', 'Isi harga emas', 'Harga emas dipakai untuk menghitung nisab.');
       const base = Math.max(0, mn('gaji') + mn('lain') - (o.mode === 'bersih' ? mn('kebut') : 0)), nb = ZNIS.emas * pe / 12;
-      if(base < nb) return res('Zakat penghasilan', 'Belum wajib', `Nisab per bulan ${rpf(nb)} (85 gram emas dibagi 12). Penghasilan Anda ${rpf(base)}.`);
-      return res('Zakat penghasilan per bulan', rpf(base * ZRATE), `2,5% dari ${rpf(base)}. Setara ${rpf(base * ZRATE * 12)} per tahun.`);
+      const meta = [['Penghasilan dihitung', rpf(base) + ' / bulan'], ['Nisab', rpf(nb) + ' / bulan'], ['Kadar', '2,5%']];
+      if(!base) return R('info', 'Lengkapi data', 'Zakat penghasilan', 'Isi penghasilan', '');
+      if(base < nb) return R('no', 'Belum wajib', 'Zakat penghasilan', 'Rp0', 'Penghasilan belum mencapai nisab (85 gram emas dibagi 12 bulan).', meta);
+      return R('ok', 'Wajib dizakati', 'Zakat penghasilan per bulan', rpf(base * ZRATE), 'Setara ' + rpf(base * ZRATE * 12) + ' per tahun.', meta);
     },
     emas: () => {
-      const pe = mn('pe'), pp = mn('pp'), ge = dn('ge'), gp = dn('gp'); if(!pe && ge) return res('Zakat emas dan perak', 'Isi harga emas', '');
-      let z = 0, l = [];
-      if(ge){ if(ge >= ZNIS.emas){ const v = ge * pe * ZRATE; z += o.haul ? v : 0; l.push(`Emas ${nf(ge)} g mencapai nisab (85 g): ${rpf(v)}`); } else l.push(`Emas ${nf(ge)} g belum mencapai nisab 85 g`); }
-      if(gp){ if(gp >= ZNIS.perak){ if(pp){ const v = gp * pp * ZRATE; z += o.haul ? v : 0; l.push(`Perak ${nf(gp)} g mencapai nisab (595 g): ${rpf(v)}`); } else l.push('Perak mencapai nisab, isi harga perak untuk nilainya'); } else l.push(`Perak ${nf(gp)} g belum mencapai nisab 595 g`); }
-      if(!l.length) return res('Zakat emas dan perak', 'Isi jumlah gram', '');
-      return res('Zakat emas dan perak', o.haul ? rpf(z) : 'Belum wajib', l.join('. ') + (o.haul ? '.' : '. Wajib setelah dimiliki satu tahun hijriyah.'));
+      const pe = mn('pe'), pp = mn('pp'), ge = dn('ge'), gp = dn('gp');
+      if(!ge && !gp) return R('info', 'Lengkapi data', 'Zakat emas dan perak', 'Isi jumlah gram', '');
+      if(ge && !pe) return R('info', 'Lengkapi data', 'Zakat emas dan perak', 'Isi harga emas', 'Harga emas dipakai untuk menghitung zakat.');
+      let z = 0, l = [], meta = [], reach = false;
+      if(ge){ const ok = ge >= ZNIS.emas; meta.push(['Emas', nf(ge) + ' g (nisab 85 g)']); if(ok){ reach = true; z += ge * pe * ZRATE; } else l.push('Emas belum mencapai nisab 85 gram.'); }
+      if(gp){ const ok = gp >= ZNIS.perak; meta.push(['Perak', nf(gp) + ' g (nisab 595 g)']); if(ok){ if(pp){ reach = true; z += gp * pp * ZRATE; } else l.push('Isi harga perak untuk menghitung zakat perak.'); } else l.push('Perak belum mencapai nisab 595 gram.'); }
+      meta.push(['Kadar', '2,5%']);
+      if(!reach) return R('no', 'Belum wajib', 'Zakat emas dan perak', 'Rp0', l.join(' '), meta);
+      if(!o.haul) return R('no', 'Belum wajib', 'Zakat emas dan perak', 'Rp0', 'Sudah mencapai nisab, tetapi wajib setelah dimiliki satu tahun hijriyah. Jika sudah, centang pilihan di atas.', meta);
+      return R('ok', 'Wajib dizakati', 'Zakat emas dan perak', rpf(z), l.join(' '), meta);
     },
     dagang: () => {
-      const pe = mn('pe'); if(!pe) return res('Zakat tabungan dan dagang', 'Isi harga emas', 'Harga emas dipakai untuk menghitung nisab.');
-      const net = Math.max(0, mn('kas') + mn('stok') + mn('piut') - mn('hut')), ns = ZNIS.emas * pe;
-      if(net < ns) return res('Zakat tabungan dan dagang', 'Belum wajib', `Harta bersih ${rpf(net)} belum mencapai nisab ${rpf(ns)}.`);
-      return res('Zakat tabungan dan dagang', o.haul ? rpf(net * ZRATE) : 'Belum wajib', o.haul ? `2,5% dari harta bersih ${rpf(net)}.` : `Harta bersih ${rpf(net)} sudah mencapai nisab. Wajib setelah dimiliki satu tahun hijriyah.`);
+      const pe = mn('pe'), net = Math.max(0, mn('kas') + mn('stok') + mn('piut') - mn('hut'));
+      if(!pe) return R('info', 'Lengkapi data', 'Zakat tabungan dan dagang', 'Isi harga emas', 'Harga emas dipakai untuk menghitung nisab.');
+      if(!net) return R('info', 'Lengkapi data', 'Zakat tabungan dan dagang', 'Isi jumlah harta', '');
+      const ns = ZNIS.emas * pe, meta = [['Harta bersih', rpf(net)], ['Nisab (85 g emas)', rpf(ns)], ['Kadar', '2,5%']];
+      if(net < ns) return R('no', 'Belum wajib', 'Zakat tabungan dan dagang', 'Rp0', 'Harta bersih belum mencapai nisab.', meta);
+      if(!o.haul) return R('no', 'Belum wajib', 'Zakat tabungan dan dagang', 'Rp0', 'Sudah mencapai nisab, tetapi wajib setelah dimiliki satu tahun hijriyah. Jika sudah, centang pilihan di atas.', meta);
+      return R('ok', 'Wajib dizakati', 'Zakat tabungan dan dagang', rpf(net * ZRATE), '', meta);
     },
     tani: () => {
-      const h = dn('panen'), n = o.jenis === 'gabah' ? ZNIS.gabah : ZNIS.beras; if(!h) return res('Zakat pertanian', 'Isi hasil panen', '');
-      if(h < n) return res('Zakat pertanian', 'Belum wajib', `Hasil panen ${nf(h)} kg belum mencapai nisab ${n} kg.`);
-      return res('Zakat pertanian', nf(h * o.air / 100) + ' kg', `${String(o.air).replace('.', ',')}% dari ${nf(h)} kg ${o.jenis}. Tunaikan saat panen.`);
+      const h = dn('panen'), n = o.jenis === 'gabah' ? ZNIS.gabah : ZNIS.beras; if(!h) return R('info', 'Lengkapi data', 'Zakat pertanian', 'Isi hasil panen', '');
+      const meta = [['Hasil panen', nf(h) + ' kg ' + o.jenis], ['Nisab', n + ' kg'], ['Kadar', String(o.air).replace('.', ',') + '%']];
+      if(h < n) return R('no', 'Belum wajib', 'Zakat pertanian', '0 kg', 'Hasil panen belum mencapai nisab.', meta);
+      return R('ok', 'Wajib dizakati', 'Zakat pertanian', nf(h * o.air / 100) + ' kg', 'Tunaikan saat panen, tidak perlu menunggu satu tahun.', meta);
     }
   };
-  app.innerHTML = '<div class="chips" id="zt">' + ZTAB.map(([k, n]) => `<button class="chip" data-t="${k}" aria-pressed="${k === o.tab}">${esc(n)}</button>`).join('') + '</div>'
-    + '<div id="zb"></div><div class="res" id="zr" role="status"></div><p class="note" id="zc"></p><div id="zd"></div>'
+  const resHtml = r => `<div class="res ${r.st}"><span class="badge">${esc(r.badge)}</span><small>${esc(r.title)}</small><b>${esc(r.big)}</b>${r.detail ? `<span>${esc(r.detail)}</span>` : ''}${r.meta ? '<dl class="rmeta">' + r.meta.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('') + '</dl>' : ''}</div>`;
+  app.innerHTML = '<p class="note">Pilih jenis zakat yang ingin dihitung.</p><div class="zgrid" id="zt">' + ZTAB.map(([k, n, d, ic]) => `<button class="zc" data-t="${k}" aria-pressed="${k === o.tab}"><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg><b>${esc(n)}</b><small>${esc(d)}</small></button>`).join('') + '</div>'
+    + stepH(1, 'Isi data') + '<div class="panel" id="zb"></div>'
+    + stepH(2, 'Hasil') + '<div id="zr" role="status"></div><p class="note" id="zc"></p>'
+    + '<details class="ks" id="zdd"><summary>Dasar hukum dari Al-Qur\'an dan hadits</summary><div id="zd"></div></details>'
     + '<p class="src">Alat bantu hitung, bukan fatwa. Untuk kasus khusus tanyakan kepada ustadz atau lembaga zakat resmi seperti BAZNAS dan LAZ. Zakat disalurkan kepada delapan golongan (QS. At-Taubah: 60).</p>';
-  const calc = () => { $('#zr').innerHTML = CALC[o.tab](); };
+  const calc = () => { $('#zr').innerHTML = resHtml(CALC[o.tab]()); };
   const draw = () => {
     const vals = {}; document.querySelectorAll('#zb input').forEach(i => { vals[i.id] = i.value; });
-    $('#zb').innerHTML = TABS[o.tab](); document.querySelectorAll('#zb input').forEach(i => { if(vals[i.id]) i.value = vals[i.id]; }); $('#zc').textContent = ZCAT[o.tab];
-    document.querySelectorAll('#zt .chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === o.tab));
-    const d = ZD[o.tab]; $('#zd').innerHTML = dalilHtml([...d[0], '9:60'], d[1]); bindDalil($('#zd')); calc();
+    $('#zb').innerHTML = TABS[o.tab](); document.querySelectorAll('#zb input').forEach(i => { if(vals[i.id]) i.value = vals[i.id]; });
+    $('#zc').textContent = ZCAT[o.tab];
+    document.querySelectorAll('#zt .zc').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === o.tab));
+    const d = ZD[o.tab]; $('#zd').innerHTML = dalilHtml([...d[0], '9:60'], d[1]).replace('<h3 class="gh">Dalil</h3>', ''); bindDalil($('#zd')); calc();
   };
   app.oninput = e => {
     const el = e.target; if(el.dataset.m) moneyFmt(el);
@@ -1180,7 +1386,7 @@ async function showZakat(){
     calc();
   };
   app.onclick = e => {
-    const t = e.target.closest('#zt .chip'); if(t){ o.tab = t.dataset.t; o.haul = false; draw(); return; }
+    const t = e.target.closest('#zt .zc'); if(t){ o.tab = t.dataset.t; o.haul = false; draw(); $('#zb').previousElementSibling.scrollIntoView({behavior: 'smooth', block: 'start'}); return; }
     const c = e.target.closest('#zb .chip');
     if(c){ const v = c.dataset.v; o[c.dataset.g] = ['kg', 'air'].includes(c.dataset.g) ? +v : v; draw(); return; }
     const h = e.target.closest('.chk'); if(h){ o.haul = !o.haul; h.setAttribute('aria-pressed', o.haul); calc(); }
@@ -1285,60 +1491,83 @@ function faraidh(h){
   return {rows, notes, blocked, aul, radd, left};
 }
 const WF = [
-  ['Pasangan', [['suami', 'Suami', 1, 'P'], ['istri', 'Istri', 4, 'L']]],
-  ['Anak dan cucu', [['ak', 'Anak laki-laki', 20], ['ap', 'Anak perempuan', 20], ['ck', 'Cucu laki-laki (dari anak laki-laki)', 20], ['cp', 'Cucu perempuan (dari anak laki-laki)', 20]]],
-  ['Orang tua, kakek, dan nenek', [['ayah', 'Ayah', 1], ['ibu', 'Ibu', 1], ['kakek', 'Kakek (ayah dari ayah)', 1], ['nenekI', 'Nenek dari ibu', 1], ['nenekA', 'Nenek dari ayah', 1]]],
-  ['Saudara', [['sk', 'Saudara laki-laki kandung', 20], ['sp', 'Saudari kandung', 20], ['sak', 'Saudara laki-laki seayah', 20], ['sap', 'Saudari seayah', 20], ['sik', 'Saudara laki-laki seibu', 20], ['sip', 'Saudari seibu', 20]]]
+  ['Pasangan', [['suami', 'Suami', 1, 'P', ''], ['istri', 'Istri', 4, 'L', '']]],
+  ['Anak dan cucu', [['ak', 'Anak laki-laki', 20, '', ''], ['ap', 'Anak perempuan', 20, '', ''], ['ck', 'Cucu laki-laki', 20, '', 'dari anak laki-laki'], ['cp', 'Cucu perempuan', 20, '', 'dari anak laki-laki']]],
+  ['Orang tua, kakek, dan nenek', [['ayah', 'Ayah', 1, '', ''], ['ibu', 'Ibu', 1, '', ''], ['kakek', 'Kakek', 1, '', 'ayah dari ayah'], ['nenekI', 'Nenek dari ibu', 1, '', 'ibu dari ibu'], ['nenekA', 'Nenek dari ayah', 1, '', 'ibu dari ayah']]],
+  ['Saudara', [['sk', 'Saudara laki-laki kandung', 20, '', 'satu ayah dan satu ibu'], ['sp', 'Saudari kandung', 20, '', 'satu ayah dan satu ibu'], ['sak', 'Saudara laki-laki seayah', 20, '', 'beda ibu'], ['sap', 'Saudari seayah', 20, '', 'beda ibu'], ['sik', 'Saudara laki-laki seibu', 20, '', 'beda ayah'], ['sip', 'Saudari seibu', 20, '', 'beda ayah']]]
 ];
 const WNAMA = {suami: 'Suami', istri: 'Istri', ak: 'Anak laki-laki', ap: 'Anak perempuan', ck: 'Cucu laki-laki', cp: 'Cucu perempuan', ayah: 'Ayah', ibu: 'Ibu', kakek: 'Kakek', nenekI: 'Nenek dari ibu', nenekA: 'Nenek dari ayah', sk: 'Saudara laki-laki kandung', sp: 'Saudari kandung', sak: 'Saudara laki-laki seayah', sap: 'Saudari seayah', sik: 'Saudara laki-laki seibu', sip: 'Saudari seibu'};
+const WCOL = ['#1F3C2F', '#B08A2E', '#6E9C86', '#B0745A', '#6B7FA6', '#9C6C8C', '#8A8F3A', '#B8566B', '#4F8C9C'];
 async function showWaris(){
   const my = ++tok; head('Kalkulator waris', false);
   try { await loadFiq(); } catch { if(my === tok) msg('Dalil belum bisa dimuat. Periksa koneksi internet.', route); return; }
   if(my !== tok) return;
   const S = {jk: 'L', n: {}};
-  const row = (k, l, mx, sx) => `<div class="stp" data-r="${k}" ${sx ? `data-sx="${sx}"` : ''}><span>${esc(l)}</span><div><button data-f="${k}" data-d="-1" aria-label="Kurangi ${esc(l)}">−</button><b id="v-${k}">0</b><button data-f="${k}" data-d="1" aria-label="Tambah ${esc(l)}">+</button></div></div>`;
-  app.innerHTML = '<p class="note">Hitung pembagian warisan menurut faraidh. Pilih ahli waris yang masih hidup saat pewaris wafat, lalu tekan Hitung.</p>'
-    + '<h3 class="gh">Yang meninggal</h3><div class="chips" id="wj"><button class="chip" data-j="L" aria-pressed="true">Laki-laki</button><button class="chip" data-j="P" aria-pressed="false">Perempuan</button></div>'
-    + WF.map(([g, items]) => `<h3 class="gh">${esc(g)}</h3>` + items.map(([k, l, mx, sx]) => row(k, l, mx, sx)).join('')).join('')
-    + '<h3 class="gh">Harta (opsional)</h3>'
-    + fld('harta', 'Total harta peninggalan (Rp)', '', 'numeric', 1) + fld('hutang', 'Hutang almarhum (Rp)', '', 'numeric', 1) + fld('jenazah', 'Biaya pengurusan jenazah (Rp)', '', 'numeric', 1) + fld('wasiat', 'Wasiat kepada bukan ahli waris (Rp)', '', 'numeric', 1)
-    + '<p><button class="btn" id="whit">Hitung pembagian</button></p><div id="wr" role="status"></div>'
-    + dalilHtml(['4:11', '4:12', '4:176'], ['alhiqu', 'wasiat', 'wasiat_waris', 'cucu', 'nenek', 'beda_agama'])
-    + '<p class="src">Memakai faraidh klasik dan mengasumsikan semua ahli waris muslim, tanpa penghalang (membunuh pewaris atau beda agama), tanpa janin, dan tanpa ahli waris yang hilang. Kerabat jauh (paman, keponakan, dan lainnya) tidak dihitung. Di Indonesia, Pengadilan Agama merujuk Kompilasi Hukum Islam yang antara lain mengenal ahli waris pengganti (Pasal 185), wasiat wajibah, dan radd (Pasal 193). Hasil ini alat bantu, bukan putusan. Konfirmasikan kepada ahli faraidh atau Pengadilan Agama.</p>';
-  bindDalil(app);
+  const row = ([k, l, mx, sx, hint]) => `<div class="stp" data-r="${k}" ${sx ? `data-sx="${sx}"` : ''}><span>${esc(l)}${hint ? `<small>${esc(hint)}</small>` : ''}</span><div><button data-f="${k}" data-d="-1" aria-label="Kurangi ${esc(l)}">−</button><b id="v-${k}">0</b><button data-f="${k}" data-d="1" aria-label="Tambah ${esc(l)}">+</button></div></div>`;
+  app.innerHTML = '<div class="card"><b>Hitung pembagian warisan</b>Pilih siapa yang meninggal, tandai ahli waris yang masih hidup, lalu hasil muncul otomatis di bagian Hasil.</div>'
+    + stepH(1, 'Siapa yang meninggal?')
+    + '<div class="seg" id="wj"><button data-j="L" aria-pressed="true">Laki-laki</button><button data-j="P" aria-pressed="false">Perempuan</button></div>'
+    + stepH(2, 'Ahli waris yang masih hidup', 'Ketuk + untuk menambah. Lewati yang tidak ada.')
+    + WF.map(([g, items], i) => `<details class="grp" ${i < 3 ? 'open' : ''}><summary><span>${esc(g)}</span><em id="gc-${i}">0</em></summary>${items.map(row).join('')}</details>`).join('')
+    + '<p class="wsel" id="wsel"></p>'
+    + stepH(3, 'Harta peninggalan', 'Boleh dikosongkan jika hanya ingin melihat pecahan.')
+    + '<div class="panel">' + fld('harta', 'Total harta peninggalan (Rp)', '', 'numeric', 1) + fld('hutang', 'Hutang almarhum (Rp)', '', 'numeric', 1) + fld('jenazah', 'Biaya pengurusan jenazah (Rp)', '', 'numeric', 1) + fld('wasiat', 'Wasiat kepada bukan ahli waris (Rp)', '', 'numeric', 1) + '</div>'
+    + stepH(4, 'Hasil') + '<div id="wr" role="status"></div>'
+    + '<details class="ks" id="wdd"><summary>Dasar hukum dari Al-Qur\'an dan hadits</summary><div id="wd"></div></details>'
+    + '<p class="src">Memakai faraidh klasik dan mengasumsikan semua ahli waris muslim, tanpa penghalang (membunuh pewaris atau beda agama), tanpa janin, dan tanpa ahli waris yang hilang. Kerabat jauh (paman, keponakan, dan lainnya) tidak dihitung. Di Indonesia, Pengadilan Agama merujuk Kompilasi Hukum Islam yang antara lain mengenal ahli waris pengganti (Pasal 185), wasiat wajibah, dan radd (Pasal 193). Hasil ini alat bantu, bukan putusan. Konfirmasikan kepada ahli faraidh atau Pengadilan Agama.</p>'
+    + '<button class="fab" id="wfab" hidden>Lihat hasil ↓</button>';
+  $('#wd').innerHTML = dalilHtml(['4:11', '4:12', '4:176'], ['alhiqu', 'wasiat', 'wasiat_waris', 'cucu', 'nenek', 'beda_agama']).replace('<h3 class="gh">Dalil</h3>', ''); bindDalil($('#wd'));
+  let picked = 0, lastText = '';
+  const hit = () => {
+    const box = $('#wr'), h = {}; Object.keys(WNAMA).forEach(k => { h[k] = S.n[k] || 0; });
+    if(S.jk === 'L') h.suami = 0; else h.istri = 0;
+    picked = Object.values(h).reduce((a, b) => a + b, 0); lastText = '';
+    if(!picked){ box.innerHTML = '<div class="res info"><span class="badge">Belum ada data</span><small>Pembagian</small><b>Pilih ahli waris</b><span>Ketuk + pada langkah 2. Hasil muncul di sini.</span></div>'; return; }
+    const r = faraidh(h);
+    if(r.warn){ box.innerHTML = `<div class="res info"><span class="badge">Perlu ahli faraidh</span><small>Kasus khusus</small><span style="margin-top:6px">${esc(r.warn)}</span></div>`; return; }
+    const harta = mn('harta'), hut = mn('hutang'), jen = mn('jenazah'), was0 = mn('wasiat');
+    let net = null, info = '';
+    if(harta){
+      const b = Math.max(0, harta - hut - jen), was = Math.min(was0, Math.floor(b / 3)); net = b - was;
+      if(was0 > was) info = `Wasiat dibatasi sepertiga harta bersih (${rpf(was)}). Selebihnya hanya sah dengan izin seluruh ahli waris.`;
+    }
+    const head2 = net != null
+      ? `<div class="res"><span class="badge">Hasil</span><small>Harta yang dibagi kepada ahli waris</small><b>${rpf(net)}</b><span>${hut + jen + mn('wasiat') ? 'Setelah dikurangi hutang, biaya jenazah, dan wasiat.' : 'Seluruh harta peninggalan.'}</span></div>`
+      : `<div class="res"><span class="badge">Hasil</span><small>Pembagian</small><b>${r.rows.length} penerima</b><span>Isi harta pada langkah 3 untuk melihat nominal rupiah.</span></div>`;
+    const bar = '<div class="wbar" aria-hidden="true">' + r.rows.map((x, i) => `<i style="width:${(fval(x.final) * 100).toFixed(2)}%;background:${WCOL[i % WCOL.length]}"></i>`).join('') + '</div>';
+    const cards = r.rows.map((x, i) => {
+      const per = x.n > 1 ? `per orang ${fstr(fdiv(x.final, FR(x.n)))}` : '';
+      const amt = net != null ? `<span class="amt">${rpf(net * fval(x.final))}</span>${x.n > 1 ? `<small>per orang ${rpf(net * fval(x.final) / x.n)}</small>` : ''}` : '';
+      return `<div class="wr"><div class="wh"><b><i class="dot" style="background:${WCOL[i % WCOL.length]}"></i>${esc(x.label)}${x.n > 1 ? ' (' + x.n + ' orang)' : ''}</b><em>${fstr(x.final)}</em></div>${amt}<small>${(fval(x.final) * 100).toFixed(2).replace('.', ',')}% dari harta${per ? ', ' + per : ''}</small><details><summary>Mengapa bagian ini?</summary><p>${esc(x.reason)}</p></details></div>`;
+    }).join('');
+    box.innerHTML = head2 + (info ? `<p class="note">${esc(info)}</p>` : '') + bar + cards
+      + (r.blocked.length ? `<p class="note">Tidak mendapat bagian (terhalang oleh ahli waris yang lebih dekat): ${r.blocked.map(k => esc(WNAMA[k])).join(', ')}.</p>` : '')
+      + r.notes.map(t => `<p class="note">${esc(t)}</p>`).join('')
+      + '<div class="tsb-ctl"><button class="pill" id="wcopy">Salin hasil</button><button class="pill" id="wreset">Atur ulang</button></div><p class="adz-st" id="wmsg" role="status"></p>';
+    lastText = 'Pembagian waris (faraidh)\n' + (net != null ? 'Harta yang dibagi: ' + rpf(net) + '\n' : '') + r.rows.map(x => `${x.label}${x.n > 1 ? ' (' + x.n + ' orang)' : ''}: ${fstr(x.final)}${net != null ? ' = ' + rpf(net * fval(x.final)) : ''}`).join('\n') + '\n\nDihitung dengan Pintu Islam. Alat bantu, bukan putusan.';
+  };
   const sync = () => {
     document.querySelectorAll('.stp').forEach(r => { const sx = r.dataset.sx; r.hidden = !!sx && sx !== S.jk; });
-    document.querySelectorAll('#wj .chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.j === S.jk));
+    document.querySelectorAll('#wj button').forEach(b => b.setAttribute('aria-pressed', b.dataset.j === S.jk));
     Object.keys(WNAMA).forEach(k => { const e = $('#v-' + k); if(e) e.textContent = S.n[k] || 0; });
+    const names = [];
+    WF.forEach(([g, items], i) => { let c = 0; items.forEach(([k, l, mx, sx]) => { if(sx && sx !== S.jk) return; const v = S.n[k] || 0; c += v; if(v) names.push(v > 1 ? `${l} (${v})` : l); }); const e = $('#gc-' + i); e.textContent = c; e.classList.toggle('on', c > 0); });
+    $('#wsel').textContent = names.length ? 'Dipilih: ' + names.join(', ') + '.' : '';
+    hit();
   };
-  const hit = () => {
-    const h = {}; Object.keys(WNAMA).forEach(k => { h[k] = S.n[k] || 0; });
-    if(S.jk === 'L') h.suami = 0; else h.istri = 0;
-    const r = faraidh(h), box = $('#wr');
-    if(r.err){ box.innerHTML = `<p class="msg">${esc(r.err)}</p>`; return; }
-    if(r.warn){ box.innerHTML = `<div class="res"><small>Perlu ahli faraidh</small><span>${esc(r.warn)}</span></div>`; return; }
-    const harta = mn('harta'), hut = mn('hutang'), jen = mn('jenazah'), was0 = mn('wasiat');
-    let net = null, was = 0, info = '';
-    if(harta){
-      const b = Math.max(0, harta - hut - jen); was = Math.min(was0, Math.floor(b / 3)); net = b - was;
-      if(was0 > was) info += `Wasiat dibatasi sepertiga harta bersih (${rpf(was)}). Selebihnya hanya sah dengan izin seluruh ahli waris. `;
-      info += `Harta yang dibagi: ${rpf(net)}` + (hut + jen + was ? ` (setelah hutang, biaya jenazah, dan wasiat)` : '') + '.';
-    }
-    box.innerHTML = (info ? `<p class="note">${esc(info)}</p>` : '') + r.rows.map(x => {
-      const per = x.n > 1 ? ` · per orang ${fstr(fdiv(x.final, FR(x.n)))}` : '';
-      const amt = net != null ? `<span>${rpf(net * fval(x.final))}${x.n > 1 ? ` (per orang ${rpf(net * fval(x.final) / x.n)})` : ''}</span>` : '';
-      return `<div class="wr"><div class="wh"><b>${esc(x.label)}${x.n > 1 ? ' (' + x.n + ' orang)' : ''}</b><em>${fstr(x.final)}</em></div>${amt}<small>${(fval(x.final) * 100).toFixed(2).replace('.', ',')}%${per}. ${esc(x.reason)}</small></div>`;
-    }).join('')
-      + (r.blocked.length ? `<p class="note">Tidak mendapat bagian (terhalang): ${r.blocked.map(k => esc(WNAMA[k])).join(', ')}.</p>` : '')
-      + r.notes.map(t => `<p class="note">${esc(t)}</p>`).join('');
-    $('#wr').scrollIntoView({behavior: 'smooth', block: 'start'});
-  };
-  app.oninput = e => { if(e.target.dataset.m) moneyFmt(e.target); };
-  app.onclick = e => {
-    const j = e.target.closest('#wj .chip'); if(j){ S.jk = j.dataset.j; if(S.jk === 'L') S.n.suami = 0; else S.n.istri = 0; sync(); return; }
+  const io = new IntersectionObserver(en => { const f = $('#wfab'); if(f) f.hidden = en[0].isIntersecting || !picked; }, {threshold: 0.05});
+  io.observe($('#wr')); compassOff = () => io.disconnect();
+  app.oninput = e => { if(e.target.dataset.m){ moneyFmt(e.target); hit(); } };
+  app.onclick = async e => {
+    const j = e.target.closest('#wj button'); if(j){ S.jk = j.dataset.j; if(S.jk === 'L') S.n.suami = 0; else S.n.istri = 0; sync(); return; }
     const b = e.target.closest('.stp button');
     if(b){ const k = b.dataset.f, mx = WF.flatMap(g => g[1]).find(x => x[0] === k)[2]; S.n[k] = Math.max(0, Math.min(mx, (S.n[k] || 0) + +b.dataset.d)); sync(); return; }
-    if(e.target.closest('#whit')) hit();
+    if(e.target.closest('#wfab')){ $('#wr').scrollIntoView({behavior: 'smooth', block: 'start'}); return; }
+    if(e.target.closest('#wreset')){ S.n = {}; ['harta', 'hutang', 'jenazah', 'wasiat'].forEach(i => { $(`#${i}`).value = ''; }); sync(); scrollTo({top: 0, behavior: 'smooth'}); return; }
+    if(e.target.closest('#wcopy')){
+      const m = $('#wmsg'); try { await navigator.clipboard.writeText(lastText); m.textContent = 'Hasil disalin.'; }
+      catch { try { const t = document.createElement('textarea'); t.value = lastText; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); m.textContent = 'Hasil disalin.'; } catch { m.textContent = 'Tidak bisa menyalin di browser ini.'; } }
+    }
   };
   sync();
 }
@@ -1594,6 +1823,94 @@ function showTasbih(){
   setZ();
 }
 
+/* ---------- Target khatam Al-Qur'an ---------- */
+const KH_TOTAL = 604;
+const dparse = k => new Date(k + 'T00:00:00');
+const dadd = (k, n) => { const d = dparse(k); d.setDate(d.getDate() + n); return dkey(d); };
+const ddiff = (a, b) => Math.round((dparse(b) - dparse(a)) / 864e5);
+const tglID = d => d.toLocaleDateString('id-ID', {day: 'numeric', month: 'long', year: 'numeric'});
+function khStats(kh){
+  const t = dkey(new Date()), log = kh.log || {};
+  const total = Object.values(log).reduce((a, b) => a + b, 0), read = Math.min(KH_TOTAL, kh.base + total);
+  const tr = log[t] || 0, el = Math.max(0, ddiff(kh.start, t)), left = Math.max(1, kh.days - el);
+  const before = Math.min(KH_TOTAL, kh.base + total - tr), target = Math.max(1, Math.ceil((KH_TOTAL - before) / left));
+  const rem = KH_TOTAL - read, pace = (read - kh.base) / (el + 1);
+  let streak = 0; for(let i = 0; i < 400; i++){ if((log[dadd(t, -i)] || 0) > 0) streak++; else if(i > 0) break; }
+  return {t, read, tr, el, left, target, rem, pace, streak, late: el >= kh.days, deadline: dadd(kh.start, kh.days - 1)};
+}
+const khMarkAmal = () => {
+  const log = store.get('amal') || {}, k = dkey(new Date()), set = new Set(log[k] || []);
+  if(set.has('quran')) return; set.add('quran'); log[k] = AMAL_ALL.filter(x => set.has(x)); store.set('amal', log);
+};
+function showKhatam(){
+  ++tok; head('Target khatam', false);
+  let kh = store.get('kh'), curEdit = false;
+  const est = () => { const n = Math.max(1, Math.min(730, Math.round(dn('hari')) || 0)), b = curEdit ? kh.base : Math.max(0, Math.min(603, Math.round(dn('mulai')) || 0)); const e = $('#khe'); if(e) e.textContent = dn('hari') ? `Sekitar ${Math.ceil((KH_TOTAL - b) / n)} halaman per hari.` : ''; };
+  const setup = edit => {
+    curEdit = edit;
+    app.innerHTML = '<div class="card"><b>Rencanakan khatam Al-Qur\'an</b>Tentukan target waktu, lalu catat halaman yang Anda baca tiap hari. Aplikasi menghitung target harian untuk Anda.</div>'
+      + stepH(1, 'Berapa hari target khatam?', 'Contoh: 30 hari untuk satu bulan Ramadhan.')
+      + '<div class="panel"><div class="chips wrap">' + [30, 60, 90, 180].map(n => `<button class="chip" data-n="${n}">${n} hari</button>`).join('') + '</div>'
+      + fld('hari', 'Jumlah hari', edit ? kh.days : 30, 'numeric') + '<p class="note" id="khe"></p></div>'
+      + (edit ? '' : stepH(2, 'Sudah sampai halaman berapa?', 'Isi 0 jika baru mulai. Memakai mushaf standar 604 halaman.') + '<div class="panel">' + fld('mulai', 'Halaman terakhir yang sudah dibaca', 0, 'numeric') + '</div>')
+      + `<p><button class="btn" id="khgo">${edit ? 'Simpan target' : 'Mulai target'}</button>${edit ? ' <button class="pill" id="khbatal">Batal</button>' : ''}</p>`;
+    est();
+  };
+  let delArmed = false;
+  const draw = () => {
+    kh = store.get('kh'); if(!kh) return setup(false);
+    const s = khStats(kh), pct = s.read / KH_TOTAL, done = s.read >= KH_TOTAL;
+    const juz = Math.min(30, Math.floor(s.read / (KH_TOTAL / 30)) + 1), jf = Math.floor(s.read / (KH_TOTAL / 30));
+    const week = [...Array(7)].map((_, i) => { const k = dadd(s.t, i - 6); return {c: (kh.log || {})[k] || 0, l: HARI[dparse(k).getDay()]}; }), mx = Math.max(1, ...week.map(w => w.c));
+    let beads = ''; for(let i = 0; i < 30; i++){ const a = i / 30 * 2 * Math.PI - Math.PI / 2; beads += `<circle class="${i < jf ? 'on' : ''}" cx="${(160 + 150 * Math.cos(a)).toFixed(1)}" cy="${(160 + 150 * Math.sin(a)).toFixed(1)}" r="3.6"/>`; }
+    const C = 2 * Math.PI * 134;
+    const ring = `<div class="tsd ${done ? 'done' : ''}" style="width:min(74vw,290px)"><svg viewBox="0 0 320 320" aria-hidden="true"><circle class="trk" cx="160" cy="160" r="134"/><circle class="prg" cx="160" cy="160" r="134" transform="rotate(-90 160 160)" style="stroke-dasharray:${pct * C} ${C};opacity:${pct > 0 ? 1 : 0}"/><g id="beads">${beads}</g></svg><div class="kc"><b>${Math.round(pct * 100)}%</b><span>${s.read} dari ${KH_TOTAL} halaman</span><small>${done ? 'Khatam' : 'Juz ke-' + juz + ' (perkiraan)'}</small></div></div>`;
+    let body;
+    if(done){
+      const last = Object.keys(kh.log || {}).sort().pop() || s.t;
+      body = `<div class="res"><span class="badge">Alhamdulillah</span><small>Target tercapai</small><b>Khatam Al-Qur'an</b><span>Selesai dalam ${ddiff(kh.start, last) + 1} hari sejak ${tglID(dparse(kh.start))}. Jangan lupa berdoa setelah khatam, lihat menu Doa dan dzikir.</span></div><p><button class="btn" id="khbaru">Mulai khatam baru</button></p>`;
+    } else {
+      const tp = Math.min(1, s.tr / s.target);
+      const eta = s.pace > 0 ? dadd(s.t, Math.ceil(s.rem / s.pace)) : null;
+      body = `<div class="res"><span class="badge">Target hari ini</span><small>${s.late ? 'Target waktu sudah lewat. Sisa dikejar secepatnya.' : `Hari ke-${s.el + 1} dari ${kh.days}`}</small><b>${s.target} halaman</b><span>Sudah dibaca hari ini: ${s.tr} halaman${s.tr >= s.target ? '. Target hari ini tercapai.' : ''}</span><div class="bar2" style="margin-top:12px;background:rgba(255,255,255,.2)"><i style="width:${tp * 100}%"></i></div></div>`
+        + '<p class="note" style="margin:12px 0 6px">Catat bacaan hari ini (halaman):</p><div class="tsb-ctl" style="margin-top:0">' + [[-1, '−1'], [1, '+1'], [5, '+5'], [10, '+10']].map(([n, t]) => `<button class="pill" data-a="${n}">${t}</button>`).join('') + '</div>'
+        + `<div class="stat3"><div><b>${s.rem}</b><small>Sisa halaman</small></div><div><b>${s.late ? 0 : s.left}</b><small>Sisa hari</small></div><div><b>${s.streak}</b><small>Hari beruntun</small></div></div>`
+        + `<p class="note">${s.late ? '' : `Batas target: ${tglID(dparse(s.deadline))}. `}${eta ? `Dengan kecepatan sekarang, perkiraan khatam ${tglID(dparse(eta))}.` : 'Catat bacaan pertama Anda untuk melihat perkiraan khatam.'}</p>`;
+    }
+    app.innerHTML = ring + body
+      + '<h3 class="gh">7 hari terakhir</h3><div class="card" style="margin-top:8px"><div class="week" aria-label="Halaman dibaca 7 hari terakhir">' + week.map(w => `<div><i style="height:${Math.round(w.c / mx * 100)}%" title="${w.c} halaman"></i><small>${w.l}</small></div>`).join('') + '</div></div>'
+      + '<p style="margin-top:14px"><a class="link" href="#quran">Buka Al-Qur\'an</a></p>'
+      + '<div class="tsb-ctl" style="justify-content:flex-start"><button class="pill" id="khubah">Ubah target waktu</button><button class="pill" id="khdel">Hapus target</button></div>'
+      + '<p class="src">Memakai perkiraan mushaf standar 604 halaman, sekitar 20 halaman per juz. Mencatat bacaan otomatis mencentang Membaca Al-Qur\'an di Amal harian.</p>';
+  };
+  app.oninput = est;
+  app.onclick = e => {
+    const c = e.target.closest('#khc .chip, .panel .chip[data-n]'); if(c){ $('#hari').value = c.dataset.n; est(); return; }
+    if(e.target.closest('#khbatal')){ draw(); return; }
+    if(e.target.closest('#khgo')){
+      const days = Math.max(1, Math.min(730, Math.round(dn('hari')) || 30));
+      kh = curEdit ? {...kh, days} : {start: dkey(new Date()), days, base: Math.max(0, Math.min(603, Math.round(dn('mulai')) || 0)), log: {}};
+      store.set('kh', kh); curEdit = false; draw(); return;
+    }
+    const a = e.target.closest('[data-a]');
+    if(a){
+      kh = store.get('kh'); const s = khStats(kh), cur = s.tr, n = +a.dataset.a;
+      const nv = Math.max(0, Math.min(cur + n, cur + (KH_TOTAL - s.read)));
+      kh.log = kh.log || {}; if(nv) kh.log[s.t] = nv; else delete kh.log[s.t];
+      store.set('kh', kh); if(nv > 0) khMarkAmal();
+      const y = scrollY; draw(); scrollTo(0, y); return;
+    }
+    if(e.target.closest('#khubah')){ setup(true); return; }
+    if(e.target.closest('#khbaru')){ store.set('kh', null); draw(); return; }
+    const d = e.target.closest('#khdel');
+    if(d){
+      if(!delArmed){ delArmed = true; d.textContent = 'Ketuk lagi untuk menghapus'; setTimeout(() => { delArmed = false; const b = $('#khdel'); if(b) b.textContent = 'Hapus target'; }, 3500); return; }
+      delArmed = false; store.set('kh', null); draw();
+    }
+  };
+  draw();
+}
+
 /* ---------- Amal harian ---------- */
 const AMAL = [
   ['Sholat fardhu', [['subuh', 'Subuh'], ['zuhur', 'Zuhur'], ['asar', 'Asar'], ['magrib', 'Magrib'], ['isya', 'Isya']]],
@@ -1622,14 +1939,23 @@ function showAmal(){
     }
     const week = [...Array(7)].map((_, i) => { const x = new Date(); x.setDate(x.getDate() - (6 - i)); const c = (log[dkey(x)] || []).length; return {c, l: HARI[x.getDay()]}; });
     const dow = d.getDay();
+    const yy = d.getFullYear(), mm = d.getMonth(), first = new Date(yy, mm, 1).getDay(), dim = new Date(yy, mm + 1, 0).getDate(), tk = dkey(new Date());
+    let mg = '<div class="mgrid">' + HARI.map(h => `<small>${h}</small>`).join('') + '<span></span>'.repeat(first);
+    for(let i = 1; i <= dim; i++){
+      const k = dkey(new Date(yy, mm, i)), c = (log[k] || []).length, lv = c ? Math.min(4, Math.ceil(c / AMAL_ALL.length * 4)) : 0;
+      mg += `<button class="m m${lv}${k === tk ? ' mt' : ''}${k === key ? ' ms' : ''}" data-day="${k}" ${k > tk ? 'disabled' : ''} aria-label="${i} ${d.toLocaleDateString('id-ID', {month: 'long'})}, ${c} amal">${i}</button>`;
+    }
+    mg += '</div><div class="mlegend">Sedikit<i style="background:var(--surface)"></i><i style="background:color-mix(in srgb,var(--brass) 22%,var(--surface))"></i><i style="background:color-mix(in srgb,var(--brass) 45%,var(--surface))"></i><i style="background:color-mix(in srgb,var(--pine) 55%,var(--surface))"></i><i style="background:var(--pine)"></i>Banyak</div>';
     app.innerHTML = `<div class="amal-nav"><button class="btn" id="ap" aria-label="Hari sebelumnya">‹</button><div style="text-align:center"><b>${esc(label)}</b><small>${esc(full)}</small></div><button class="btn" id="an" aria-label="Hari berikutnya" ${off >= 0 ? 'disabled' : ''}>›</button></div>`
       + `<div class="bar2" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div><p class="date" style="margin-top:8px">${done.size} dari ${AMAL_ALL.length} amal · ${pct}%</p>`
       + ((dow === 1 || dow === 4) ? `<p class="note">Hari ${dow === 1 ? 'Senin' : 'Kamis'} termasuk hari yang disunnahkan untuk berpuasa.</p>` : '')
       + AMAL.map(g => `<h3 class="gh">${esc(g[0])}</h3>` + g[1].map(([id, nm]) => `<button class="chk" data-id="${id}" aria-pressed="${done.has(id)}"><span class="bx">${CHECK}</span><span>${esc(nm)}</span></button>`).join('')).join('')
       + `<h3 class="gh">Konsistensi</h3><div class="card" style="margin-top:8px"><b>${streak} hari berturut-turut</b>sholat lima waktu lengkap.<div class="week" aria-label="Amal 7 hari terakhir">${week.map(w => `<div><i style="height:${Math.round(w.c / AMAL_ALL.length * 100)}%"></i><small>${w.l}</small></div>`).join('')}</div></div>`
+      + `<h3 class="gh">${esc(d.toLocaleDateString('id-ID', {month: 'long', year: 'numeric'}))}</h3><div class="card" style="margin-top:8px">${mg}</div>`
       + '<p class="src">Catatan hanya tersimpan di perangkat ini. Niatkan amal karena Allah, bukan untuk dipamerkan.</p>';
   };
   app.onclick = e => {
+    const mday = e.target.closest('.m'); if(mday && !mday.disabled){ off = ddiff(dkey(new Date()), mday.dataset.day); draw(); scrollTo({top: 0, behavior: 'smooth'}); return; }
     if(e.target.closest('#ap')){ off--; draw(); return; }
     if(e.target.closest('#an')){ if(off < 0){ off++; draw(); } return; }
     const b = e.target.closest('.chk'); if(!b) return;
@@ -1654,14 +1980,14 @@ function showTentang(){
   ];
   app.innerHTML = '<div class="about">'
     + '<p class="cap">Tentang &amp; hak cipta</p>'
-    + "<p><b>Pintu Islam</b><br>Al-Qur'an, sholat, doa, kalender, hadits, kisah nabi, Asmaul Husna, panduan sholat, belajar Islam, amal harian, tasbih digital, pengingat adzan, serta kalkulator zakat dan waris · Versi 1.4</p>"
+    + "<p><b>Pintu Islam</b><br>Al-Qur'an, sholat, doa, kalender, hadits, kisah nabi, Asmaul Husna, panduan sholat, belajar Islam, amal harian, tasbih digital, pengingat adzan, kalkulator zakat dan waris, target khatam, tafsir ringkas per ayat, sirah dan kisah sahabat, serta mode baca yang nyaman · Versi 1.8</p>"
     + '<p>Dibuat oleh Bobby Abdurrahman Haris.</p>'
     + '<p>© 2026 Bobby Abdurrahman Haris. Seluruh hak cipta atas desain, logo, kode, dan susunan aplikasi ini dilindungi.</p>'
     + '<p>Dilarang menyalin, membongkar, menjual kembali, atau mendistribusikan aplikasi ini beserta isinya tanpa izin tertulis dari pembuat.</p>'
     + "<p>Teks Al-Qur'an, hadits, dan data dari sumber di bawah tetap tunduk pada ketentuan pemiliknya masing-masing.</p>"
     + '<p>Aplikasi ini dibuat sebagai sarana belajar dan bukan pengganti bimbingan ulama. Untuk hukum dan penjelasan agama, rujuklah ustadz atau kitab yang terpercaya.</p>'
     + '<p class="cap">Sumber data</p>'
-    + "<p>Al-Qur'an, terjemahan Kemenag RI, dan murottal: Quran.com (cadangan: AlQuran Cloud). Jadwal sholat: AlAdhan dengan metode Kemenag RI. Hadits kitab: hadith-api oleh fawazahmed0. Tanggal Hijriyah: kalender Umm al-Qura. Huruf Arab: Amiri Quran. Asmaul Husna, panduan sholat, dan materi Belajar Islam disusun dari rujukan umum; periksa kembali kepada ustadz atau kitab yang terpercaya.</p>"
+    + "<p>Al-Qur'an, terjemahan Kemenag RI, dan murottal per ayat: Quran.com (cadangan: AlQuran Cloud). Tafsir ringkas: Quran.com, dengan cadangan Tafsir Jalalayn dari AlQuran Cloud. Jadwal sholat: AlAdhan dengan metode Kemenag RI. Hadits kitab: hadith-api oleh fawazahmed0. Tanggal Hijriyah: kalender Umm al-Qura. Huruf Arab: Amiri Quran. Asmaul Husna, panduan sholat, materi Belajar Islam, linimasa sirah, dan kisah sahabat disusun dari rujukan umum; periksa kembali kepada ustadz atau kitab yang terpercaya.</p>"
     + '<div class="card"><b>Laporan bug &amp; masukan</b>Apabila Anda menemukan bug, galat (error), atau kendala lain saat menggunakan aplikasi ini, atau menemukan kesalahan pada teks Arab, terjemahan, maupun keterangan sumber, silakan hubungi pembuat melalui kanal di bawah ini. Sertakan penjelasan singkat dan tangkapan layar bila memungkinkan agar masalah dapat ditindaklanjuti dengan cepat. Setiap laporan dan masukan sangat dihargai demi penyempurnaan aplikasi.</div>'
     + '<p class="cap">Hubungi pembuat</p><div class="socs">'
     + SOC.map(([n, u, bg, ic]) => `<a class="soc" href="${u}" target="_blank" rel="noopener" aria-label="${n}"><i style="background:${bg}"><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg></i>${n}</a>`).join('')
@@ -1677,7 +2003,7 @@ function showTentang(){
   const rb = $('#reset'); let armed = false;
   rb.onclick = () => {
     if(!armed){ armed = true; rb.textContent = 'Ketuk lagi untuk menghapus'; setTimeout(() => { armed = false; rb.textContent = 'Reset data aplikasi'; }, 4000); return; }
-    ['last', 'bm', 'fs', 'tj', 'hadj', 'loc', 'times', 'theme', 'dl2', 'goto', 'amal', 'quiz', 'tsb', 'tsbh', 'adz', 'adzf', 'zk'].forEach(k => { try { localStorage.removeItem(k); } catch {} });
+    ['last', 'bm', 'fs', 'tj', 'hadj', 'loc', 'times', 'theme', 'dl2', 'goto', 'amal', 'quiz', 'tsb', 'tsbh', 'adz', 'adzf', 'zk', 'kh'].forEach(k => { try { localStorage.removeItem(k); } catch {} });
     location.hash = '#'; location.reload();
   };
 }
@@ -1696,18 +2022,59 @@ applyTheme();
 
 /* ---------- Audio ---------- */
 const au = $('#au'), pl = $('#player'), pp = $('#pp'), sk = $('#sk');
+let wlock = null;   // layar tetap menyala saat membaca (jika didukung peramban)
+async function setWake(on){
+  try {
+    if(on && 'wakeLock' in navigator && !wlock){ wlock = await navigator.wakeLock.request('screen'); wlock.addEventListener('release', () => { wlock = null; }); }
+    else if(!on && wlock){ await wlock.release(); wlock = null; }
+  } catch {}
+}
+document.addEventListener('visibilitychange', () => { if(document.visibilityState === 'visible' && store.get('wl') && /^#s\d+$/.test(location.hash)) setWake(true); });
+let vm = null, nxt = null;   // vm: surah yang sedang dibuka; ayat yang diputar ditandai dengan vm.i
 function playAudio(url, title){
+  if(vm) vm.i = -1; syncVerse();
   au.src = url; $('#pt').textContent = title; pl.hidden = false; document.body.classList.add('has-player');
   au.play().catch(() => {});
 }
+function syncVerse(){
+  document.querySelectorAll('.ayah.vp').forEach(x => x.classList.remove('vp'));
+  document.querySelectorAll('.vb.on').forEach(b => { b.classList.remove('on'); b.textContent = 'Dengar'; });
+  if(!vm || vm.i < 0 || location.hash !== '#s' + vm.id) return;
+  const n = vm.list[vm.i].n, el = $('#a' + n);
+  if(!el) return;
+  el.classList.add('vp');
+  const b = el.querySelector('.vb');
+  if(b){ b.classList.add('on'); b.textContent = au.paused ? 'Putar' : 'Jeda'; }
+}
+function playVerse(i){
+  const v = vm.list[i]; vm.i = i; vm.playing = vm.id;
+  au.src = v.au; $('#pt').textContent = vm.name + ', ayat ' + v.n;
+  pl.hidden = false; document.body.classList.add('has-player');
+  au.play().catch(() => {});
+  const nv = vm.list[i + 1];
+  if(nv){ nxt = new Audio(); nxt.preload = 'auto'; nxt.src = nv.au; }   // siapkan ayat berikutnya
+  syncVerse();
+  $('#a' + v.n)?.scrollIntoView({block:'center', behavior:'smooth'});
+}
+function toggleVerse(n){
+  const i = vm.list.findIndex(v => v.n === n);
+  if(i < 0) return;
+  if(vm.i === i && au.src && !au.ended){ au.paused ? au.play().catch(() => {}) : au.pause(); return; }
+  playVerse(i);
+}
 pp.onclick = () => au.paused ? au.play().catch(() => {}) : au.pause();
-au.onplay = () => pp.textContent = 'Jeda';
-au.onpause = () => pp.textContent = 'Putar';
+au.onplay = () => { pp.textContent = 'Jeda'; syncVerse(); };
+au.onpause = () => { pp.textContent = 'Putar'; syncVerse(); };
+au.onended = () => {
+  if(vm && vm.i >= 0 && vm.playing === vm.id && store.get('autonext') !== false && vm.i + 1 < vm.list.length) playVerse(vm.i + 1);
+  else { if(vm) vm.i = -1; syncVerse(); }
+};
+au.onerror = () => { if(au.src) $('#pt').textContent = 'Audio belum bisa diputar. Periksa koneksi.'; };
 au.ontimeupdate = () => { if(au.duration) sk.value = au.currentTime / au.duration * 1000; };
 sk.oninput = () => { if(au.duration) au.currentTime = sk.value / 1000 * au.duration; };
 
 /* ---------- Statistik (Google Analytics) ---------- */
-const GA_NAMA = {'#quran':"Al-Qur'an",'#sholat':'Waktu sholat','#doa':'Doa dan dzikir','#kalender':'Kalender Hijriyah','#hadits':'Hadits','#dalil':'Cari dalil','#kisah':'Kisah nabi','#tentang':'Tentang','#asmaul':'Asmaul Husna','#panduan':'Panduan sholat','#belajar':'Belajar Islam','#amal':'Amal harian','#tasbih':'Tasbih digital','#adzan':'Pengingat adzan','#zakat':'Kalkulator zakat','#waris':'Kalkulator waris'};
+const GA_NAMA = {'#quran':"Al-Qur'an",'#sholat':'Waktu sholat','#doa':'Doa dan dzikir','#kalender':'Kalender Hijriyah','#hadits':'Hadits','#dalil':'Cari dalil','#kisah':'Kisah nabi','#sirah':'Sirah dan sahabat','#tentang':'Tentang','#asmaul':'Asmaul Husna','#panduan':'Panduan sholat','#belajar':'Belajar Islam','#amal':'Amal harian','#tasbih':'Tasbih digital','#adzan':'Pengingat adzan','#zakat':'Kalkulator zakat','#waris':'Kalkulator waris','#khatam':'Target khatam'};
 function track(){
   if(typeof gtag !== 'function') return;
   const h = location.hash, m = h.match(/^#s(\d+)$/);
@@ -1717,9 +2084,9 @@ function track(){
 
 /* ---------- Rute & PWA ---------- */
 function route(){
-  track(); app.onclick = null; clearInterval(tick); if(compassOff){ compassOff(); compassOff = null; }
+  track(); app.onclick = null; if(!/^#s\d+$/.test(location.hash)) setWake(false); clearInterval(tick); if(compassOff){ compassOff(); compassOff = null; }
   const h = location.hash, m = h.match(/^#s(\d+)$/);
-  h === '#sholat' ? showSholat().catch(e => msg('Terjadi kesalahan: ' + e.message, route)) : h === '#doa' ? showDoa() : h === '#kalender' ? showKalender() : h === '#hadits' ? showHadits() : h === '#dalil' ? showDalil() : h === '#kisah' ? showKisah() : h === '#tentang' ? showTentang() : h === '#asmaul' ? showAsmaul() : h === '#panduan' ? showPanduan() : h === '#belajar' ? showBelajar() : h === '#amal' ? showAmal() : h === '#tasbih' ? showTasbih() : h === '#adzan' ? showAdzan() : h === '#zakat' ? showZakat() : h === '#waris' ? showWaris() : m ? showSurah(+m[1]) : h === '#quran' ? showList() : showHome();
+  h === '#sholat' ? showSholat().catch(e => msg('Terjadi kesalahan: ' + e.message, route)) : h === '#doa' ? showDoa() : h === '#kalender' ? showKalender() : h === '#hadits' ? showHadits() : h === '#dalil' ? showDalil() : h === '#kisah' ? showKisah() : h === '#sirah' ? showSirah() : h === '#tentang' ? showTentang() : h === '#asmaul' ? showAsmaul() : h === '#panduan' ? showPanduan() : h === '#belajar' ? showBelajar() : h === '#amal' ? showAmal() : h === '#tasbih' ? showTasbih() : h === '#adzan' ? showAdzan() : h === '#zakat' ? showZakat() : h === '#waris' ? showWaris() : h === '#khatam' ? showKhatam() : m ? showSurah(+m[1]) : h === '#quran' ? showList() : showHome();
 }
 $('#back').onclick = () => { location.hash = $('#back').dataset.to || '#'; };
 document.documentElement.style.setProperty('--fs', fs);
