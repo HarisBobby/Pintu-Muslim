@@ -263,6 +263,25 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 2px;box-sh
 .tsb-ctl{display:flex;gap:10px;justify-content:center;margin:14px 0 2px}
 .pill{padding:10px 18px;border:1px solid var(--line);background:var(--surface);border-radius:999px;font-weight:500}
 .adz-st{min-height:22px;margin:8px 0;color:var(--brass);font-weight:500}
+
+.fld{display:block;margin:12px 0}
+.fld span{display:block;font-size:14px;color:var(--muted);margin-bottom:4px}
+.fld input{box-sizing:border-box;width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit;font-size:16px}
+.res{margin:16px 0;padding:18px;border-radius:16px;background:var(--pine);color:var(--on-pine);border:1px solid var(--gold)}
+.res small{display:block;opacity:.8;font-size:13.5px}
+.res b{display:block;margin:2px 0 4px;font-size:28px;color:var(--gold);font-variant-numeric:tabular-nums}
+.res span{display:block;opacity:.92;font-size:14.5px;line-height:1.5}
+.stp{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.stp[hidden]{display:none}
+#wr{scroll-margin-top:72px}
+.stp > div{display:flex;align-items:center;gap:6px;flex:none}
+.stp button{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--surface);font-size:20px;line-height:1}
+.stp b{min-width:28px;text-align:center;font-variant-numeric:tabular-nums}
+.wr{margin:10px 0;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.wr .wh{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.wr em{font-style:normal;font-weight:700;font-size:20px;color:var(--brass);font-variant-numeric:tabular-nums}
+.wr span{display:block;font-weight:600;margin-top:2px}
+.wr small{display:block;margin-top:6px;color:var(--muted);line-height:1.5}
 </style>
 </head>
 <body>
@@ -672,6 +691,8 @@ const TILES = [
   ['#kalender', 'Kalender Hijriyah', 'Hari besar dan puasa sunnah', '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/>'],
   ['#hadits', 'Hadits', 'Kitab hadits, Arab dan Indonesia', '<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/>'],
   ['#dalil', 'Cari dalil', 'Cari hukum dari ayat dan hadits', '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>'],
+  ['#zakat', 'Kalkulator zakat', 'Fitrah, penghasilan, emas, dagang, pertanian', '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/>'],
+  ['#waris', 'Kalkulator waris', 'Pembagian faraidh dengan dalil', '<path d="M12 3v18M6 21h12M5 7h14M5 7l-2.5 6a3 3 0 0 0 5 0zM19 7l-2.5 6a3 3 0 0 0 5 0z"/>'],
   ['#asmaul', 'Asmaul Husna', '99 nama Allah, arti, dan pencarian', '<rect x="5" y="5" width="14" height="14"/><rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)"/>'],
   ['#panduan', 'Panduan sholat', 'Wudhu, tata cara, bacaan, dan rakaat', '<path d="M5 20h14M7 20v-8a5 5 0 0 1 10 0v8M12 7V4"/>'],
   ['#belajar', 'Belajar Islam', 'Dasar agama, hijaiyah, dan kuis', '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/>'],
@@ -1059,6 +1080,269 @@ async function showBelajar(){
   intro();
 }
 
+/* ---------- Dalil fiqih, zakat, dan waris ---------- */
+let fiqData; const verseCache = {};
+const AYAT = {'9:103': 'QS. At-Taubah: 103', '2:267': 'QS. Al-Baqarah: 267', '9:34': 'QS. At-Taubah: 34', '6:141': "QS. Al-An'am: 141", '9:60': 'QS. At-Taubah: 60 (penerima zakat)', '4:11': 'QS. An-Nisa: 11', '4:12': 'QS. An-Nisa: 12', '4:176': 'QS. An-Nisa: 176'};
+const loadFiq = async () => { if(!fiqData) fiqData = await getJSON('dalil-fiqih.json'); return fiqData; };
+const dalilHtml = (ay, hd) => '<h3 class="gh">Dalil</h3>'
+  + ay.map(k => `<details class="ks" data-q="${k}"><summary>${esc(AYAT[k])}</summary><div class="dl"><p>Ketuk untuk memuat ayat.</p></div></details>`).join('')
+  + hd.map(k => { const h = fiqData.hadits[k]; return `<div class="dl"><div class="ar">${esc(h.ar)}</div><p>${esc(h.arti)}</p><small>${esc(h.sumber)}</small></div>`; }).join('');
+function bindDalil(root){
+  root.querySelectorAll('details[data-q]').forEach(d => d.addEventListener('toggle', async () => {
+    if(!d.open || d.dataset.ok) return;
+    const k = d.dataset.q, box = d.querySelector('.dl'); box.innerHTML = '<p>Memuat…</p>';
+    try {
+      const r = verseCache[k] || (verseCache[k] = await getJSON(`${Q}/verses/by_key/${k}?language=id&translations=${TRANSLATION_ID}&fields=text_uthmani`));
+      const v = r.verse, tr = (v.translations && v.translations[0] ? v.translations[0].text : '').replace(/<sup[^>]*>.*?<\/sup>/g, '').replace(/<[^>]+>/g, '');
+      box.innerHTML = `<div class="ar">${esc(v.text_uthmani)}</div><p>${esc(tr)}</p><small>${esc(AYAT[k])} · <a class="link" href="#s${k.split(':')[0]}">Buka surah</a></small>`;
+      d.dataset.ok = '1';
+    } catch { delete verseCache[k]; box.innerHTML = '<p>Ayat belum bisa dimuat. Periksa koneksi internet.</p>'; }
+  }));
+}
+const ZNIS = {emas: 85, perak: 595, gabah: 653, beras: 522}, ZRATE = 0.025;
+const rpf = n => 'Rp' + Math.round(n).toLocaleString('id-ID');
+const nf = (n, d = 2) => n.toLocaleString('id-ID', {maximumFractionDigits: d});
+const mn = id => +String((document.getElementById(id) || {}).value || '').replace(/\D/g, '') || 0;
+const dn = id => parseFloat(String((document.getElementById(id) || {}).value || '').replace(',', '.')) || 0;
+const fld = (id, label, val, mode, money) => `<label class="fld"><span>${esc(label)}</span><input id="${id}" inputmode="${mode || 'numeric'}" autocomplete="off" ${money ? 'data-m="1"' : ''} value="${esc(val == null ? '' : val)}"></label>`;
+const moneyFmt = el => { const v = el.value.replace(/\D/g, ''); el.value = v ? (+v).toLocaleString('id-ID') : ''; };
+
+/* ---------- Kalkulator zakat ---------- */
+const ZTAB = [['fitrah', 'Fitrah'], ['hasil', 'Penghasilan'], ['emas', 'Emas dan perak'], ['dagang', 'Tabungan dan dagang'], ['tani', 'Pertanian']];
+const ZD = {fitrah: [['9:103'], ['fitrah']], hasil: [['2:267', '9:103'], ['emas']], emas: [['9:34'], ['emas', 'perak']], dagang: [['2:267'], ['emas']], tani: [['6:141'], ['tani1', 'tani2']]};
+const ZCAT = {
+  fitrah: "Besarnya satu sha'. Kemenag dan BAZNAS menetapkan 2,5 kg beras per jiwa, sebagian ulama memakai 3 kg. Jumhur ulama mensyaratkan makanan pokok, sedangkan mazhab Hanafi membolehkan uang. Tunaikan sebelum sholat Id.",
+  hasil: 'Mengacu pada Fatwa MUI No. 3 Tahun 2003 dan ketetapan BAZNAS: nisab setara 85 gram emas per tahun, kadar 2,5%, boleh dibayar tiap bulan. Sebagian ulama berpendapat harus menunggu satu tahun (haul).',
+  emas: 'Nisab emas 85 gram, perak 595 gram, kadar 2,5%, setelah dimiliki satu tahun hijriyah. Perhiasan yang dipakai sewajarnya tidak wajib dizakati menurut jumhur (Syafi\'i, Maliki, Hanbali), sedangkan mazhab Hanafi mewajibkannya.',
+  dagang: 'Uang tunai, tabungan, stok dagangan, dan piutang lancar dikurangi hutang jatuh tempo. Jika mencapai nisab 85 gram emas dan telah satu tahun, zakatnya 2,5%.',
+  tani: 'Nisab lima wasaq. BAZNAS menetapkan setara 653 kg gabah kering giling atau 522 kg beras. Ditunaikan saat panen, tanpa menunggu satu tahun.'
+};
+async function showZakat(){
+  const my = ++tok; head('Kalkulator zakat', false);
+  try { await loadFiq(); } catch { if(my === tok) msg('Dalil belum bisa dimuat. Periksa koneksi internet.', route); return; }
+  if(my !== tok) return;
+  const pr = Object.assign({emas: '', perak: '', beras: ''}, store.get('zk') || {});
+  const o = {tab: 'fitrah', kg: 2.5, mode: 'kotor', jenis: 'gabah', air: 10, haul: false};
+  const gold = () => fld('pe', 'Harga emas per gram (Rp)', pr.emas ? (+pr.emas).toLocaleString('id-ID') : '', 'numeric', 1) + '<p class="note">Isi dengan harga emas hari ini. Harga berubah tiap hari, jadi tidak diisi otomatis.</p>';
+  const chip = (g, v, t, on) => `<button class="chip" data-g="${g}" data-v="${v}" aria-pressed="${on}">${esc(t)}</button>`;
+  const haulBtn = () => `<button class="chk" data-k="haul" aria-pressed="${o.haul}"><span class="bx">${CHECK}</span><span>Sudah dimiliki satu tahun hijriyah</span></button>`;
+  const TABS = {
+    fitrah: () => fld('jiwa', 'Jumlah jiwa yang dizakati', '1') + '<div class="chips wrap">' + chip('kg', 2.5, '2,5 kg per jiwa', o.kg === 2.5) + chip('kg', 3, '3 kg per jiwa', o.kg === 3) + '</div>' + fld('beras', 'Harga beras per kg (Rp)', pr.beras ? (+pr.beras).toLocaleString('id-ID') : '', 'numeric', 1),
+    hasil: () => gold() + fld('gaji', 'Penghasilan per bulan (Rp)', '', 'numeric', 1) + fld('lain', 'Penghasilan lain per bulan (Rp)', '', 'numeric', 1)
+      + '<div class="chips wrap">' + chip('mode', 'kotor', 'Dari penghasilan kotor', o.mode === 'kotor') + chip('mode', 'bersih', 'Setelah kebutuhan pokok', o.mode === 'bersih') + '</div>' + (o.mode === 'bersih' ? fld('kebut', 'Kebutuhan pokok per bulan (Rp)', '', 'numeric', 1) : ''),
+    emas: () => gold() + fld('ge', 'Emas yang disimpan (gram)', '', 'decimal') + fld('pp', 'Harga perak per gram (Rp, jika punya perak)', pr.perak ? (+pr.perak).toLocaleString('id-ID') : '', 'numeric', 1) + fld('gp', 'Perak yang disimpan (gram)', '', 'decimal') + haulBtn(),
+    dagang: () => gold() + fld('kas', 'Uang tunai dan tabungan (Rp)', '', 'numeric', 1) + fld('stok', 'Nilai stok dagangan (Rp)', '', 'numeric', 1) + fld('piut', 'Piutang lancar (Rp)', '', 'numeric', 1) + fld('hut', 'Hutang yang jatuh tempo (Rp)', '', 'numeric', 1) + haulBtn(),
+    tani: () => fld('panen', 'Hasil panen (kg)', '', 'decimal') + '<div class="chips wrap">' + chip('jenis', 'gabah', 'Gabah kering giling', o.jenis === 'gabah') + chip('jenis', 'beras', 'Beras', o.jenis === 'beras') + '</div>'
+      + '<div class="chips wrap">' + chip('air', 10, 'Hujan atau mata air (10%)', o.air === 10) + chip('air', 5, 'Disiram atau irigasi berbayar (5%)', o.air === 5) + chip('air', 7.5, 'Campuran (7,5%)', o.air === 7.5) + '</div>'
+  };
+  const res = (a, b, c) => `<small>${a}</small><b>${b}</b>${c ? `<span>${c}</span>` : ''}`;
+  const CALC = {
+    fitrah: () => { const t = Math.max(0, dn('jiwa')) * o.kg, hb = mn('beras'); return res('Zakat fitrah', nf(t) + ' kg beras', hb ? 'atau uang senilai ' + rpf(t * hb) : 'Isi harga beras untuk melihat nilai uangnya.'); },
+    hasil: () => {
+      const pe = mn('pe'); if(!pe) return res('Zakat penghasilan', 'Isi harga emas', 'Harga emas dipakai untuk menghitung nisab.');
+      const base = Math.max(0, mn('gaji') + mn('lain') - (o.mode === 'bersih' ? mn('kebut') : 0)), nb = ZNIS.emas * pe / 12;
+      if(base < nb) return res('Zakat penghasilan', 'Belum wajib', `Nisab per bulan ${rpf(nb)} (85 gram emas dibagi 12). Penghasilan Anda ${rpf(base)}.`);
+      return res('Zakat penghasilan per bulan', rpf(base * ZRATE), `2,5% dari ${rpf(base)}. Setara ${rpf(base * ZRATE * 12)} per tahun.`);
+    },
+    emas: () => {
+      const pe = mn('pe'), pp = mn('pp'), ge = dn('ge'), gp = dn('gp'); if(!pe && ge) return res('Zakat emas dan perak', 'Isi harga emas', '');
+      let z = 0, l = [];
+      if(ge){ if(ge >= ZNIS.emas){ const v = ge * pe * ZRATE; z += o.haul ? v : 0; l.push(`Emas ${nf(ge)} g mencapai nisab (85 g): ${rpf(v)}`); } else l.push(`Emas ${nf(ge)} g belum mencapai nisab 85 g`); }
+      if(gp){ if(gp >= ZNIS.perak){ if(pp){ const v = gp * pp * ZRATE; z += o.haul ? v : 0; l.push(`Perak ${nf(gp)} g mencapai nisab (595 g): ${rpf(v)}`); } else l.push('Perak mencapai nisab, isi harga perak untuk nilainya'); } else l.push(`Perak ${nf(gp)} g belum mencapai nisab 595 g`); }
+      if(!l.length) return res('Zakat emas dan perak', 'Isi jumlah gram', '');
+      return res('Zakat emas dan perak', o.haul ? rpf(z) : 'Belum wajib', l.join('. ') + (o.haul ? '.' : '. Wajib setelah dimiliki satu tahun hijriyah.'));
+    },
+    dagang: () => {
+      const pe = mn('pe'); if(!pe) return res('Zakat tabungan dan dagang', 'Isi harga emas', 'Harga emas dipakai untuk menghitung nisab.');
+      const net = Math.max(0, mn('kas') + mn('stok') + mn('piut') - mn('hut')), ns = ZNIS.emas * pe;
+      if(net < ns) return res('Zakat tabungan dan dagang', 'Belum wajib', `Harta bersih ${rpf(net)} belum mencapai nisab ${rpf(ns)}.`);
+      return res('Zakat tabungan dan dagang', o.haul ? rpf(net * ZRATE) : 'Belum wajib', o.haul ? `2,5% dari harta bersih ${rpf(net)}.` : `Harta bersih ${rpf(net)} sudah mencapai nisab. Wajib setelah dimiliki satu tahun hijriyah.`);
+    },
+    tani: () => {
+      const h = dn('panen'), n = o.jenis === 'gabah' ? ZNIS.gabah : ZNIS.beras; if(!h) return res('Zakat pertanian', 'Isi hasil panen', '');
+      if(h < n) return res('Zakat pertanian', 'Belum wajib', `Hasil panen ${nf(h)} kg belum mencapai nisab ${n} kg.`);
+      return res('Zakat pertanian', nf(h * o.air / 100) + ' kg', `${String(o.air).replace('.', ',')}% dari ${nf(h)} kg ${o.jenis}. Tunaikan saat panen.`);
+    }
+  };
+  app.innerHTML = '<div class="chips" id="zt">' + ZTAB.map(([k, n]) => `<button class="chip" data-t="${k}" aria-pressed="${k === o.tab}">${esc(n)}</button>`).join('') + '</div>'
+    + '<div id="zb"></div><div class="res" id="zr" role="status"></div><p class="note" id="zc"></p><div id="zd"></div>'
+    + '<p class="src">Alat bantu hitung, bukan fatwa. Untuk kasus khusus tanyakan kepada ustadz atau lembaga zakat resmi seperti BAZNAS dan LAZ. Zakat disalurkan kepada delapan golongan (QS. At-Taubah: 60).</p>';
+  const calc = () => { $('#zr').innerHTML = CALC[o.tab](); };
+  const draw = () => {
+    const vals = {}; document.querySelectorAll('#zb input').forEach(i => { vals[i.id] = i.value; });
+    $('#zb').innerHTML = TABS[o.tab](); document.querySelectorAll('#zb input').forEach(i => { if(vals[i.id]) i.value = vals[i.id]; }); $('#zc').textContent = ZCAT[o.tab];
+    document.querySelectorAll('#zt .chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === o.tab));
+    const d = ZD[o.tab]; $('#zd').innerHTML = dalilHtml([...d[0], '9:60'], d[1]); bindDalil($('#zd')); calc();
+  };
+  app.oninput = e => {
+    const el = e.target; if(el.dataset.m) moneyFmt(el);
+    if(el.id === 'pe') { pr.emas = mn('pe'); store.set('zk', pr); } else if(el.id === 'pp') { pr.perak = mn('pp'); store.set('zk', pr); } else if(el.id === 'beras') { pr.beras = mn('beras'); store.set('zk', pr); }
+    calc();
+  };
+  app.onclick = e => {
+    const t = e.target.closest('#zt .chip'); if(t){ o.tab = t.dataset.t; o.haul = false; draw(); return; }
+    const c = e.target.closest('#zb .chip');
+    if(c){ const v = c.dataset.v; o[c.dataset.g] = ['kg', 'air'].includes(c.dataset.g) ? +v : v; draw(); return; }
+    const h = e.target.closest('.chk'); if(h){ o.haul = !o.haul; h.setAttribute('aria-pressed', o.haul); calc(); }
+  };
+  draw();
+}
+
+/* ---------- Kalkulator waris (faraidh) ---------- */
+const gcd = (a, b) => b ? gcd(b, a % b) : Math.abs(a);
+const FR = (n, d = 1) => { const g = gcd(n, d) || 1; return {n: n / g, d: d / g}; };
+const fadd = (a, b) => FR(a.n * b.d + b.n * a.d, a.d * b.d), fsub = (a, b) => FR(a.n * b.d - b.n * a.d, a.d * b.d);
+const fmul = (a, b) => FR(a.n * b.n, a.d * b.d), fdiv = (a, b) => FR(a.n * b.d, a.d * b.n);
+const fval = a => a.n / a.d, fstr = a => a.n === 0 ? '0' : a.d === 1 ? String(a.n) : a.n + '/' + a.d, FZ = FR(0, 1), F1 = FR(1, 1);
+function faraidh(h){
+  const {suami, istri, ak, ap, ck, cp, ayah, ibu, kakek, nenekI, nenekA, sk, sp, sak, sap, sik, sip} = h;
+  if(![suami, istri, ak, ap, ck, cp, ayah, ibu, kakek, nenekI, nenekA, sk, sp, sak, sap, sik, sip].some(x => x > 0)) return {err: 'Pilih minimal satu ahli waris.'};
+  const hasDesc = ak + ap + ck + cp > 0, maleDesc = ak + ck > 0, sibs = sk + sp + sak + sap + sik + sip;
+  const eGF = ayah ? 0 : kakek;
+  if(eGF && sk + sp + sak + sap > 0) return {warn: 'Kakek bersama saudara kandung atau seayah termasuk kasus yang ulama berbeda pendapat (muqasamah atau kakek menghalangi saudara). Kalkulator ini tidak memutuskannya. Konsultasikan dengan ahli faraidh atau Pengadilan Agama.'};
+  const eGA = ak ? 0 : ck, eGB = (ak || (ap >= 2 && !ck)) ? 0 : cp, eNI = ibu ? 0 : nenekI, eNA = (ibu || ayah) ? 0 : nenekA;
+  const eSK = (maleDesc || ayah) ? 0 : sk, eSP = (maleDesc || ayah) ? 0 : sp;
+  const fsMG = eSP > 0 && eSK === 0 && hasDesc;
+  const eSAK = (maleDesc || ayah || eSK > 0 || fsMG) ? 0 : sak;
+  const eSAP = (maleDesc || ayah || eSK > 0 || fsMG || (!hasDesc && eSP >= 2 && eSAK === 0)) ? 0 : sap;
+  const eMK = (hasDesc || ayah || kakek) ? 0 : sik, eMP = (hasDesc || ayah || kakek) ? 0 : sip;
+  const rows = [], notes = [];
+  const add = (k, label, n, fard, reason) => rows.push({k, label, n, fard, asabah: FZ, final: FZ, reason});
+  let sp0 = FZ;
+  if(suami){ sp0 = hasDesc ? FR(1, 4) : FR(1, 2); add('suami', 'Suami', 1, sp0, hasDesc ? '1/4 karena ada anak atau cucu (QS. An-Nisa: 12)' : '1/2 karena tidak ada anak atau cucu (QS. An-Nisa: 12)'); }
+  if(istri){ sp0 = hasDesc ? FR(1, 8) : FR(1, 4); add('istri', 'Istri', istri, sp0, (hasDesc ? '1/8 karena ada anak atau cucu' : '1/4 karena tidak ada anak atau cucu') + ', dibagi rata bila lebih dari satu (QS. An-Nisa: 12)'); }
+  if(ibu){
+    if(hasDesc) add('ibu', 'Ibu', 1, FR(1, 6), '1/6 karena ada anak atau cucu (QS. An-Nisa: 11)');
+    else if(sibs >= 2) add('ibu', 'Ibu', 1, FR(1, 6), '1/6 karena ada dua saudara atau lebih (QS. An-Nisa: 11)');
+    else if((suami || istri) && ayah) add('ibu', 'Ibu', 1, fmul(fsub(F1, sp0), FR(1, 3)), "1/3 dari sisa setelah bagian pasangan ('Umariyatain, ijtihad Umar bin Khattab)");
+    else add('ibu', 'Ibu', 1, FR(1, 3), '1/3 karena tidak ada anak, cucu, atau dua saudara (QS. An-Nisa: 11)');
+  }
+  const fa = ayah ? ['ayah', 'Ayah'] : (eGF ? ['kakek', 'Kakek'] : null); let faAs = false;
+  if(fa){
+    if(maleDesc) add(fa[0], fa[1], 1, FR(1, 6), '1/6 karena ada anak atau cucu laki-laki (QS. An-Nisa: 11)');
+    else if(hasDesc){ add(fa[0], fa[1], 1, FR(1, 6), '1/6 ditambah sisa (asabah) karena hanya ada anak atau cucu perempuan'); faAs = true; }
+    else { add(fa[0], fa[1], 1, FZ, 'Asabah, menerima sisa harta'); faAs = true; }
+  }
+  const gm = (eNI ? 1 : 0) + (eNA ? 1 : 0);
+  if(eNI) add('nenekI', 'Nenek dari ibu', 1, FR(1, 6 * gm), '1/6 untuk nenek, dibagi rata bila ada dua (HR. Abu Dawud)');
+  if(eNA) add('nenekA', 'Nenek dari ayah', 1, FR(1, 6 * gm), '1/6 untuk nenek, dibagi rata bila ada dua (HR. Abu Dawud)');
+  if(!ak && ap) add('ap', 'Anak perempuan', ap, ap === 1 ? FR(1, 2) : FR(2, 3), (ap === 1 ? '1/2 untuk satu anak perempuan' : '2/3 untuk dua anak perempuan atau lebih, dibagi rata') + ' (QS. An-Nisa: 11)');
+  if(!ak && !ck && eGB){
+    if(ap === 0) add('cp', 'Cucu perempuan (dari anak laki-laki)', cp, cp === 1 ? FR(1, 2) : FR(2, 3), cp === 1 ? '1/2 karena tidak ada anak' : '2/3 untuk dua cucu perempuan atau lebih');
+    else if(ap === 1) add('cp', 'Cucu perempuan (dari anak laki-laki)', cp, FR(1, 6), "1/6 pelengkap 2/3 bersama satu anak perempuan (HR. Bukhari, putusan Ibnu Mas'ud)");
+  }
+  if(eSP && !hasDesc && !eSK) add('sp', 'Saudari kandung', eSP, eSP === 1 ? FR(1, 2) : FR(2, 3), (eSP === 1 ? '1/2' : '2/3 dibagi rata') + ' karena tidak ada anak atau ayah (QS. An-Nisa: 176)');
+  if(eSAP && !hasDesc && !eSAK){
+    if(eSP === 1) add('sap', 'Saudari seayah', eSAP, FR(1, 6), '1/6 pelengkap 2/3 bersama satu saudari kandung');
+    else if(eSP === 0) add('sap', 'Saudari seayah', eSAP, eSAP === 1 ? FR(1, 2) : FR(2, 3), (eSAP === 1 ? '1/2' : '2/3 dibagi rata') + ' karena tidak ada anak, ayah, atau saudara kandung (QS. An-Nisa: 176)');
+  }
+  const mn2 = eMK + eMP;
+  if(mn2){
+    const tot = mn2 === 1 ? FR(1, 6) : FR(1, 3), r = mn2 === 1 ? '1/6 untuk satu saudara seibu' : '1/3 dibagi rata untuk dua saudara seibu atau lebih, laki-laki dan perempuan sama (QS. An-Nisa: 12)';
+    if(eMK) add('sik', 'Saudara laki-laki seibu', eMK, fmul(tot, FR(eMK, mn2)), r);
+    if(eMP) add('sip', 'Saudari seibu', eMP, fmul(tot, FR(eMP, mn2)), r);
+  }
+  const ab = [];
+  if(ak) ab.push({u: [['ak', ak, 2], ['ap', ap, 1]], why: 'Asabah: anak laki-laki mendapat dua kali bagian anak perempuan (QS. An-Nisa: 11)'});
+  else if(eGA) ab.push({u: [['ck', eGA, 2], ['cp', cp, 1]], why: 'Asabah: cucu laki-laki mendapat dua kali bagian cucu perempuan'});
+  if(fa && faAs) ab.push({u: [[fa[0], 1, 1]], why: 'Asabah (HR. Bukhari dan Muslim: sisa untuk laki-laki yang terdekat)'});
+  if(eSK) ab.push({u: [['sk', eSK, 2], ['sp', eSP, 1]], why: 'Asabah: saudara kandung laki-laki dua kali bagian saudari (QS. An-Nisa: 176)'});
+  else if(eSP && hasDesc) ab.push({u: [['sp', eSP, 1]], why: "Asabah ma'al ghair: saudari kandung bersama anak atau cucu perempuan"});
+  if(eSAK) ab.push({u: [['sak', eSAK, 2], ['sap', eSAP, 1]], why: 'Asabah: saudara seayah laki-laki dua kali bagian saudari'});
+  else if(eSAP && hasDesc && !eSP) ab.push({u: [['sap', eSAP, 1]], why: "Asabah ma'al ghair: saudari seayah bersama anak atau cucu perempuan"});
+  const LBL = {ak: 'Anak laki-laki', ap: 'Anak perempuan', ck: 'Cucu laki-laki (dari anak laki-laki)', cp: 'Cucu perempuan (dari anak laki-laki)', sk: 'Saudara laki-laki kandung', sp: 'Saudari kandung', sak: 'Saudara laki-laki seayah', sap: 'Saudari seayah'};
+  let T = rows.reduce((s, r) => fadd(s, r.fard), FZ), aul = false, radd = false, left = null;
+  const pick = ab[0];
+  if(fval(T) > 1){
+    aul = true; rows.forEach(r => { r.final = fdiv(r.fard, T); });
+  } else {
+    const R = fsub(F1, T);
+    if(pick && fval(R) <= 0 && pick.u[0][0] === 'sk' && mn2 >= 2 && !hasDesc && !ayah && !eGF) return {warn: "Kasus ini dikenal sebagai Musyarakah (suami, ibu atau nenek, dua saudara seibu atau lebih, dan saudara kandung). Ulama berbeda pendapat: Umar bin Khattab menyertakan saudara kandung dalam bagian saudara seibu, sedangkan sebagian mazhab tidak memberi mereka bagian. Konsultasikan dengan ahli faraidh atau Pengadilan Agama."};
+    rows.forEach(r => { r.final = r.fard; });
+    if(pick && fval(R) > 0){
+      const U = pick.u.reduce((s, x) => s + x[1] * x[2], 0);
+      pick.u.forEach(([k, n, w]) => {
+        if(!n) return; let r = rows.find(x => x.k === k);
+        if(!r){ r = {k, label: LBL[k], n, fard: FZ, asabah: FZ, final: FZ, reason: pick.why}; rows.push(r); }
+        else if(fval(r.fard) === 0) r.reason = pick.why;
+        r.asabah = fmul(R, FR(n * w, U)); r.final = fadd(r.final, r.asabah);
+      });
+    } else if(fval(R) > 0){
+      const oth = rows.filter(r => r.k !== 'suami' && r.k !== 'istri' && fval(r.fard) > 0);
+      if(oth.length){
+        const O = oth.reduce((s, r) => fadd(s, r.fard), FZ), f = fdiv(fsub(F1, sp0), O);
+        oth.forEach(r => { r.final = fmul(r.fard, f); }); radd = true;
+      } else left = R;
+    }
+  }
+  const order = ['suami', 'istri', 'ak', 'ap', 'ck', 'cp', 'ayah', 'kakek', 'ibu', 'nenekI', 'nenekA', 'sk', 'sp', 'sak', 'sap', 'sik', 'sip'];
+  rows.sort((a, b) => order.indexOf(a.k) - order.indexOf(b.k));
+  if(aul) notes.push("Terjadi 'aul: jumlah bagian melebihi satu, sehingga semua bagian dikurangi secara proporsional (kesepakatan sahabat pada masa Umar bin Khattab).");
+  if(radd) notes.push('Terjadi radd: harta masih bersisa dan tidak ada asabah, sehingga sisanya dikembalikan kepada ahli waris selain suami atau istri sesuai perbandingan bagian mereka.');
+  if(left) notes.push('Sisa harta ' + fstr(left) + ' tidak terbagi kepada ahli waris yang Anda pilih. Sisa ini menjadi hak kerabat lain (misalnya paman atau keponakan) atau baitul mal. Konsultasikan dengan ahli faraidh.');
+  const blocked = [];
+  [['ck', ck, eGA], ['cp', cp, eGB], ['kakek', kakek, eGF], ['nenekI', nenekI, eNI], ['nenekA', nenekA, eNA], ['sk', sk, eSK], ['sp', sp, eSP], ['sak', sak, eSAK], ['sap', sap, eSAP], ['sik', sik, eMK], ['sip', sip, eMP]].forEach(([k, raw, eff]) => { if(raw > 0 && eff === 0) blocked.push(k); });
+  return {rows, notes, blocked, aul, radd, left};
+}
+const WF = [
+  ['Pasangan', [['suami', 'Suami', 1, 'P'], ['istri', 'Istri', 4, 'L']]],
+  ['Anak dan cucu', [['ak', 'Anak laki-laki', 20], ['ap', 'Anak perempuan', 20], ['ck', 'Cucu laki-laki (dari anak laki-laki)', 20], ['cp', 'Cucu perempuan (dari anak laki-laki)', 20]]],
+  ['Orang tua, kakek, dan nenek', [['ayah', 'Ayah', 1], ['ibu', 'Ibu', 1], ['kakek', 'Kakek (ayah dari ayah)', 1], ['nenekI', 'Nenek dari ibu', 1], ['nenekA', 'Nenek dari ayah', 1]]],
+  ['Saudara', [['sk', 'Saudara laki-laki kandung', 20], ['sp', 'Saudari kandung', 20], ['sak', 'Saudara laki-laki seayah', 20], ['sap', 'Saudari seayah', 20], ['sik', 'Saudara laki-laki seibu', 20], ['sip', 'Saudari seibu', 20]]]
+];
+const WNAMA = {suami: 'Suami', istri: 'Istri', ak: 'Anak laki-laki', ap: 'Anak perempuan', ck: 'Cucu laki-laki', cp: 'Cucu perempuan', ayah: 'Ayah', ibu: 'Ibu', kakek: 'Kakek', nenekI: 'Nenek dari ibu', nenekA: 'Nenek dari ayah', sk: 'Saudara laki-laki kandung', sp: 'Saudari kandung', sak: 'Saudara laki-laki seayah', sap: 'Saudari seayah', sik: 'Saudara laki-laki seibu', sip: 'Saudari seibu'};
+async function showWaris(){
+  const my = ++tok; head('Kalkulator waris', false);
+  try { await loadFiq(); } catch { if(my === tok) msg('Dalil belum bisa dimuat. Periksa koneksi internet.', route); return; }
+  if(my !== tok) return;
+  const S = {jk: 'L', n: {}};
+  const row = (k, l, mx, sx) => `<div class="stp" data-r="${k}" ${sx ? `data-sx="${sx}"` : ''}><span>${esc(l)}</span><div><button data-f="${k}" data-d="-1" aria-label="Kurangi ${esc(l)}">−</button><b id="v-${k}">0</b><button data-f="${k}" data-d="1" aria-label="Tambah ${esc(l)}">+</button></div></div>`;
+  app.innerHTML = '<p class="note">Hitung pembagian warisan menurut faraidh. Pilih ahli waris yang masih hidup saat pewaris wafat, lalu tekan Hitung.</p>'
+    + '<h3 class="gh">Yang meninggal</h3><div class="chips" id="wj"><button class="chip" data-j="L" aria-pressed="true">Laki-laki</button><button class="chip" data-j="P" aria-pressed="false">Perempuan</button></div>'
+    + WF.map(([g, items]) => `<h3 class="gh">${esc(g)}</h3>` + items.map(([k, l, mx, sx]) => row(k, l, mx, sx)).join('')).join('')
+    + '<h3 class="gh">Harta (opsional)</h3>'
+    + fld('harta', 'Total harta peninggalan (Rp)', '', 'numeric', 1) + fld('hutang', 'Hutang almarhum (Rp)', '', 'numeric', 1) + fld('jenazah', 'Biaya pengurusan jenazah (Rp)', '', 'numeric', 1) + fld('wasiat', 'Wasiat kepada bukan ahli waris (Rp)', '', 'numeric', 1)
+    + '<p><button class="btn" id="whit">Hitung pembagian</button></p><div id="wr" role="status"></div>'
+    + dalilHtml(['4:11', '4:12', '4:176'], ['alhiqu', 'wasiat', 'wasiat_waris', 'cucu', 'nenek', 'beda_agama'])
+    + '<p class="src">Memakai faraidh klasik dan mengasumsikan semua ahli waris muslim, tanpa penghalang (membunuh pewaris atau beda agama), tanpa janin, dan tanpa ahli waris yang hilang. Kerabat jauh (paman, keponakan, dan lainnya) tidak dihitung. Di Indonesia, Pengadilan Agama merujuk Kompilasi Hukum Islam yang antara lain mengenal ahli waris pengganti (Pasal 185), wasiat wajibah, dan radd (Pasal 193). Hasil ini alat bantu, bukan putusan. Konfirmasikan kepada ahli faraidh atau Pengadilan Agama.</p>';
+  bindDalil(app);
+  const sync = () => {
+    document.querySelectorAll('.stp').forEach(r => { const sx = r.dataset.sx; r.hidden = !!sx && sx !== S.jk; });
+    document.querySelectorAll('#wj .chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.j === S.jk));
+    Object.keys(WNAMA).forEach(k => { const e = $('#v-' + k); if(e) e.textContent = S.n[k] || 0; });
+  };
+  const hit = () => {
+    const h = {}; Object.keys(WNAMA).forEach(k => { h[k] = S.n[k] || 0; });
+    if(S.jk === 'L') h.suami = 0; else h.istri = 0;
+    const r = faraidh(h), box = $('#wr');
+    if(r.err){ box.innerHTML = `<p class="msg">${esc(r.err)}</p>`; return; }
+    if(r.warn){ box.innerHTML = `<div class="res"><small>Perlu ahli faraidh</small><span>${esc(r.warn)}</span></div>`; return; }
+    const harta = mn('harta'), hut = mn('hutang'), jen = mn('jenazah'), was0 = mn('wasiat');
+    let net = null, was = 0, info = '';
+    if(harta){
+      const b = Math.max(0, harta - hut - jen); was = Math.min(was0, Math.floor(b / 3)); net = b - was;
+      if(was0 > was) info += `Wasiat dibatasi sepertiga harta bersih (${rpf(was)}). Selebihnya hanya sah dengan izin seluruh ahli waris. `;
+      info += `Harta yang dibagi: ${rpf(net)}` + (hut + jen + was ? ` (setelah hutang, biaya jenazah, dan wasiat)` : '') + '.';
+    }
+    box.innerHTML = (info ? `<p class="note">${esc(info)}</p>` : '') + r.rows.map(x => {
+      const per = x.n > 1 ? ` · per orang ${fstr(fdiv(x.final, FR(x.n)))}` : '';
+      const amt = net != null ? `<span>${rpf(net * fval(x.final))}${x.n > 1 ? ` (per orang ${rpf(net * fval(x.final) / x.n)})` : ''}</span>` : '';
+      return `<div class="wr"><div class="wh"><b>${esc(x.label)}${x.n > 1 ? ' (' + x.n + ' orang)' : ''}</b><em>${fstr(x.final)}</em></div>${amt}<small>${(fval(x.final) * 100).toFixed(2).replace('.', ',')}%${per}. ${esc(x.reason)}</small></div>`;
+    }).join('')
+      + (r.blocked.length ? `<p class="note">Tidak mendapat bagian (terhalang): ${r.blocked.map(k => esc(WNAMA[k])).join(', ')}.</p>` : '')
+      + r.notes.map(t => `<p class="note">${esc(t)}</p>`).join('');
+    $('#wr').scrollIntoView({behavior: 'smooth', block: 'start'});
+  };
+  app.oninput = e => { if(e.target.dataset.m) moneyFmt(e.target); };
+  app.onclick = e => {
+    const j = e.target.closest('#wj .chip'); if(j){ S.jk = j.dataset.j; if(S.jk === 'L') S.n.suami = 0; else S.n.istri = 0; sync(); return; }
+    const b = e.target.closest('.stp button');
+    if(b){ const k = b.dataset.f, mx = WF.flatMap(g => g[1]).find(x => x[0] === k)[2]; S.n[k] = Math.max(0, Math.min(mx, (S.n[k] || 0) + +b.dataset.d)); sync(); return; }
+    if(e.target.closest('#whit')) hit();
+  };
+  sync();
+}
+
 /* ---------- Pengingat adzan ---------- */
 const ADZ = [['Fajr', 'Subuh'], ['Dhuhr', 'Dzuhur'], ['Asr', 'Ashar'], ['Maghrib', 'Maghrib'], ['Isha', 'Isya']];
 const ADZ_OFF = [[0, 'Tepat waktu'], [5, '5 menit sebelum'], [10, '10 menit sebelum'], [15, '15 menit sebelum']];
@@ -1370,7 +1654,7 @@ function showTentang(){
   ];
   app.innerHTML = '<div class="about">'
     + '<p class="cap">Tentang &amp; hak cipta</p>'
-    + "<p><b>Pintu Islam</b><br>Al-Qur'an, sholat, doa, kalender, hadits, kisah nabi, Asmaul Husna, panduan sholat, belajar Islam, amal harian, tasbih digital, dan pengingat adzan · Versi 1.3</p>"
+    + "<p><b>Pintu Islam</b><br>Al-Qur'an, sholat, doa, kalender, hadits, kisah nabi, Asmaul Husna, panduan sholat, belajar Islam, amal harian, tasbih digital, pengingat adzan, serta kalkulator zakat dan waris · Versi 1.4</p>"
     + '<p>Dibuat oleh Bobby Abdurrahman Haris.</p>'
     + '<p>© 2026 Bobby Abdurrahman Haris. Seluruh hak cipta atas desain, logo, kode, dan susunan aplikasi ini dilindungi.</p>'
     + '<p>Dilarang menyalin, membongkar, menjual kembali, atau mendistribusikan aplikasi ini beserta isinya tanpa izin tertulis dari pembuat.</p>'
@@ -1393,7 +1677,7 @@ function showTentang(){
   const rb = $('#reset'); let armed = false;
   rb.onclick = () => {
     if(!armed){ armed = true; rb.textContent = 'Ketuk lagi untuk menghapus'; setTimeout(() => { armed = false; rb.textContent = 'Reset data aplikasi'; }, 4000); return; }
-    ['last', 'bm', 'fs', 'tj', 'hadj', 'loc', 'times', 'theme', 'dl2', 'goto', 'amal', 'quiz', 'tsb', 'tsbh', 'adz', 'adzf'].forEach(k => { try { localStorage.removeItem(k); } catch {} });
+    ['last', 'bm', 'fs', 'tj', 'hadj', 'loc', 'times', 'theme', 'dl2', 'goto', 'amal', 'quiz', 'tsb', 'tsbh', 'adz', 'adzf', 'zk'].forEach(k => { try { localStorage.removeItem(k); } catch {} });
     location.hash = '#'; location.reload();
   };
 }
@@ -1423,7 +1707,7 @@ au.ontimeupdate = () => { if(au.duration) sk.value = au.currentTime / au.duratio
 sk.oninput = () => { if(au.duration) au.currentTime = sk.value / 1000 * au.duration; };
 
 /* ---------- Statistik (Google Analytics) ---------- */
-const GA_NAMA = {'#quran':"Al-Qur'an",'#sholat':'Waktu sholat','#doa':'Doa dan dzikir','#kalender':'Kalender Hijriyah','#hadits':'Hadits','#dalil':'Cari dalil','#kisah':'Kisah nabi','#tentang':'Tentang','#asmaul':'Asmaul Husna','#panduan':'Panduan sholat','#belajar':'Belajar Islam','#amal':'Amal harian','#tasbih':'Tasbih digital','#adzan':'Pengingat adzan'};
+const GA_NAMA = {'#quran':"Al-Qur'an",'#sholat':'Waktu sholat','#doa':'Doa dan dzikir','#kalender':'Kalender Hijriyah','#hadits':'Hadits','#dalil':'Cari dalil','#kisah':'Kisah nabi','#tentang':'Tentang','#asmaul':'Asmaul Husna','#panduan':'Panduan sholat','#belajar':'Belajar Islam','#amal':'Amal harian','#tasbih':'Tasbih digital','#adzan':'Pengingat adzan','#zakat':'Kalkulator zakat','#waris':'Kalkulator waris'};
 function track(){
   if(typeof gtag !== 'function') return;
   const h = location.hash, m = h.match(/^#s(\d+)$/);
@@ -1435,7 +1719,7 @@ function track(){
 function route(){
   track(); app.onclick = null; clearInterval(tick); if(compassOff){ compassOff(); compassOff = null; }
   const h = location.hash, m = h.match(/^#s(\d+)$/);
-  h === '#sholat' ? showSholat().catch(e => msg('Terjadi kesalahan: ' + e.message, route)) : h === '#doa' ? showDoa() : h === '#kalender' ? showKalender() : h === '#hadits' ? showHadits() : h === '#dalil' ? showDalil() : h === '#kisah' ? showKisah() : h === '#tentang' ? showTentang() : h === '#asmaul' ? showAsmaul() : h === '#panduan' ? showPanduan() : h === '#belajar' ? showBelajar() : h === '#amal' ? showAmal() : h === '#tasbih' ? showTasbih() : h === '#adzan' ? showAdzan() : m ? showSurah(+m[1]) : h === '#quran' ? showList() : showHome();
+  h === '#sholat' ? showSholat().catch(e => msg('Terjadi kesalahan: ' + e.message, route)) : h === '#doa' ? showDoa() : h === '#kalender' ? showKalender() : h === '#hadits' ? showHadits() : h === '#dalil' ? showDalil() : h === '#kisah' ? showKisah() : h === '#tentang' ? showTentang() : h === '#asmaul' ? showAsmaul() : h === '#panduan' ? showPanduan() : h === '#belajar' ? showBelajar() : h === '#amal' ? showAmal() : h === '#tasbih' ? showTasbih() : h === '#adzan' ? showAdzan() : h === '#zakat' ? showZakat() : h === '#waris' ? showWaris() : m ? showSurah(+m[1]) : h === '#quran' ? showList() : showHome();
 }
 $('#back').onclick = () => { location.hash = $('#back').dataset.to || '#'; };
 document.documentElement.style.setProperty('--fs', fs);
